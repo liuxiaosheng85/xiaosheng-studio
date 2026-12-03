@@ -3,18 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>晓笙同学技术开发团队 · 把想法做成每天都能用的软件</title>
-<meta name="description" content="晓笙同学技术开发团队的作品主页：智枢 DeskPilot（AI 桌面平台）、随心笔记 FreeMind（笔记与个人工作台），以及正在研发的 FilePilot Next。本地优先，数据留在你的电脑。">
+<title>智枢 DeskPilot · 晓笙同学技术开发团队</title>
+<meta name="description" content="晓笙同学技术开发团队作品：智枢 DeskPilot（AI 桌面平台）与随心笔记 FreeMind（笔记与个人工作台）。本地优先，数据留在你的电脑。">
 <meta name="theme-color" content="#050a0f">
 <meta property="og:type" content="website">
 <meta property="og:title" content="晓笙同学技术开发团队 · 作品">
-<meta property="og:description" content="智枢 DeskPilot、随心笔记 FreeMind，以及正在研发的 AI 原生桌面。本地优先，数据不出电脑。">
+<meta property="og:description" content="智枢 DeskPilot 与随心笔记 FreeMind：两款已经交付的 Windows 桌面软件。本地优先，数据不出电脑。">
 <meta property="og:image" content="https://liuxiaosheng85.github.io/xiaosheng-studio/shots/filepilot-home.jpg">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-<a class="skip" href="#works">跳到作品</a>
+<a class="skip" href="#main">跳到主要内容</a>
 
 <nav id="nav">
   <div class="wrap nav-in">
@@ -22,153 +23,238 @@
       <img src="assets/logo.svg" alt="晓笙同学技术开发团队标志">
       <span>晓笙同学 <b>技术开发团队</b></span>
     </a>
-    <div class="nav-links">
-      <a href="#works">作品</a>
-      <a href="#deskpilot">能力</a>
-      <a href="#principles">原则</a>
-      <a href="#team">团队</a>
+
+    <div class="product-switch" role="tablist" aria-label="切换作品">
+      <span class="ps-label">作品</span>
+      <button class="ps-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="view-deskpilot" data-product="deskpilot">智枢 DeskPilot</button>
+      <button class="ps-tab" type="button" role="tab" aria-selected="false" aria-controls="view-suixin" data-product="suixin">随心笔记 FreeMind</button>
     </div>
-    <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+
+    <div class="nav-right">
+      <a class="nav-team" href="#team">团队</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
   </div>
 </nav>
 
-<header class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <span class="badge"><i></i>独立软件工作室 · 2026</span>
-      <h1>把想法，做成<br><span class="grad">每天都能用的软件</span></h1>
-      <p class="lede">晓笙同学技术开发团队，专注 Windows 上的本地优先工具：文件管理、笔记与 AI 桌面。数据留在你的电脑，能力交到你手里。</p>
-      <div class="actions">
-        <a class="btn primary" href="#works">看看作品 <span>→</span></a>
-        <a class="btn ghost" href="#principles">我们的做法</a>
-      </div>
-      <ul class="ticks">
-        <li>本地优先</li>
-        <li>无需注册</li>
-        <li>写操作可撤销</li>
-        <li>中英双语</li>
-      </ul>
-    </div>
-
-    <div class="stage">
-      <div class="glow"></div>
-      <figure class="window">
-        <div class="bar"><i></i><i></i><i></i><span>智枢 DeskPilot · 首页</span></div>
-        <img src="shots/filepilot-home.jpg" alt="智枢 DeskPilot 首页：索引统计、快捷操作与最近文件">
-      </figure>
-      <div class="float f1"><b>AI 执行</b><span>2 步完成 · 1.3s</span></div>
-      <div class="float f2"><b>本地索引</b><span>1,138,331 个文件</span></div>
-    </div>
-  </div>
-
-  <div class="wrap stats">
-    <div><b>3</b><span>产品线</span></div>
-    <div><b>2</b><span>已发布</span></div>
-    <div><b>22</b><span>可调用工具</span></div>
-    <div><b>100<em>%</em></b><span>本地优先</span></div>
-  </div>
-</header>
-
-<main>
-<section id="works">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Works · 作品</span>
-      <h2>一次看完，我们 <span class="grad">做过什么</span></h2>
-      <p>两条产品线已经发布，一条正在路上。每个产品都从「自己每天要用」出发，先解决真实问题，再谈功能。</p>
-    </div>
-
-    <article class="feature reveal">
-      <div class="feature-media">
-        <figure class="frame"><img src="shots/filepilot-agent.jpg" alt="智枢 DeskPilot 的 AI 执行页：任务步骤、工具结果与写操作确认"></figure>
-        <span class="tag-float">V1.5.2</span>
-      </div>
-      <div class="feature-body">
-        <div class="prod-head">
-          <img src="assets/icon-filepilot.png" alt="">
-          <div>
-            <h3>智枢 DeskPilot</h3>
-            <span>AI 桌面平台 · Windows 10 / 11</span>
-          </div>
-        </div>
-        <p>把文件搜索、空间分析、整理、备份和 AI 执行收进一个桌面。说一句话，它先规划、再调用工具；涉及移动和覆盖，一定先给预览，确认了才动文件。</p>
-        <ul class="mini-feats">
-          <li><b>22 个工具</b><span>搜索 / 空间 / 查重 / 备份 / 知识库</span></li>
-          <li><b>任务中心</b><span>暂停、继续、取消、重试</span></li>
-          <li><b>可撤销</b><span>批次记录与一键回滚</span></li>
-        </ul>
-        <div class="chips">
-          <span>本地 Ollama</span><span>四套主题</span><span>中英双语</span><span>安装版 / 免安装</span>
-        </div>
+<main id="main">
+<!-- ══════════════ 智枢 DeskPilot ══════════════ -->
+<div class="product-view" id="view-deskpilot" data-view="deskpilot" role="tabpanel" aria-label="智枢 DeskPilot">
+  <header class="hero" id="deskpilot">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><i></i>个人 AI 桌面平台 · V1.5.2</span>
+        <h1>一个应用，<br><span class="grad">管好文件与任务</span></h1>
+        <p class="lede">百万级本地索引、自然语言执行、知识库问答、四套主题。文件搜索、空间分析、整理、备份和 AI 收进同一张桌面，数据默认不出电脑。</p>
         <div class="actions">
-          <a class="btn primary" href="https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe">下载 V1.5.2</a>
-          <a class="btn ghost" href="#deskpilot">看看能力</a>
+          <a class="btn primary" href="https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe">下载 Windows 版 <span>↓</span></a>
+          <a class="btn ghost" href="#capability-deskpilot">看看能力</a>
         </div>
+        <ul class="ticks">
+          <li>本地优先</li>
+          <li>写操作可撤销</li>
+          <li>四套主题</li>
+          <li>中英双语</li>
+        </ul>
       </div>
-    </article>
 
-    <div class="work-grid">
-      <article class="work-card reveal">
-        <figure><img src="shots/suixin-notes.jpg" alt="随心笔记：分类、笔记列表与富文本预览"></figure>
-        <div class="wc-body">
-          <div class="prod-head small">
-            <img src="assets/icon-suixin.svg" alt="">
-            <div>
-              <h3>随心笔记 FreeMind</h3>
-              <span>笔记与个人工作台 · V1.02</span>
-            </div>
-          </div>
-          <p>笔记、待办、日历、通讯录和 AI 共用一张桌面。本地 SQLite，每天自动备份，没网也能用。</p>
-          <div class="chips"><span>双向链接</span><span>农历日历</span><span>组织架构</span></div>
-          <a class="text-link" href="https://liuxiaosheng85.github.io/suixin-site/" target="_blank" rel="noopener">访问产品官网 <span>↗</span></a>
-        </div>
-      </article>
-
-      <article class="work-card soon reveal">
-        <div class="soon-visual">
-          <img src="assets/logo.svg" alt="">
-          <span class="soon-badge">研发中</span>
-        </div>
-        <div class="wc-body">
-          <div class="prod-head small">
-            <div>
-              <h3>FilePilot Next</h3>
-              <span>AI 原生桌面 · 架构验证</span>
-            </div>
-          </div>
-          <p>把桌面本身变成 Agent 的工作台：窗口、文件、任务共享同一个上下文。还在评估阶段，不急于发布。</p>
-          <div class="chips"><span>Shell 层</span><span>应用控制</span><span>多 Agent</span></div>
-          <a class="text-link" href="#next">了解方向 <span>→</span></a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="deskpilot" class="band">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">DeskPilot · 能力</span>
-      <h2>AI 能执行，<br>但每一步都 <span class="grad">说得清</span></h2>
-    </div>
-    <div class="split">
-      <div class="split-media duo reveal">
-        <figure class="frame"><img src="shots/filepilot-search.jpg" alt="全局搜索：按名称、类型、大小和时间筛选"></figure>
-        <figure class="frame"><img src="shots/filepilot-knowledge.jpg" alt="知识库：应用内文档编辑器"></figure>
-      </div>
-      <div class="split-copy reveal">
-        <ol class="steps">
-          <li><b>听懂目标</b><span>本地模型把一句话拆成可执行步骤，最多 8 步。</span></li>
-          <li><b>先查权限</b><span>只读直接跑；写操作先生成预览，等你在界面确认。</span></li>
-          <li><b>核对结果</b><span>以工具真实返回为准，模型说成功不算数。</span></li>
-          <li><b>留下记录</b><span>每个任务、步骤、调用都落库，可暂停、可重试。</span></li>
-        </ol>
-        <a class="text-link" href="#works">查看下载方式 <span>→</span></a>
+      <div class="stage">
+        <div class="glow"></div>
+        <figure class="window">
+          <div class="bar"><i></i><i></i><i></i><span>智枢 DeskPilot · 首页</span></div>
+          <img src="shots/filepilot-home.jpg" alt="智枢 DeskPilot 首页：索引统计、快捷操作与最近文件">
+        </figure>
+        <div class="float f1"><b>AI 执行</b><span>2 步完成 · 1.3s</span></div>
+        <div class="float f2"><b>本地索引</b><span>1,138,331 个文件</span></div>
       </div>
     </div>
-  </div>
-</section>
 
+    <div class="wrap stats">
+      <div><b>1,138,331</b><span>索引实测</span></div>
+      <div><b>22</b><span>可调用工具</span></div>
+      <div><b>20</b><span>功能页面</span></div>
+      <div><b>100<em>%</em></b><span>本机优先</span></div>
+    </div>
+  </header>
+
+  <section class="band" id="capability-deskpilot">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">DeskPilot · 能力</span>
+        <h2>AI 能执行，<br>但每一步都 <span class="grad">说得清</span></h2>
+        <p>不是把聊天框塞进文件管理器，而是把「理解目标 → 校验权限 → 调用工具 → 核对结果」做成一条可审计的链路。</p>
+      </div>
+      <div class="split">
+        <div class="split-media duo reveal">
+          <figure class="frame"><img src="shots/filepilot-search.jpg" alt="全局搜索：按名称、类型、大小和时间筛选"></figure>
+          <figure class="frame"><img src="shots/filepilot-knowledge.jpg" alt="知识库：应用内文档编辑器"></figure>
+        </div>
+        <div class="split-copy reveal">
+          <ol class="steps">
+            <li><b>听懂目标</b><span>本地模型把一句话拆成可执行步骤，最多 8 步，失败自动重规划。</span></li>
+            <li><b>先查权限</b><span>只读直接跑；写操作先生成预览，等你在界面上逐次确认。</span></li>
+            <li><b>核对结果</b><span>以工具真实返回和文件系统为准，模型说成功不算数。</span></li>
+            <li><b>留下记录</b><span>任务、步骤、调用全部落库，可暂停、继续、取消、重试。</span></li>
+          </ol>
+          <a class="text-link" href="#download-deskpilot">查看版本与下载 <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shot-section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Inside · 界面</span>
+        <h2>看得见的工作台</h2>
+      </div>
+      <div class="shot-grid">
+        <figure class="shot-item reveal">
+          <img src="shots/filepilot-agent.jpg" alt="AI 执行页：步骤、工具结果与写操作确认">
+          <figcaption><b>AI 执行</b><span>先规划，再执行；写操作必须确认</span></figcaption>
+        </figure>
+        <figure class="shot-item reveal">
+          <img src="shots/filepilot-search.jpg" alt="全局搜索：组合筛选与结果列表">
+          <figcaption><b>全局搜索</b><span>名称、类型、大小、时间组合筛选</span></figcaption>
+        </figure>
+        <figure class="shot-item reveal">
+          <img src="shots/filepilot-knowledge.jpg" alt="知识库：应用内文档编辑器">
+          <figcaption><b>知识库</b><span>应用内编辑，问答带来源</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="download-band" id="download-deskpilot">
+    <div class="wrap download-card reveal">
+      <div>
+        <span class="eyebrow">Download · 下载</span>
+        <h2>智枢 DeskPilot <span class="grad">V1.5.2</span></h2>
+        <p>Windows 10 / 11 · 约 285 MB · 30 天试用 · 按用户安装，不需要管理员权限。卸载保留本地数据。</p>
+        <ul class="ticks">
+          <li>安装版 / 免安装</li>
+          <li>本地 Ollama 或 OpenAI 兼容接口</li>
+          <li>中英双语</li>
+        </ul>
+      </div>
+      <div class="dl-side">
+        <a class="btn primary" href="https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe">下载安装包 <span>↓</span></a>
+        <a class="text-link" href="https://github.com/liuxiaosheng85/filepilot/releases" target="_blank" rel="noopener">版本记录与校验值 <span>↗</span></a>
+        <p class="dl-note">SHA-256<br><code>396DCAA9…8AA5307C</code></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════ 随心笔记 FreeMind ══════════════ -->
+<div class="product-view" id="view-suixin" data-view="suixin" role="tabpanel" aria-label="随心笔记 FreeMind" hidden>
+  <header class="hero" id="suixin">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><i></i>笔记与个人工作台 · V1.02</span>
+        <h1>把每天的记录，<br><span class="grad">变成自己的知识库</span></h1>
+        <p class="lede">富文本笔记、双向链接、日历待办、人脉管理，内置本地 AI。五套主题、每天自动备份，零订阅，数据只在自己的电脑里。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.02.msi">下载 Windows 版 <span>↓</span></a>
+          <a class="btn ghost" href="#capability-suixin">看看能力</a>
+        </div>
+        <ul class="ticks">
+          <li>本地 SQLite</li>
+          <li>双向链接</li>
+          <li>五套主题</li>
+          <li>零订阅</li>
+        </ul>
+      </div>
+
+      <div class="stage">
+        <div class="glow"></div>
+        <figure class="window">
+          <div class="bar"><i></i><i></i><i></i><span>随心笔记 FreeMind · 笔记</span></div>
+          <img src="shots/suixin-notes.jpg" alt="随心笔记：分类、笔记列表与富文本内容">
+        </figure>
+        <div class="float f1"><b>双向链接</b><span>反向链接自动整理</span></div>
+        <div class="float f2"><b>每日备份</b><span>保留 7 份</span></div>
+      </div>
+    </div>
+
+    <div class="wrap stats">
+      <div><b>8<em>+</em></b><span>功能模块</span></div>
+      <div><b>5</b><span>套主题</span></div>
+      <div><b>7</b><span>份每日备份</span></div>
+      <div><b>0<em>元</em></b><span>订阅费用</span></div>
+    </div>
+  </header>
+
+  <section class="band" id="capability-suixin">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FreeMind · 能力</span>
+        <h2>笔记、计划、人脉，<br>和 AI 放在 <span class="grad">同一张桌面</span></h2>
+        <p>不用在四五个应用之间复制粘贴。记录、整理、提醒、追问，都在一个本地数据库里完成。</p>
+      </div>
+      <div class="split">
+        <div class="split-media duo reveal">
+          <figure class="frame"><img src="shots/suixin-calendar.jpg" alt="日历与待办：农历、节气与日程"></figure>
+          <figure class="frame"><img src="shots/suixin-org.jpg" alt="通讯录：组织架构与联系人"></figure>
+        </div>
+        <div class="split-copy reveal">
+          <ol class="steps">
+            <li><b>记录</b><span>富文本与 Markdown 混排，分类、标签、双向链接、版本历史。</span></li>
+            <li><b>连接</b><span>笔记之间互相引用，反向链接自动汇总，知识不再散落。</span></li>
+            <li><b>计划</b><span>待办、日历、农历节气、倒数日、习惯与番茄钟。</span></li>
+            <li><b>询问</b><span>内置 AI 四模式：聊天、整理、报告、Agent；支持本地 Ollama。</span></li>
+          </ol>
+          <a class="text-link" href="#download-suixin">查看版本与下载 <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shot-section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Inside · 界面</span>
+        <h2>记录、计划与人脉</h2>
+      </div>
+      <div class="shot-grid">
+        <figure class="shot-item reveal">
+          <img src="shots/suixin-ai.jpg" alt="随心笔记 AI 面板">
+          <figcaption><b>AI 助手</b><span>本地模型，四模式协作</span></figcaption>
+        </figure>
+        <figure class="shot-item reveal">
+          <img src="shots/suixin-plan.jpg" alt="待办与计划">
+          <figcaption><b>待办计划</b><span>清单、优先级与进度</span></figcaption>
+        </figure>
+        <figure class="shot-item reveal">
+          <img src="shots/suixin-contacts.jpg" alt="联系人详情">
+          <figcaption><b>人脉管理</b><span>组织架构、生日提醒、vCard</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="download-band" id="download-suixin">
+    <div class="wrap download-card reveal">
+      <div>
+        <span class="eyebrow">Download · 下载</span>
+        <h2>随心笔记 FreeMind <span class="grad">V1.02</span></h2>
+        <p>Windows 10 / 11 · 约 461 MB · 30 天试用 · 需要 WebView2 运行时。数据保存在本机，可整库加密。</p>
+        <ul class="ticks">
+          <li>富文本 + Markdown</li>
+          <li>应用锁</li>
+          <li>整库加密</li>
+        </ul>
+      </div>
+      <div class="dl-side">
+        <a class="btn primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.02.msi">下载安装包 <span>↓</span></a>
+        <a class="text-link" href="https://github.com/liuxiaosheng85/suixin-site/releases" target="_blank" rel="noopener">版本记录与校验值 <span>↗</span></a>
+        <p class="dl-note">SHA-256<br><code>BB938E0C…C3680EC7</code></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════ 共用：做法 ══════════════ -->
 <section id="principles">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -184,37 +270,46 @@
   </div>
 </section>
 
+<!-- ══════════════ 共用：团队 ══════════════ -->
 <section id="team">
   <div class="wrap team">
     <div class="reveal">
       <span class="eyebrow">Team · 团队</span>
-      <h2>晓笙同学<br><span class="grad">技术开发团队</span></h2>
-      <p>一个专注 Windows 桌面软件的小团队。我们相信工具应该安静、可靠，把控制权留给使用者，而不是把数据收走。</p>
-      <p class="muted">已发布：智枢 DeskPilot、随心笔记 FreeMind。正在探索 AI 原生桌面。</p>
+      <h2>两支产品，<br>一条 <span class="grad">工程标准</span></h2>
+      <p>晓笙同学技术开发团队是一支专注 Windows 桌面产品的独立团队。我们不拼装界面：从文件索引、数据层、AI 工具调度，到权限、回滚、安装包与更新记录，整条链路自己写、自己测、自己交付。</p>
+      <p>两款已发布的软件都在真实数据上跑过：百万级文件索引、本地模型推理、长任务暂停恢复、写操作预览与撤销，累计 <b>395 项自动化测试</b>，安装、启动、卸载全流程逐项验证。我们更在意三件事——数据留在用户电脑、AI 不越权、结果能被验证。</p>
+      <p class="muted">不是一次性的 Demo，而是能安装、能卸载、能升级、能长期使用的产品。</p>
+
+      <ul class="trust">
+        <li>安装包 SHA-256 校验</li>
+        <li>版本更新记录</li>
+        <li>中文使用手册</li>
+        <li>卸载保留本地数据</li>
+      </ul>
+
+
+      <div class="team-metrics">
+        <div><b>2</b><span>款已发布产品</span></div>
+        <div><b>22</b><span>个可调用工具</span></div>
+        <div><b>1,138,331</b><span>条索引实测</span></div>
+        <div><b>100<em>%</em></b><span>本机优先</span></div>
+      </div>
+
       <div class="team-links">
         <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="https://liuxiaosheng85.github.io/suixin-site/" target="_blank" rel="noopener">随心笔记 ↗</a>
+        <a href="https://liuxiaosheng85.github.io/suixin-site/" target="_blank" rel="noopener">随心笔记官网 ↗</a>
       </div>
     </div>
+
     <div class="contact reveal">
       <figure>
-        <img src="shots/douyin.jpg" alt="抖音「晓笙同学」二维码">
+        <img src="shots/douyin.png" alt="抖音「晓笙同学」二维码">
         <figcaption><b>抖音 · 晓笙同学</b><span>更新、演示与反馈</span></figcaption>
       </figure>
       <figure>
-        <img src="shots/wechat.jpg" alt="微信公众号「晚笙AGI」二维码">
+        <img src="shots/wechat.png" alt="微信公众号「晚笙AGI」二维码">
         <figcaption><b>公众号 · 晚笙AGI</b><span>版本发布与技术文章</span></figcaption>
       </figure>
-    </div>
-  </div>
-</section>
-
-<section id="next" class="next-note">
-  <div class="wrap">
-    <div class="next-card reveal">
-      <span class="soon-badge">研发中</span>
-      <h2>FilePilot Next</h2>
-      <p>下一代方向：把桌面、窗口和文件系统变成 Agent 可理解的工作区。先做普通桌面应用与覆盖层，验证稳定后再谈完整 Shell。这里会持续更新进度。</p>
     </div>
   </div>
 </section>
@@ -227,7 +322,8 @@
       <span>© 2026 晓笙同学技术开发团队</span>
     </div>
     <div class="foot-links">
-      <a href="#works">作品</a>
+      <a href="#view-deskpilot">智枢 DeskPilot</a>
+      <a href="#view-suixin">随心笔记</a>
       <a href="#principles">原则</a>
       <a href="#team">联系</a>
       <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
