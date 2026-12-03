@@ -514,3 +514,24 @@ footer { border-top: 1px solid var(--line); padding: 54px 0 40px; margin-top: 20
   .reveal { opacity: 1 !important; transform: none !important; }
   .studio-chip, .studio::before { display: none; }
 }
+
+
+/* 项目下拉 */
+.nav-drop { position: relative; }
+.nav-drop .caret { font-size: 10px; opacity: .6; margin-left: 2px; }
+.drop-panel {
+  position: absolute; top: calc(100% + 12px); left: -14px; min-width: 236px;
+  padding: 8px; border: 1px solid var(--line); border-radius: 14px;
+  background: rgba(10, 18, 26, .96); backdrop-filter: blur(18px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .5);
+  opacity: 0; visibility: hidden; transform: translateY(6px); transition: .18s ease; z-index: 60;
+}
+.nav-drop:hover .drop-panel, .nav-drop:focus-within .drop-panel {
+  opacity: 1; visibility: visible; transform: none;
+}
+.drop-panel a {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 12px;
+  border-radius: 10px; font-size: 14px; color: var(--text); letter-spacing: 0;
+}
+.drop-panel a:hover { background: rgba(62, 224, 192, .08); }
+.drop-panel small { font-size: 11px; color: var(--muted); letter-spacing: .04em; }
