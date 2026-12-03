@@ -84,3 +84,22 @@ GitHub Pages 会在 1–2 分钟内重建。发布后至少检查：
 - 安装包未做代码签名，Windows SmartScreen 首次运行会提示。
 - 站点无访问统计、评论、搜索与自定义域名。
 - 随心笔记暂无独立在线文档，支持页只提供快速上手。
+
+
+## 回滚
+
+升级前的完整备份：`D:\个人智能文件管理系统\xiaosheng-studio_backup_v2pre_20261203.zip`。
+
+Git 回滚（发布前版本 `179d04d`）：
+
+```bash
+git revert --no-edit db44fcc
+git push origin main
+```
+
+或在确认不影响他人后强制回到升级前：
+
+```bash
+git reset --hard 179d04d
+git push --force-with-lease origin main
+```
