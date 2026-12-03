@@ -1,17 +1,20 @@
-# 晓笙同学技术开发团队 · 作品主页
+# 晓笙同学技术开发团队 · 团队官网
 
-团队官网与产品入口，纯静态站点（HTML + CSS + 原生 JS），无构建步骤。
+团队主页与产品介绍，纯静态站点（HTML + CSS + 原生 JS），无构建步骤。
 
 ## 结构
 
 ```
-index.html            单页官网
-assets/style.css      样式
-assets/app.js         导航、滚动动效
-assets/logo.svg       团队标志（日出）
-assets/icon-suixin.svg
+index.html                 团队主页：项目 / 愿景 / 文化 / 团队
+projects/deskpilot.html    智枢 DeskPilot 项目页
+projects/suixin.html       随心笔记 FreeMind 项目页
+assets/style.css           设计系统与响应式
+assets/app.js              导航、入场动效、锚点
+assets/logo.svg            团队标志（日出）
 assets/icon-filepilot.png
-shots/                产品截图与联系二维码
+assets/icon-suixin.svg
+shots/                     产品截图与联系二维码
+sitemap.xml
 ```
 
 ## 本地预览
@@ -30,10 +33,14 @@ python -m http.server 8080
 
 ## 内容维护
 
-- 产品卡片与文案在 `index.html` 内直接修改。
-- 新增产品：复制一张 `.work-card`，补充截图到 `shots/`。
-- 截图建议 1600×1000 以内、JPEG 质量 85，单张控制在 250 KB 以下。
-- 下载链接使用稳定文件名：`releases/latest/download/FilePilot-Setup.exe`。
+- 团队信息、项目卡片在 `index.html`；产品细节在 `projects/*.html`。
+- 新增项目：复制一个 `projects/*.html`，改标题、截图、下载信息；在 `index.html` 的 `#projects` 加一张项目卡；把 URL 加进 `sitemap.xml`。
+- 截图建议宽 1600px、JPEG 质量 85，单张控制在 250 KB 以下。
+- 下载链接使用稳定文件名：
+  - `releases/latest/download/FilePilot-Setup.exe`
+  - `releases/latest/download/SuiXinNotes-Setup-1.02.msi`
+- 二维码图片统一 600×600 白底，居中放置。
+- 不展示未发布项目与内部研发计划。
 
 ## 关联
 
