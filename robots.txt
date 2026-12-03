@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liuxiaosheng85.github.io/xiaosheng-studio/sitemap.xml

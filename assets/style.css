@@ -469,6 +469,7 @@ footer { border-top: 1px solid var(--line); padding: 36px 0 48px; color: #7b8fa0
   .cards { grid-template-columns: 1fr 1fr; }
   .team { grid-template-columns: 1fr; gap: 36px; }
   .nav-links { display: none; }
+  .nav-cta { margin-left: auto; }
 }
 
 @media (max-width: 720px) {
