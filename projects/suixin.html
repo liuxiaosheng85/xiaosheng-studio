@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>随心笔记 FreeMind · 本地知识库 · 晓笙同学技术开发团队</title>
-<meta name="description" content="随心笔记 FreeMind V1.02：笔记、待办、日历、习惯、人脉与 AI，一个本地知识库。支持 Ollama 本地模型、应用锁、整库加密与每日备份。">
+<meta name="description" content="随心笔记 FreeMind V1.02：笔记、待办、日历、习惯、人脉与 AI，一个本地知识库。支持 Ollama 本地模型、应用锁、整库加密与每日备份；数据默认保存在本机。">
 <meta property="og:title" content="随心笔记 FreeMind · 本地知识库">
 <meta property="og:description" content="笔记、计划、人脉，收进一个属于自己的本地空间。">
 <meta property="og:image" content="../shots/suixin-notes.jpg">
@@ -21,29 +21,41 @@
       <img src="../assets/logo.svg" alt="晓笙同学技术开发团队">
       <span>晓笙同学 <span>技术开发团队</span></span>
     </a>
-    <div class="nav-links">
-      <a href="../index.html#projects" aria-current="page">项目</a>
-      <a href="../index.html#vision">愿景</a>
-      <a href="../index.html#culture">文化</a>
-      <a href="../index.html#team">团队</a>
-      <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <div class="nav-drop">
+        <a href="../products/index.html" aria-haspopup="true" class="active">产品 <span class="caret">▾</span></a>
+        <div class="drop-panel">
+          <a href="../products/index.html">全部产品<small>已发布的两款软件</small></a>
+          <a href="deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
+          <a href="suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
+        </div>
+      </div>
+      <a href="../ai-lab/index.html">AI Lab</a>
+      <a href="../updates/index.html">动态</a>
+      <a href="../about/index.html">关于</a>
+      <a href="../support/index.html">支持</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </div>
 </nav>
 
 <main id="main">
   <header class="p-hero wrap">
-    <div class="crumb"><a href="../index.html">首页</a> / <a href="../index.html#projects">项目</a> / 随心笔记 FreeMind</div>
+    <div class="crumb"><a href="../index.html">首页</a> / <a href="../products/index.html">产品</a> / 随心笔记 FreeMind</div>
     <div class="p-hero-grid">
       <div class="reveal">
-        <span class="eyebrow">Project 02 · Knowledge</span>
-        <h1>随心笔记 FreeMind<small>本地知识库 · V1.02</small></h1>
+        <span class="eyebrow">Product 02 · Knowledge</span>
+        <h1>随心笔记 FreeMind <span class="status released">已发布 · V1.02</span><small>本地知识库</small></h1>
         <p class="lede">把每天的记录、计划和联系人，收进一个属于自己的本地空间。能写、能查、能问，也能带走。</p>
         <div class="p-meta">
           <span class="pill on">Windows 10 / 11</span>
           <span class="pill">约 461 MB</span>
           <span class="pill">30 天试用</span>
           <span class="pill">本地 SQLite</span>
+          <span class="pill">Local First</span>
         </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#download">下载 Windows 版 <span>↓</span></a>
@@ -197,11 +209,42 @@
     </div>
   </section>
 
+  <section class="section wrap" id="specs">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Requirements &amp; Changelog</span>
+        <h2 class="h2">系统要求与更新记录</h2>
+      </div>
+      <p>当前版本 V1.02（2026-11-18），此前版本不再提供下载。</p>
+    </div>
+    <div class="doc-grid">
+      <article class="doc reveal">
+        <h3>系统要求</h3>
+        <ul class="steps-list">
+          <li>Windows 10 / 11，64 位。</li>
+          <li>需要 WebView2 运行时；Win11 通常已自带。</li>
+          <li>约 461 MB 安装空间，数据与备份另计。</li>
+          <li>本地 AI 可选：Ollama 或兼容的 OpenAI 接口。</li>
+          <li>30 天试用；数据目录 <code>%LOCALAPPDATA%\SuiXinNotes\data</code>。</li>
+        </ul>
+      </article>
+      <article class="doc reveal">
+        <h3>更新记录</h3>
+        <ul class="steps-list">
+          <li><b>V1.02</b> 2026-11-18：计划、人脉、AI 面板与整库加密稳定版。</li>
+          <li>笔记支持富文本 / Markdown、双向链接、版本历史与回收站。</li>
+          <li>每日 7 份滚动备份；五套主题；应用锁。</li>
+        </ul>
+        <a class="project-link" href="../updates/index.html">查看完整动态 <span>→</span></a>
+      </article>
+    </div>
+  </section>
+
   <section class="section wrap" id="download">
     <div class="download-panel reveal">
       <div>
         <h2>下载随心笔记 FreeMind</h2>
-        <p>Windows 10 / 11 · 64 位。需要 WebView2 运行时（Win11 通常已自带）。30 天试用，数据始终保存在本机。</p>
+        <p>Windows 10 / 11 · 64 位。需要 WebView2 运行时（Win11 通常已自带）。30 天试用。数据默认保存在本机；使用云端 AI 时，仅发送完成请求所必需的内容。</p>
         <div class="dl-meta">
           <span>版本 <b>V1.02</b> · 约 <b>461 MB</b></span>
           <span>SHA-256 <b class="mono">BB938E0C8A3B0723F59EF8D99214E53B430D17C9F7B8F7DC27417D9FC3680EC7</b></span>
@@ -216,7 +259,7 @@
 
     <div class="pager">
       <a href="deskpilot.html"><span>PREV PROJECT</span><b>← 智枢 DeskPilot</b></a>
-      <a href="../index.html#projects" style="text-align:right"><span>BACK</span><b>返回项目 →</b></a>
+      <a href="../products/index.html" style="text-align:right"><span>BACK</span><b>返回产品中心 →</b></a>
     </div>
   </section>
 </main>
@@ -226,19 +269,20 @@
     <div class="foot-top">
       <div class="foot-brand">
         <img src="../assets/logo.svg" alt="">
-        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · 独立软件工作室</span></div>
+        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
       </div>
       <div class="foot-links">
-        <a href="../index.html#projects">项目</a>
-        <a href="../index.html#vision">愿景</a>
-        <a href="../index.html#culture">文化</a>
-        <a href="../index.html#team">团队</a>
+        <a href="../products/index.html">产品</a>
+        <a href="../ai-lab/index.html">AI Lab</a>
+        <a href="../updates/index.html">动态</a>
+        <a href="../about/index.html">关于</a>
+        <a href="../support/index.html">支持</a>
         <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
-      <span>本机优先 · 数据不出电脑</span>
+      <span>Local First · 本地优先，云端可选</span>
     </div>
   </div>
 </footer>

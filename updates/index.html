@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开发动态 · 晓笙同学技术开发团队</title>
+<meta name="description" content="智枢 DeskPilot、随心笔记 FreeMind 的真实版本记录与工作室开发日志，含日期、改动与已知问题。">
+<meta property="og:title" content="开发动态 · 晓笙同学技术开发团队">
+<meta property="og:description" content="智枢 DeskPilot、随心笔记 FreeMind 的真实版本记录与工作室开发日志，含日期、改动与已知问题。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../shots/filepilot-home.jpg">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="page-updates">
+<a class="skip" href="#main">跳到主要内容</a>
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo.svg" alt="晓笙同学技术开发团队">
+      <span>晓笙同学 <span>技术开发团队</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <div class="nav-drop">
+        <a href="../products/index.html" aria-haspopup="true" class="">产品 <span class="caret">▾</span></a>
+        <div class="drop-panel">
+          <a href="../products/index.html">全部产品<small>已发布的两款软件</small></a>
+          <a href="../projects/deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
+          <a href="../projects/suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
+        </div>
+      </div>
+      <a href="../ai-lab/index.html" class="">AI Lab</a>
+      <a href="../updates/index.html" class="active">动态</a>
+      <a href="../about/index.html" class="">关于</a>
+      <a href="../support/index.html" class="">支持</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+  <header class="page-hero wrap">
+    <span class="eyebrow">Updates · 开发动态</span>
+    <h1 class="display sm">真实版本，逐条记录</h1>
+    <p class="lede">只写已经发生的事：版本、日期、改动与已知问题。没有发布的版本，不会提前写成 Released。</p>
+  </header>
+
+  <section class="wrap updates">
+    <h2 class="h2 reveal">产品版本</h2>
+    <article class="update-item reveal" id="deskpilot-152">
+      <div class="update-meta"><time>2026-12-03</time><span class="status released">已发布</span></div>
+      <h3>智枢 DeskPilot V1.5.2</h3>
+      <ul>
+        <li>新增四套主题：浅色玻璃、海盐蓝、暖砂、深色，切换即时生效。</li>
+        <li>中英文覆盖到 20 个页面，静态文案、表格内容与提示均走统一翻译。</li>
+        <li>修复任务栏与托盘图标、导航图标重复；安装包同步升级。</li>
+        <li>已知：安装包未签名，Windows SmartScreen 会提示。</li>
+      </ul>
+      <a class="project-link" href="../projects/deskpilot.html">查看产品 <span>→</span></a>
+    </article>
+    <article class="update-item reveal" id="deskpilot-151">
+      <div class="update-meta"><time>2026-12-03</time><span class="status released">已发布</span></div>
+      <h3>智枢 DeskPilot V1.5.1</h3>
+      <ul>
+        <li>修复“清理临时文件”被误判为整理的问题，改为进入电脑工具并先扫描。</li>
+        <li>任务栏身份、托盘与顶栏品牌图标统一。</li>
+        <li>无权限目录给出原因与管理员重启入口。</li>
+      </ul>
+    </article>
+    <article class="update-item reveal" id="deskpilot-150">
+      <div class="update-meta"><time>2026-12-03</time><span class="status released">已发布</span></div>
+      <h3>智枢 DeskPilot V1.5.0</h3>
+      <ul>
+        <li>工具注册表 22 项、受控写操作、任务中心、AI 执行页与工作流模板。</li>
+        <li>知识库问答、MCP 只读服务、屏幕理解。</li>
+        <li>打包前修复线程销毁与任务落库异常两处缺陷。</li>
+      </ul>
+    </article>
+    <article class="update-item reveal" id="suixin-102">
+      <div class="update-meta"><time>2026-11-18</time><span class="status released">已发布</span></div>
+      <h3>随心笔记 FreeMind V1.02</h3>
+      <ul>
+        <li>笔记、计划、人脉、AI 四个模块稳定；支持双向链接与版本历史。</li>
+        <li>7 份每日备份、五套主题、应用锁与整库加密。</li>
+        <li>Windows 安装包约 461 MB，需要 WebView2 运行时。</li>
+      </ul>
+      <a class="project-link" href="../projects/suixin.html">查看产品 <span>→</span></a>
+    </article>
+
+    <h2 class="h2 reveal" style="margin-top:64px">工作室日志</h2>
+    <article class="update-item reveal" id="site-v2">
+      <div class="update-meta"><time>2026-12-03</time><span class="status research">网站</span></div>
+      <h3>官网 V2.0</h3>
+      <ul>
+        <li>品牌定位升级为独立软件与人工智能应用工作室。</li>
+        <li>新增产品中心、AI Lab、开发动态、关于与支持页面。</li>
+        <li>补充隐私说明、测试口径与 FilePilot 历史目录说明。</li>
+      </ul>
+    </article>
+    <article class="update-item reveal">
+      <div class="update-meta"><time>2026-12-03</time><span class="status research">网站</span></div>
+      <h3>官网二期：团队主页与独立项目页</h3>
+      <ul><li>项目下拉子分类；每款软件独立详情页；移动端菜单与二维码优化。</li></ul>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="../assets/logo.svg" alt="">
+        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
+      </div>
+      <div class="foot-links">
+        <a href="../products/index.html">产品</a>
+        <a href="../ai-lab/index.html">AI Lab</a>
+        <a href="../updates/index.html">动态</a>
+        <a href="../about/index.html">关于</a>
+        <a href="../support/index.html">支持</a>
+        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
+      <span>Local First · 本地优先，云端可选</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>

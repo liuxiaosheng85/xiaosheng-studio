@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>智枢 DeskPilot · 个人 AI 桌面平台 · 晓笙同学技术开发团队</title>
-<meta name="description" content="智枢 DeskPilot V1.5.2：百万级本地文件索引、空间分析、智能整理、查重、备份还原，以及先预览后执行的本地 AI。Windows 10/11，数据默认不出本机。">
+<meta name="description" content="智枢 DeskPilot V1.5.2：百万级本地文件索引、空间分析、智能整理、查重、备份还原，以及先预览后执行的 AI。Windows 10/11，数据默认保存在本机；仅在使用云端 AI 时发送必要内容。">
 <meta property="og:title" content="智枢 DeskPilot · 个人 AI 桌面平台">
 <meta property="og:description" content="文件、搜索、整理、备份，和一个有边界的 AI。">
 <meta property="og:image" content="../shots/filepilot-home.jpg">
@@ -21,28 +21,39 @@
       <img src="../assets/logo.svg" alt="晓笙同学技术开发团队">
       <span>晓笙同学 <span>技术开发团队</span></span>
     </a>
-    <div class="nav-links">
-      <a href="../index.html#projects" aria-current="page">项目</a>
-      <a href="../index.html#vision">愿景</a>
-      <a href="../index.html#culture">文化</a>
-      <a href="../index.html#team">团队</a>
-      <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <div class="nav-drop">
+        <a href="../products/index.html" aria-haspopup="true" class="active">产品 <span class="caret">▾</span></a>
+        <div class="drop-panel">
+          <a href="../products/index.html">全部产品<small>已发布的两款软件</small></a>
+          <a href="deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
+          <a href="suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
+        </div>
+      </div>
+      <a href="../ai-lab/index.html">AI Lab</a>
+      <a href="../updates/index.html">动态</a>
+      <a href="../about/index.html">关于</a>
+      <a href="../support/index.html">支持</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </div>
 </nav>
 
 <main id="main">
   <header class="p-hero wrap">
-    <div class="crumb"><a href="../index.html">首页</a> / <a href="../index.html#projects">项目</a> / 智枢 DeskPilot</div>
+    <div class="crumb"><a href="../index.html">首页</a> / <a href="../products/index.html">产品</a> / 智枢 DeskPilot</div>
     <div class="p-hero-grid">
       <div class="reveal">
-        <span class="eyebrow">Project 01 · Desktop</span>
-        <h1>智枢 DeskPilot<small>个人 AI 桌面平台 · V1.5.2</small></h1>
+        <span class="eyebrow">Product 01 · Desktop</span>
+        <h1>智枢 DeskPilot <span class="status released">已发布 · V1.5.2</span><small>个人 AI 桌面平台</small></h1>
         <p class="lede">把文件、搜索、整理、备份和 AI 收进一个 Windows 应用。复杂的事交给工具，危险的事交给你确认。</p>
         <div class="p-meta">
           <span class="pill on">Windows 10 / 11</span>
           <span class="pill">约 285 MB</span>
-          <span class="pill">本机优先</span>
+          <span class="pill">Local First</span>
           <span class="pill">中英双语</span>
         </div>
         <div class="hero-actions">
@@ -50,7 +61,7 @@
           <a class="btn btn-ghost" href="#features">查看功能</a>
         </div>
         <div class="hero-note">
-          <span><i></i>1,138,331 条索引实测</span>
+          <span><i></i>1,138,331 条索引（开发机实测）</span>
           <span><i></i>22 个可调用工具</span>
           <span><i></i>操作可撤销</span>
         </div>
@@ -106,8 +117,8 @@
         <h3>百万级索引，搜索像呼吸</h3>
         <p>建立一次本地索引，之后按名称、扩展名、分类、磁盘、大小、时间、目录任意组合筛选。结果分页、可排序，双击直接打开或定位。</p>
         <ul>
-          <li>1,138,331 条真实文件索引实测</li>
-          <li>常用搜索通常 0.01 秒级返回</li>
+          <li>1,138,331 条真实文件索引（V1.5.2 开发机）</li>
+          <li>常用搜索在开发机上通常 0.01 秒级返回，非所有设备保证</li>
           <li>支持图片内置预览，不必来回切窗口</li>
         </ul>
       </div>
@@ -146,7 +157,7 @@
         <ul>
           <li>知识库与 AI 助手共用同一套检索</li>
           <li>未命中就直说，不编造来源</li>
-          <li>文档正文默认不出本机</li>
+          <li>使用本地模型时，文档正文不出本机</li>
         </ul>
       </div>
       <div class="feature-media">
@@ -201,11 +212,42 @@
     </div>
   </section>
 
+  <section class="section wrap" id="specs">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Requirements &amp; Changelog</span>
+        <h2 class="h2">系统要求与更新记录</h2>
+      </div>
+      <p>版本只写已经发布的内容；当前版本 V1.5.2（2026-12-03）。</p>
+    </div>
+    <div class="doc-grid">
+      <article class="doc reveal">
+        <h3>系统要求</h3>
+        <ul class="steps-list">
+          <li>Windows 10 / 11，64 位。</li>
+          <li>约 300 MB 安装空间；索引与备份另计，取决于文件量。</li>
+          <li>本地 AI 需要 Ollama 或兼容的 OpenAI 接口；也可不启用 AI。</li>
+          <li>无需管理员权限，按当前用户安装。</li>
+          <li>安装包未签名，SmartScreen 可能提示；请核对 SHA-256。</li>
+        </ul>
+      </article>
+      <article class="doc reveal">
+        <h3>更新记录</h3>
+        <ul class="steps-list">
+          <li><b>V1.5.2</b> 2026-12-03：四套主题、中英文全覆盖、图标修复。</li>
+          <li><b>V1.5.1</b> 2026-12-03：临时文件意图修复、任务栏与托盘品牌统一。</li>
+          <li><b>V1.5.0</b> 2026-12-03：22 项工具、受控写操作、任务中心、AI 执行页、工作流、知识库问答、MCP、屏幕理解。</li>
+        </ul>
+        <a class="project-link" href="../updates/index.html">查看完整动态 <span>→</span></a>
+      </article>
+    </div>
+  </section>
+
   <section class="section wrap" id="download">
     <div class="download-panel reveal">
       <div>
         <h2>下载智枢 DeskPilot</h2>
-        <p>Windows 10 / 11 · 64 位。安装到当前用户目录，不需要管理员权限。首次运行若出现 SmartScreen，点“更多信息 → 仍要运行”。</p>
+        <p>Windows 10 / 11 · 64 位。安装到当前用户目录，不需要管理员权限。首次运行若出现 SmartScreen，点“更多信息 → 仍要运行”。</p><p class="small">使用文档：<a href="../support/index.html#docs">快速上手</a> · 问题反馈：<a href="../support/index.html#feedback">支持页</a></p>
         <div class="dl-meta">
           <span>版本 <b>V1.5.2</b> · 约 <b>285 MB</b></span>
           <span>SHA-256 <b class="mono">396DCAA9843D68AA77553AC4184ACDA499C01207C23304AF1735A6DA8AA5307C</b></span>
@@ -214,12 +256,12 @@
       </div>
       <div class="dl-side">
         <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe">下载安装包 <span>↓</span></a>
-        <p class="small">从 GitHub Releases 直接下载</p>
+        <p class="small">从 GitHub Releases 直接下载 · 未签名</p>
       </div>
     </div>
 
     <div class="pager">
-      <a href="../index.html#projects"><span>BACK</span><b>← 返回项目</b></a>
+      <a href="../products/index.html"><span>BACK</span><b>← 返回产品中心</b></a>
       <a href="suixin.html" style="text-align:right"><span>NEXT PROJECT</span><b>随心笔记 FreeMind →</b></a>
     </div>
   </section>
@@ -230,19 +272,20 @@
     <div class="foot-top">
       <div class="foot-brand">
         <img src="../assets/logo.svg" alt="">
-        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · 独立软件工作室</span></div>
+        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
       </div>
       <div class="foot-links">
-        <a href="../index.html#projects">项目</a>
-        <a href="../index.html#vision">愿景</a>
-        <a href="../index.html#culture">文化</a>
-        <a href="../index.html#team">团队</a>
+        <a href="../products/index.html">产品</a>
+        <a href="../ai-lab/index.html">AI Lab</a>
+        <a href="../updates/index.html">动态</a>
+        <a href="../about/index.html">关于</a>
+        <a href="../support/index.html">支持</a>
         <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
-      <span>本机优先 · 数据不出电脑</span>
+      <span>Local First · 本地优先，云端可选</span>
     </div>
   </div>
 </footer>

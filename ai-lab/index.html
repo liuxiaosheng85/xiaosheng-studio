@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Lab · 晓笙同学技术开发团队</title>
+<meta name="description" content="AI Agent、本地模型、桌面自动化、语音与数字创作的研究记录，按真实阶段标注，不冒充已发布产品。">
+<meta property="og:title" content="AI Lab · 晓笙同学技术开发团队">
+<meta property="og:description" content="AI Agent、本地模型、桌面自动化、语音与数字创作的研究记录，按真实阶段标注，不冒充已发布产品。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../shots/filepilot-home.jpg">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo.svg" alt="晓笙同学技术开发团队">
+      <span>晓笙同学 <span>技术开发团队</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <div class="nav-drop">
+        <a href="../products/index.html" aria-haspopup="true" class="">产品 <span class="caret">▾</span></a>
+        <div class="drop-panel">
+          <a href="../products/index.html">全部产品<small>已发布的两款软件</small></a>
+          <a href="../projects/deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
+          <a href="../projects/suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
+        </div>
+      </div>
+      <a href="../ai-lab/index.html" class="active">AI Lab</a>
+      <a href="../updates/index.html" class="">动态</a>
+      <a href="../about/index.html" class="">关于</a>
+      <a href="../support/index.html" class="">支持</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+  <header class="page-hero wrap">
+    <span class="eyebrow">AI Lab · 实验室</span>
+    <h1 class="display sm">技术探索，不冒充产品</h1>
+    <p class="lede">这里记录我们在 AI 与桌面自动化上的研究方向。每项都标注真实阶段：已交付、原型、研究或构想。没有进展的，不会写成即将发布。</p>
+  </header>
+
+  <section class="wrap lab-grid">
+    <article class="lab-card reveal">
+      <div class="lab-head"><span class="status released">已交付</span><span class="mono">01</span></div>
+      <h2>AI Agent</h2>
+      <p class="product-sub">任务规划 · 工具调用 · 多步骤执行</p>
+      <p>模型只输出计划，程序负责工具白名单、参数校验、步数上限与失败处理；执行结果以工具真实返回为准。</p>
+      <dl class="facts"><div><dt>已完成</dt><dd>DeskPilot 内置只读多步执行、预览确认与任务记录</dd></div></dl>
+    </article>
+
+    <article class="lab-card reveal">
+      <div class="lab-head"><span class="status released">已交付</span><span class="mono">02</span></div>
+      <h2>Local AI</h2>
+      <p class="product-sub">Ollama · 本地推理 · 数据不出本机</p>
+      <p>默认使用本机模型；也可切换到兼容的云端接口。发送给模型的内容限定为完成当前请求所必需的部分。</p>
+      <dl class="facts"><div><dt>已完成</dt><dd>DeskPilot / FreeMind 的本地模型接入与连接测试</dd></div></dl>
+    </article>
+
+    <article class="lab-card reveal">
+      <div class="lab-head"><span class="status research">研究中</span><span class="mono">03</span></div>
+      <h2>Desktop Automation</h2>
+      <p class="product-sub">界面理解 · 操作建议</p>
+      <p>从屏幕文字理解当前界面，给出可执行建议；目前只做建议，不自动点击、不自动提交。</p>
+      <dl class="facts"><div><dt>已完成</dt><dd>截图文案 OCR 与建议生成原型</dd></div><div><dt>下一步</dt><dd>多窗口与高 DPI 场景验证</dd></div></dl>
+    </article>
+
+    <article class="lab-card reveal">
+      <div class="lab-head"><span class="status prototype">原型</span><span class="mono">04</span></div>
+      <h2>Voice Assistant</h2>
+      <p class="product-sub">语音输入 · 语音控制</p>
+      <p>Windows 本机离线听写已可用；连续对话与语音指令仍在验证，不作为正式功能承诺。</p>
+      <dl class="facts"><div><dt>已完成</dt><dd>全局快捷键唤起、离线听写、转交 AI</dd></div></dl>
+    </article>
+
+    <article class="lab-card reveal">
+      <div class="lab-head"><span class="status concept">构想中</span><span class="mono">05</span></div>
+      <h2>AI Creativity</h2>
+      <p class="product-sub">图像 · 视频 · 数字内容</p>
+      <p>面向个人创作的内容生成与整理。目前只有方向，没有可发布版本，也不会出现在产品下载区。</p>
+      <dl class="facts"><div><dt>状态</dt><dd>方向评估中</dd></div></dl>
+    </article>
+  </section>
+
+  <section class="wrap note-band reveal">
+    <b>说明</b>
+    <p>AI Lab 的内容是研发记录，不是产品目录。涉及文件移动、覆盖或删除的能力，即使进入原型，也必须保留预览、确认与回滚；不可逆操作不会交给 AI 自动执行。</p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="../assets/logo.svg" alt="">
+        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
+      </div>
+      <div class="foot-links">
+        <a href="../products/index.html">产品</a>
+        <a href="../ai-lab/index.html">AI Lab</a>
+        <a href="../updates/index.html">动态</a>
+        <a href="../about/index.html">关于</a>
+        <a href="../support/index.html">支持</a>
+        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
+      <span>Local First · 本地优先，云端可选</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>

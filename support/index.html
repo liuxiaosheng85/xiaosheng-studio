@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 · 晓笙同学技术开发团队</title>
+<meta name="description" content="智枢 DeskPilot 与随心笔记 FreeMind 的下载、快速上手、常见问题与反馈入口。">
+<meta property="og:title" content="支持 · 晓笙同学技术开发团队">
+<meta property="og:description" content="智枢 DeskPilot 与随心笔记 FreeMind 的下载、快速上手、常见问题与反馈入口。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../shots/filepilot-home.jpg">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="page-support">
+<a class="skip" href="#main">跳到主要内容</a>
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo.svg" alt="晓笙同学技术开发团队">
+      <span>晓笙同学 <span>技术开发团队</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <div class="nav-drop">
+        <a href="../products/index.html" aria-haspopup="true" class="">产品 <span class="caret">▾</span></a>
+        <div class="drop-panel">
+          <a href="../products/index.html">全部产品<small>已发布的两款软件</small></a>
+          <a href="../projects/deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
+          <a href="../projects/suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
+        </div>
+      </div>
+      <a href="../ai-lab/index.html" class="">AI Lab</a>
+      <a href="../updates/index.html" class="">动态</a>
+      <a href="../about/index.html" class="">关于</a>
+      <a href="../support/index.html" class="active">支持</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+  <header class="page-hero wrap">
+    <span class="eyebrow">Support · 支持</span>
+    <h1 class="display sm">下载、文档与反馈</h1>
+    <p class="lede">先看快速上手，再查常见问题；仍未解决，就到 GitHub 提 Issue，或通过抖音、公众号留言。</p>
+  </header>
+
+  <section class="wrap support-grid">
+    <a class="support-card reveal" href="#downloads"><b>下载安装</b><span>两款软件的正式版本与校验值</span></a>
+    <a class="support-card reveal" href="#docs"><b>使用文档</b><span>启动、索引、AI 与备份的快速上手</span></a>
+    <a class="support-card reveal" href="#faq"><b>常见问题</b><span>安装、杀软提示、模型连接与数据位置</span></a>
+    <a class="support-card reveal" href="#feedback"><b>问题反馈</b><span>GitHub Issue 与社交平台留言</span></a>
+  </section>
+
+  <section class="section wrap" id="downloads">
+    <div class="section-head reveal"><div><span class="eyebrow">Downloads</span><h2 class="h2">正式版本</h2></div></div>
+    <div class="dl-list">
+      <div class="dl-row reveal">
+        <div><b>智枢 DeskPilot</b><span>V1.5.2 · Windows 10/11 x64 · 约 285 MB</span></div>
+        <div class="dl-actions">
+          <a class="btn btn-primary sm" href="https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe">下载</a>
+          <a class="btn btn-ghost sm" href="../projects/deskpilot.html">详情</a>
+        </div>
+      </div>
+      <div class="dl-row reveal">
+        <div><b>随心笔记 FreeMind</b><span>V1.02 · Windows 10/11 + WebView2 · 约 461 MB</span></div>
+        <div class="dl-actions">
+          <a class="btn btn-primary sm" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.02.msi">下载</a>
+          <a class="btn btn-ghost sm" href="../projects/suixin.html">详情</a>
+        </div>
+      </div>
+    </div>
+    <p class="note">安装包均未做代码签名，Windows SmartScreen 可能提示；可核对产品详情页的 SHA-256 后再安装。</p>
+  </section>
+
+  <section class="section wrap" id="docs">
+    <div class="section-head reveal"><div><span class="eyebrow">Documentation</span><h2 class="h2">快速上手</h2></div></div>
+    <div class="doc-grid">
+      <article class="doc reveal">
+        <h3>智枢 DeskPilot</h3>
+        <ol class="steps-list">
+          <li>安装后首次启动，选择要建立索引的磁盘或目录。</li>
+          <li>等待扫描完成；搜索、空间分析与重复检测都基于本地索引。</li>
+          <li>在「系统设置 → AI 接入」启用本地 Ollama 或兼容接口。</li>
+          <li>在「AI 执行」用一句话描述目标；写操作会先生成预览。</li>
+          <li>确认预览后才移动或备份；批次可在操作记录中撤销。</li>
+        </ol>
+        <p class="small">数据目录：<code>%LOCALAPPDATA%\FilePilot</code>（历史名称，兼容保留，未更改）。</p>
+        <a class="project-link" href="../docs/deskpilot-manual.html">完整使用手册 →</a>
+      </article>
+      <article class="doc reveal">
+        <h3>随心笔记 FreeMind</h3>
+        <ol class="steps-list">
+          <li>安装并启动；首次可选择数据保存位置并设置应用锁。</li>
+          <li>在笔记模块建立分类、标签与双向链接。</li>
+          <li>计划模块支持待办、日历、倒数日、习惯与番茄钟。</li>
+          <li>AI 面板可接本地 Ollama 或兼容的云端接口。</li>
+          <li>设置中开启每日备份；整库加密后请妥善保存口令。</li>
+        </ol>
+        <p class="small">数据目录：<code>%LOCALAPPDATA%\SuiXinNotes\data</code>。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="faq">
+    <div class="section-head reveal"><div><span class="eyebrow">FAQ</span><h2 class="h2">常见问题</h2></div></div>
+    <div class="faq">
+      <details class="reveal"><summary>安装时 Windows 提示“未知发布者”怎么办？</summary><p>安装包尚未做代码签名，SmartScreen 会提示。确认文件来自本页或 GitHub Releases 后，点“更多信息 → 仍要运行”。可在产品详情页核对 SHA-256。</p></details>
+      <details class="reveal"><summary>AI 功能必须联网吗？</summary><p>不必须。默认使用本地 Ollama；也可以在设置中切换到兼容的云端接口。使用云端时，完成请求所必需的对话或片段会发送给所选服务商，具体取决于你触发的功能与配置。</p></details>
+      <details class="reveal"><summary>我的文件会被上传吗？</summary><p>文件索引、知识库与任务数据默认保存在本机。只有你主动使用云端 AI，或让 AI 阅读某段内容时，相关片段才可能发送。可在设置中保持本地模型以避免外发。</p></details>
+      <details class="reveal"><summary>删除的文件能恢复吗？</summary><p>文件删除走 Windows 回收站；应用内整理与重命名会写入操作记录，支持按批次撤销。备份中心可恢复历史备份。不可逆操作会在界面明确提示。</p></details>
+      <details class="reveal"><summary>卸载会删除我的数据吗？</summary><p>不会。卸载只移除程序与快捷方式，数据目录保留。需要彻底清除时请手动删除对应目录，并先自行备份。</p></details>
+      <details class="reveal"><summary>支持哪些系统？</summary><p>目前仅支持 64 位 Windows 10 / 11。随心笔记需要 WebView2 运行时（多数系统已自带）。未验证 32 位、ARM 与 macOS。</p></details>
+    </div>
+  </section>
+
+  <section class="section wrap" id="feedback">
+    <div class="section-head reveal"><div><span class="eyebrow">Feedback</span><h2 class="h2">反馈与联系</h2></div></div>
+    <div class="feedback-grid">
+      <div class="doc reveal">
+        <h3>GitHub Issue</h3>
+        <p>适合可复现的 Bug、功能建议与技术讨论。请附版本号、系统版本与操作步骤。</p>
+        <ul>
+          <li>软件名称与版本号（如 DeskPilot V1.5.2）</li>
+          <li>Windows 版本与安装方式</li>
+          <li>最小复现步骤</li>
+          <li>截图或错误提示（如有）</li>
+        </ul>
+        <a class="btn btn-primary sm" href="https://github.com/liuxiaosheng85/xiaosheng-studio/issues" target="_blank" rel="noopener">提交 Issue ↗</a>
+      </div>
+      <div class="doc reveal">
+        <h3>社交平台</h3>
+        <p>抖音与公众号可留言；版本更新和演示会优先发在这两个入口。</p>
+        <div class="contact mini-contact">
+          <figure><img src="../shots/douyin.png" alt="抖音二维码"><figcaption><b>抖音</b></figcaption></figure>
+          <figure><img src="../shots/wechat.png" alt="公众号二维码"><figcaption><b>公众号</b></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="../assets/logo.svg" alt="">
+        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
+      </div>
+      <div class="foot-links">
+        <a href="../products/index.html">产品</a>
+        <a href="../ai-lab/index.html">AI Lab</a>
+        <a href="../updates/index.html">动态</a>
+        <a href="../about/index.html">关于</a>
+        <a href="../support/index.html">支持</a>
+        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
+      <span>Local First · 本地优先，云端可选</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
