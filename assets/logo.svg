@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="晓笙同学技术开发团队">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset=".55" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E2430"/>
+      <stop offset="1" stop-color="#08131C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#sky)"/>
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="17.25" fill="none" stroke="rgba(94,234,212,.28)" stroke-width="1.5"/>
+  <circle cx="32" cy="31" r="12" fill="url(#dawn)"/>
+  <circle cx="32" cy="31" r="12" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
+  <path d="M11 44h42" stroke="#EAFDF9" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M19 52h26" stroke="#EAFDF9" stroke-width="3.2" stroke-linecap="round" opacity=".45"/>
+</svg>
