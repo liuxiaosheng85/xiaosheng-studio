@@ -343,7 +343,10 @@ body.menu-open{overflow:hidden}
 .crumb span{opacity:.5}
 
 .p-hero{padding-top:calc(var(--nav-h) + 60px)}
-.p-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:center}
+.p-hero-grid{display:grid;grid-template-columns:1fr;gap:clamp(28px,3.4vw,44px);align-items:center}
+.p-hero-grid>div:first-child{max-width:900px}
+.p-hero-grid .screen{border-radius:18px}
+.p-hero-grid .screen::after{border-radius:18px}
 .p-meta{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:11.5px;color:var(--muted)}
 .flip{transform:scaleX(-1)}
