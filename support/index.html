@@ -72,6 +72,13 @@
           <a class="btn btn-ghost sm" href="../projects/suixin.html">详情</a>
         </div>
       </div>
+      <div class="dl-row reveal">
+        <div><b>客序 KeXu 客户管理</b><span>V0.1.0 · Windows 10/11 x64 · 本地存储 · 约 3.9 MB</span></div>
+        <div class="dl-actions">
+          <a class="btn btn-primary sm" href="../installer/KeXu_0.1.0_x64-setup.exe">下载</a>
+          <a class="btn btn-ghost sm" href="../docs/kexu-manual.html">使用手册</a>
+        </div>
+      </div>
     </div>
     <p class="note">安装包均未做代码签名，Windows SmartScreen 可能提示；可核对产品详情页的 SHA-256 后再安装。</p>
   </section>
@@ -102,6 +109,18 @@
         </ol>
         <p class="small">数据目录：<code>%LOCALAPPDATA%\SuiXinNotes\data</code>。</p>
         <a class="project-link" href="../docs/freemind-manual.html">完整使用手册 →</a>
+      </article>
+      <article class="doc reveal">
+        <h3>客序 KeXu 客户管理</h3>
+        <ol class="steps-list">
+          <li>安装后首次启动使用管理员账号 <code>admin / admin123</code> 登录，登录页可勾选「保持登录」7 / 14 / 30 天。</li>
+          <li>到「系统设置 → 公司与品牌」填写公司名称，登录页与标题栏会同步显示。</li>
+          <li>「账号与权限」创建团队成员（管理员 / 公司负责人 / 销售主管 / 销售），「团队管理」分组并指定负责人。</li>
+          <li>客户、线索、跟进、待办、订单收款按角色隔离：销售看本人与公海，主管看团队，公司负责人只看公司汇总。</li>
+          <li>数据保存在本机 SQLite，「系统设置 → 数据备份与恢复」可一键备份；AI 助手支持本地 Ollama 或云端模型。</li>
+        </ol>
+        <p class="small">数据目录：<code>%APPDATA%\KeXu</code>；首次登录后请立即修改默认密码。</p>
+        <a class="project-link" href="../docs/kexu-manual.html">查看完整使用手册 →</a>
       </article>
     </div>
   </section>

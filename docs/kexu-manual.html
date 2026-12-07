@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>客序 KeXu 使用手册 · v0.1.0</title>
+<style>
+  :root {
+    --navy: #1f3a4c;
+    --blue: #2f6be0;
+    --ink: #16232e;
+    --body: #2b4157;
+    --muted: #5b7186;
+    --line: #dbe4ee;
+    --bg: #f6f8fb;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    color: var(--body);
+    background: var(--bg);
+    font-size: 14px;
+    line-height: 1.75;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 32px 28px 72px; }
+  header.cover {
+    background: linear-gradient(135deg, #16232e 0%, #1f3a4c 55%, #24476b 100%);
+    color: #fff;
+    border-radius: 18px;
+    padding: 34px 36px;
+    margin-bottom: 28px;
+  }
+  header.cover .logo { display: flex; align-items: center; gap: 14px; }
+  header.cover .mark {
+    width: 46px; height: 46px; border-radius: 12px;
+    background: rgba(255,255,255,.12);
+    display: grid; place-items: center;
+    font-size: 22px; font-weight: 700; letter-spacing: 1px;
+    border: 1px solid rgba(255,255,255,.22);
+  }
+  header.cover h1 { margin: 0; font-size: 24px; letter-spacing: .5px; }
+  header.cover .en { font-size: 11px; letter-spacing: .32em; color: #a9bdd2; margin-top: 4px; }
+  header.cover p { margin: 14px 0 0; color: #cfdcea; font-size: 13px; }
+  header.cover .meta { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+  header.cover .meta span {
+    background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16);
+    border-radius: 999px; padding: 3px 12px; font-size: 12px; color: #e6eff8;
+  }
+
+  nav.toc {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 22px; margin-bottom: 26px;
+    columns: 2; column-gap: 32px;
+  }
+  nav.toc h2 { margin: 0 0 10px; font-size: 14px; color: var(--navy); column-span: all; letter-spacing: .04em; }
+  nav.toc a { color: var(--body); text-decoration: none; display: block; padding: 3px 0; font-size: 13px; }
+  nav.toc a:hover { color: var(--blue); }
+
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 22px 26px; margin-bottom: 18px;
+    break-inside: avoid;
+  }
+  section > h2 {
+    margin: 0 0 14px; font-size: 18px; color: var(--ink);
+    padding-bottom: 10px; border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 15px; color: var(--navy); margin: 20px 0 8px; }
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0 8px 22px; padding: 0; }
+  li { margin: 4px 0; }
+  code {
+    background: #eef3f9; color: #1b4f9c; border-radius: 5px;
+    padding: 1px 6px; font-family: Consolas, "Cascadia Mono", monospace; font-size: 12.5px;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 13px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f1f5fa; color: var(--navy); font-weight: 600; }
+  tbody tr:nth-child(even) { background: #fafcfe; }
+  .tip, .warn {
+    border-left: 3px solid var(--blue); background: #f2f7fe;
+    padding: 10px 14px; border-radius: 0 8px 8px 0; margin: 12px 0; font-size: 13px;
+  }
+  .warn { border-color: #c08a2e; background: #fdf7e9; }
+  .kbd {
+    display: inline-block; border: 1px solid #c6d2e0; border-bottom-width: 2px;
+    border-radius: 5px; padding: 0 6px; font-size: 12px; background: #fff; color: var(--ink);
+  }
+  footer {
+    text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px;
+    padding-top: 18px; border-top: 1px solid var(--line);
+  }
+  @media (max-width: 720px) { nav.toc { columns: 1; } .wrap { padding: 20px 14px 48px; } }
+  @media print {
+    body { background: #fff; font-size: 12px; }
+    .wrap { max-width: none; padding: 0; }
+    header.cover { border-radius: 0; }
+    section { border: none; padding: 0 0 12px; margin-bottom: 12px; break-inside: auto; }
+    section > h2 { break-after: avoid; }
+    nav.toc { break-after: page; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+<a class="back-site" href="../support/index.html">← 返回支持页</a>
+<style>
+.back-site{position:fixed;left:16px;bottom:14px;z-index:999;font-size:12px;color:#9fb3c8;text-decoration:none;
+  padding:6px 12px;border:1px solid rgba(159,179,200,.28);border-radius:999px;background:rgba(8,14,24,.82)}
+.back-site:hover{color:#fff;border-color:rgba(159,179,200,.5)}
+@media print{.back-site{display:none}}
+</style>
+<div class="wrap">
+
+  <header class="cover">
+    <div class="logo">
+      <div class="mark">序</div>
+      <div>
+        <h1>客序 KeXu 使用手册</h1>
+        <div class="en">KE XU · CUSTOMER MANAGEMENT</div>
+      </div>
+    </div>
+    <p>让客户管理更简单。本手册覆盖从安装登录到客户、线索、跟进、待办、订单收款、报表与系统设置的全部操作。</p>
+    <div class="meta">
+      <span>版本 v0.1.0</span>
+      <span>Windows 桌面版</span>
+      <span>本地离线存储</span>
+      <span>2026-12-06</span>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <h2>目录</h2>
+    <a href="#s1">1. 产品概览</a>
+    <a href="#s2">2. 安装与启动</a>
+    <a href="#s3">3. 登录与账号</a>
+    <a href="#s4">4. 工作台</a>
+    <a href="#s5">5. 客户管理</a>
+    <a href="#s6">6. 联系人</a>
+    <a href="#s7">7. 线索管理</a>
+    <a href="#s8">8. 跟进记录</a>
+    <a href="#s9">9. 待办事项</a>
+    <a href="#s10">10. 订单与收款</a>
+    <a href="#s11">11. 报表统计</a>
+    <a href="#s12">12. Excel 导入导出</a>
+    <a href="#s13">13. 数据备份与恢复</a>
+    <a href="#s14">14. 系统设置</a>
+    <a href="#s15">15. 权限说明</a>
+    <a href="#s16">16. 常见问题</a>
+  </nav>
+
+  <section id="s1">
+    <h2>1. 产品概览</h2>
+    <p>客序 KeXu 是一套轻量的客户关系管理桌面软件，面向个人销售、小型贸易公司、工作室与销售团队。所有数据保存在本机，无需联网即可使用。</p>
+    <table>
+      <tr><th style="width:140px">名称</th><td>客序 KeXu（全称：客序 KeXu 客户管理系统）</td></tr>
+      <tr><th>版本</th><td>v0.1.0（Windows 桌面版，安装包 <code>KeXu_0.1.0_x64-setup.exe</code>）</td></tr>
+      <tr><th>核心模块</th><td>客户 / 联系人 / 线索 / 跟进 / 待办 / 商品 / 订单收款 / 报表 / 导入导出 / 系统设置</td></tr>
+      <tr><th>数据位置</th><td><code>%APPDATA%\KeXu\kexu.db</code>（SQLite，WAL 模式）</td></tr>
+      <tr><th>备份位置</th><td><code>%APPDATA%\KeXu\backups\</code></td></tr>
+      <tr><th>开发团队</th><td>晓笙同学技术开发团队</td></tr>
+    </table>
+    <div class="tip">首次启动会自动创建数据库并写入 3 个演示账号与少量示例数据，便于快速上手；正式使用前请修改密码并清理示例数据。</div>
+  </section>
+
+  <section id="s2">
+    <h2>2. 安装与启动</h2>
+    <ol>
+      <li>双击 <code>KeXu_0.1.0_x64-setup.exe</code>，按提示完成安装（默认安装到当前用户目录，无需管理员权限）。</li>
+      <li>安装完成后，开始菜单出现「KeXu」，桌面/开始菜单快捷方式均可启动。</li>
+      <li>首次启动会先显示登录页，使用默认管理员账号登录。</li>
+    </ol>
+    <table>
+      <tr><th>账号</th><th>密码</th><th>角色</th></tr>
+      <tr><td><code>admin</code></td><td><code>admin123</code></td><td>管理员（全部功能）</td></tr>
+      <tr><td><code>zhangwei</code></td><td><code>demo1234</code></td><td>销售主管</td></tr>
+      <tr><td><code>lina</code></td><td><code>demo1234</code></td><td>销售</td></tr>
+    </table>
+    <h3>窗口与托盘</h3>
+    <ul>
+      <li>窗口为无边框深色玻璃风格，拖动顶部标题栏可移动窗口，右上角为最小化 / 最大化 / 关闭。</li>
+      <li>点击关闭按钮不会退出程序，而是<b>最小化到系统托盘</b>，待办提醒继续生效。</li>
+      <li>托盘图标左键单击 = 打开主界面；托盘菜单可「打开主界面 / 查看今日待办 / 退出客序」。</li>
+      <li>也可以从右上角用户菜单选择「退出客序」完全退出。</li>
+    </ul>
+  </section>
+
+  <section id="s3">
+    <h2>3. 登录与账号</h2>
+    <h3>登录</h3>
+    <ul>
+      <li>输入账号与密码，回车或点击「登录」。</li>
+      <li>勾选「记住账号」会在本机保存账号名（不保存密码、不保持登录状态），下次打开自动回填；管理员与普通账号都适用，同一台电脑会记住最后一次登录的账号。</li>
+      <li>账号或密码错误时，表单上方会显示红色提示。</li>
+      <li>登录窗口为独立小窗（约 840×580，居中显示，登录后自动切换为主界面尺寸），两栏布局：左侧品牌区、右侧表单，无卡片外框；右上角关闭按钮同样会最小化到托盘；右下角标注开发团队。</li>
+    </ul>
+    <h3>修改密码</h3>
+    <ol>
+      <li>进入左侧栏「账号与权限 → 我的资料」。</li>
+      <li>点击「修改登录密码」，输入当前密码、新密码（至少 8 位）、确认新密码。</li>
+      <li>点击「保存新密码」，下次登录使用新密码。</li>
+    </ol>
+    <div class="warn">密码使用 Argon2id 哈希存储，无法找回。忘记密码需由管理员在「用户管理」中重置。</div>
+  </section>
+
+  <section id="s4">
+    <h2>4. 工作台</h2>
+    <p>登录后的首页，用于快速了解当天需要处理的事项：</p>
+    <ul>
+      <li><b>业务统计卡片</b>：管理员 / 主管看到「客户总数、跟进中线索、今日待办、待收金额」；销售看到「我的客户、我的跟进中线索、今日待办、我的待收」，数字只统计本人负责的数据。</li>
+      <li><b>最新客户 / 今日待办</b>：销售视图右侧展示本人最近 5 位私海客户与今日待办；管理员左侧展示最近登录记录。</li>
+      <li><b>业务模块</b>：客户、线索、待办、订单（销售不含报表）等入口卡片。</li>
+    </ul>
+    <div class="tip">工作台不展示账号统计、版本与技术栈等系统信息，只保留与业务相关的内容；系统信息在「系统设置」与「关于客序」查看。</div>
+  </section>
+
+  <section id="s5">
+    <h2>5. 客户管理</h2>
+    <h3>查看与筛选</h3>
+    <ul>
+      <li>顶部四个 KPI：客户总数、私海客户、公海客户、本月新增（含成交数）。</li>
+      <li>支持按客户名称 / 编号 / 电话 / 联系人搜索（输入即查），并按状态、等级、来源筛选。</li>
+    </ul>
+    <h3>新增客户</h3>
+    <ol>
+      <li>点击右上角「新增客户」。</li>
+      <li>填写客户名称（必填）、简称、类型（企业 / 个人）、来源、等级（A–D）、行业、地区、联系方式、地址、状态等。</li>
+      <li>保存后自动生成客户编号：<code>KH + 日期 + 序号</code>，例如 <code>KH20261206-001</code>。</li>
+    </ol>
+    <p>「私海」客户默认归属当前登录用户；选择「公海」则不设负责人，供团队领取。</p>
+    <h3>公海领取</h3>
+    <p>状态为「公海」的客户，操作列会出现「领取」按钮，点击后客户转入私海并归属当前用户。若管理员设置了单人私海上限，超限会被拦截。</p>
+    <h3>详情与打印</h3>
+    <ul>
+      <li>点击客户名称打开详情抽屉：完整档案、联系人列表、跟进时间线。</li>
+      <li>抽屉右上角「打印档案」可生成 A4 排版页面，用于打印或另存 PDF。</li>
+    </ul>
+    <h3>删除</h3>
+    <p>删除为逻辑删除（可在数据库中恢复），客户的联系人会一并隐藏。</p>
+  </section>
+
+  <section id="s6">
+    <h2>6. 联系人</h2>
+    <ul>
+      <li>在客户详情抽屉的「联系人」区域点击「新增联系人」。</li>
+      <li>可填写姓名、性别、职务、手机、座机、邮箱、微信、备注。</li>
+      <li>勾选「设为主要联系人」后会取消该客户其他联系人的主要标记。</li>
+      <li>联系人卡片支持编辑与删除；主要联系人会显示「主要」标签。</li>
+    </ul>
+  </section>
+
+  <section id="s7">
+    <h2>7. 线索管理</h2>
+    <h3>录入线索</h3>
+    <p>点击「新增线索」，填写线索名称（必填）、公司、联系人、电话、邮箱、来源、等级、需求描述等。编号自动生成为 <code>XS + 日期 + 序号</code>。</p>
+    <h3>状态与公海</h3>
+    <table>
+      <tr><th style="width:110px">状态</th><th>说明</th></tr>
+      <tr><td>公海</td><td>未分配，任何登录用户可「领取」，领取后变为「跟进中」</td></tr>
+      <tr><td>跟进中</td><td>已归属某位销售，继续跟进</td></tr>
+      <tr><td>已转客户</td><td>已转化为客户档案，状态锁定，不再重复转化</td></tr>
+      <tr><td>已关闭</td><td>暂无价值或已放弃</td></tr>
+    </table>
+    <h3>一键转客户</h3>
+    <ol>
+      <li>在线索行点击「转客户」，确认后系统自动创建客户档案。</li>
+      <li>客户名称取线索的公司名（无公司名时取线索名称），状态为私海，负责人为当前用户，备注记录来源线索编号与需求。</li>
+      <li>若线索填写了联系人，会同步创建为主要联系人。</li>
+      <li>转换成功后，线索显示「已转客户」及对应的客户编号。</li>
+    </ol>
+  </section>
+
+  <section id="s8">
+    <h2>8. 跟进记录</h2>
+    <ul>
+      <li>客户与线索详情抽屉内都有「跟进记录」时间线。</li>
+      <li>点击「记录跟进」，选择方式（电话 / 拜访 / 微信 / 邮件 / 其他），填写跟进内容，可设置下次跟进时间。</li>
+      <li>勾选「同时生成待办提醒」时，系统会在下次跟进时间自动创建一条待办（标题「跟进：客户名」）。</li>
+      <li>记录人可删除自己的跟进记录，管理员可删除全部。</li>
+    </ul>
+    <div class="tip">公海自动回收按「最后一次跟进时间」计算，持续记录跟进能避免客户被回收。</div>
+  </section>
+
+  <section id="s9">
+    <h2>9. 待办事项</h2>
+    <h3>新建待办</h3>
+    <ol>
+      <li>进入「待办事项 → 新增待办」。</li>
+      <li>填写标题、类型（跟进 / 回访 / 签约 / 收款 / 其他）、优先级（高 / 中 / 低）、截止时间、提醒时间。</li>
+      <li>可关联客户或线索，列表会显示关联对象名称与编号。</li>
+    </ol>
+    <h3>视图与提醒</h3>
+    <ul>
+      <li>顶部 KPI：待办中、今日到期、已逾期、今日完成。</li>
+      <li>分段筛选：全部 / 今日 / 逾期 / 已完成；逾期行会显示「逾期 N 天」。</li>
+      <li>勾选行首复选框即可标记完成，再次点击可恢复。</li>
+      <li>提醒时间到达后，应用内弹出提示，同时发送 Windows 系统通知；应用隐藏在托盘时同样提醒。</li>
+    </ul>
+    <h3>待办看板</h3>
+    <ul>
+      <li>侧栏「待办看板」以四列展示：已逾期、今日到期、待办中、已完成，列头显示数量。</li>
+      <li>卡片显示标题、负责人、关联对象、截止时间；逾期时间标红。</li>
+      <li>在「待办中」与「已完成」之间拖拽卡片即可切换状态，双击卡片同样可以完成 / 恢复。</li>
+      <li>看板与列表使用同一份数据，任一处的修改另一处会同步刷新。</li>
+    </ul>
+    <h3>共享与催办</h3>
+    <ul>
+      <li>新建 / 编辑待办时可设置「可见范围」：<b>仅自己</b>（默认）或 <b>共享给团队</b>；共享项在列表中带绿色「共享」标签。</li>
+      <li>同团队成员的共享待办彼此可见，私有待办只有本人可见（管理员与公司负责人不查看个人待办）。</li>
+      <li>主管可在下属待办行点击「催办提醒」并附最多 200 字说明；被催办项显示橙色「催办 N」计数。</li>
+      <li>被催办人在「待办事项」页顶部会看到琥珀色提醒条，可点「收到」或「处理中」回执，处理回执后提醒条消失。</li>
+    </ul>
+    <div class="warn">提醒依赖程序运行。完全退出客序后不会再提醒；可在设置中开启「开机自启」。</div>
+  </section>
+
+  <section id="s10">
+    <h2>10. 订单与收款</h2>
+    <h3>商品目录</h3>
+    <p>订单页右上角「商品管理」可维护商品 / 服务：名称、规格、单位、分类、售价、成本、状态（在售 / 停售）。列表显示毛利率，便于报价参考。</p>
+    <h3>创建订单</h3>
+    <ol>
+      <li>进入「订单收款 → 新增订单」。</li>
+      <li>选择客户（可搜索）、签订日期，按需填写优惠金额。</li>
+      <li>添加商品明细：从商品目录选择会自动带出售价，也可直接手填名称与单价；填写数量后自动计算小计。</li>
+      <li>设置收款期数（0–24）与首期日期，系统按应收金额平均分摊（余数计入末期），到期日按月递推。</li>
+      <li>保存后生成订单号 <code>DD + 日期 + 序号</code>。</li>
+    </ol>
+    <h3>登记收款</h3>
+    <ul>
+      <li>打开订单详情，收款计划中每一期都有「收款」按钮。</li>
+      <li>填写金额（默认该期余额，不可超过余额）、收款日期、方式（现金 / 转账 / 支票 / 其他）、账户与备注。</li>
+      <li>收款编号自动生成 <code>SK + 日期 + 序号</code>；全部期次收清后订单自动变为「已完成」。</li>
+      <li>删除收款会回冲对应期次金额，并恢复订单状态。</li>
+    </ul>
+    <h3>打印 / PDF</h3>
+    <p>订单详情右上角「打印 / PDF」生成 A4 报价 / 收款单（含明细、计划、已收款与签字栏），使用浏览器打印对话框可另存为 PDF。</p>
+    <div class="tip">金额在数据库中以「分」为单位存储，界面按元显示，避免小数误差。</div>
+  </section>
+
+  <section id="s11">
+    <h2>11. 报表统计</h2>
+    <ul>
+      <li>经营 KPI：客户数、成交客户、线索转化率、近 30 天跟进数。</li>
+      <li>图表：客户状态分布、客户等级分布、线索状态分布、待办完成情况、近 6 个月新增趋势、客户来源 TOP6。</li>
+      <li>右上角「导出报表」生成包含 6 个工作表的 Excel（经营概览 / 客户状态 / 客户等级 / 客户来源 / 线索状态 / 业务趋势）。</li>
+    </ul>
+  </section>
+
+  <section id="s12">
+    <h2>12. Excel 导入导出</h2>
+    <h3>导出</h3>
+    <p>客户、线索列表右上角「导出」会导出<b>全部记录</b>（不只当前页），统一保存到系统下载目录，文件名形如 <code>客序客户档案-20261206.xlsx</code>，成功后提示完整路径。</p>
+    <h3>导入客户</h3>
+    <ol>
+      <li>客户页点击「导入」。</li>
+      <li>先下载「导入模板」，按表头填写数据（客户名称必填）。</li>
+      <li>拖拽或选择 <code>.xlsx / .xls</code> 文件，系统解析并预览前 5 行。</li>
+      <li>确认导入后显示成功条数与失败明细（第几行、失败原因）。</li>
+    </ol>
+    <table>
+      <tr><th style="width:130px">校验项</th><th>规则</th></tr>
+      <tr><td>客户名称</td><td>必填，最长 128 字；同名客户会被跳过并提示</td></tr>
+      <tr><td>状态 / 等级 / 类型</td><td>状态限公海 / 私海 / 成交 / 流失；等级 A–D；类型企业 / 个人</td></tr>
+      <tr><td>负责人</td><td>填写登录账号（username），账号不存在则该行失败</td></tr>
+    </table>
+  </section>
+
+  <section id="s13">
+    <h2>13. 数据备份与恢复</h2>
+    <h3>备份</h3>
+    <p>「系统设置 → 数据备份与恢复 → 备份」，生成一致性快照到 <code>%APPDATA%\KeXu\backups\kexu-时间戳.db</code>，可复制到 U 盘或其他电脑。</p>
+    <h3>恢复（仅管理员）</h3>
+    <ol>
+      <li>点击「选择备份文件」，选中 <code>.db</code> 文件。</li>
+      <li>确认提示后，系统先校验文件结构（必需数据表与可用管理员账号），再把当前数据库另存为 <code>kexu-before-restore-时间戳.db</code>。</li>
+      <li>恢复完成后自动退出登录，使用备份中的账号重新登录。</li>
+    </ol>
+    <div class="warn">恢复会覆盖当前全部数据。操作前建议先手动备份一次；恢复前的自动快照可用于回退。</div>
+  </section>
+
+  <section id="s14">
+    <h2>14. 系统设置与关于</h2>
+    <p>侧栏底部为「系统设置」与「关于客序」两个入口。系统设置负责数据、外观与公海规则；关于客序用于查看版本、能力与开发团队信息。</p>
+    <h3>数据备份与恢复（管理员）</h3>
+    <ul>
+      <li>「立即备份」生成一致性快照，保存在 <code>%APPDATA%\KeXu\backups\</code>，可直接复制到其他电脑。</li>
+      <li>「选择备份文件」用于恢复：系统会先自动保存当前数据，恢复后需要重新登录。</li>
+      <li>页面底部显示数据库与备份目录的完整路径，可一键打开所在文件夹。</li>
+    </ul>
+    <h3>公海回收规则（管理员）</h3>
+    <ul>
+      <li>开关：是否启用自动回收。</li>
+      <li>无跟进天数：1–365 天（默认 30 天），超过该天数的私海客户 / 跟进中线索自动退回公海。</li>
+      <li>单人私海客户上限：0 表示不限制；超限时领取会被拦截。</li>
+      <li>应用每次启动自动执行一次，也可点「立即执行回收」；每次回收记录在下方日志中。</li>
+    </ul>
+    <h3>团队管理（侧栏「团队管理」，仅管理员）</h3>
+    <ul>
+      <li>新建团队，指定负责人与状态，并在成员抽屉中勾选成员（一人仅属一个团队）。</li>
+      <li>有成员的团队不能删除，需先移出成员。</li>
+    </ul>
+    <h3>公司与品牌</h3>
+    <ul>
+      <li>登录页左侧品牌名下方、主界面标题栏软件名右侧会显示公司名称；交付的演示值为「晓笙科技有限公司」。</li>
+      <li>管理员可在「系统设置 → 公司与品牌」修改（最多 40 字），保存后登录页与标题栏同步更新；留空则不显示。</li>
+      <li>侧栏品牌行右侧的折叠按钮可收起侧栏：收起后只保留图标，鼠标悬停显示模块名称，切换页面后保持收起状态。</li>
+    </ul>
+    <h3>主题与启动</h3>
+    <ul>
+      <li>标题栏右侧的太阳 / 月亮按钮可切换深色与浅色主题，选择会被记住。</li>
+      <li>「开机自启」开关控制登录后自动启动客序。</li>
+      <li>全局快捷键 <span class="kbd">Ctrl</span> + <span class="kbd">Shift</span> + <span class="kbd">K</span> 可随时显示 / 隐藏主窗口。</li>
+      <li>「检查更新」用于获取新版本（需服务器发布更新后可用）。</li>
+    </ul>
+    <h3>待办可见范围与催办</h3>
+    <ul>
+      <li>可见范围：新建/编辑待办时可选「仅自己」或「共享给团队」；共享的待办在列表中带绿色「共享」标签。</li>
+      <li>数据范围：销售只看自己的待办 + 同一团队成员共享的待办；主管可看本人与下属待办；系统管理员不看业务明细。</li>
+      <li>催办：主管在待办列表对下属待办点「催办提醒」，可填写提醒内容；待办会显示「催办 N」次数。需先在「团队管理」建立团队并把成员加入，否则无法形成上下级关系。</li>
+    </ul>
+    <h3>消息推送（Webhook / 邮件 / AI 日报）</h3>
+    <ul>
+      <li>入口：系统设置 →「消息推送（个人设置）」。每个账号可以填写自己的接收方式，互不影响。</li>
+      <li>企业微信：在群里点「添加群机器人」，复制 Webhook 地址；钉钉/飞书同理（钉钉与飞书如开启加签，需把签名参数一并填入地址）。</li>
+      <li>邮件：在同一张卡片的「邮件通道」填写 SMTP 服务器、端口、账号、授权码、收件邮箱；常用邮箱走 465 端口并开启 SSL/TLS，内网或本地测试可关闭。Webhook 与邮件可同时开启。</li>
+      <li>邮件样式：日报与测试邮件为 HTML 模板（深藏青页头、要点列表、页脚署名），并附带纯文本版本以兼容不显示 HTML 的客户端。</li>
+      <li>多收件人：收件邮箱可填多个地址，用逗号、分号或空格分隔，例如 <code>boss@example.com, sales@example.com</code>。</li>
+      <li>填写后点「发送测试」，群内/邮箱应收到「客序 KeXu · 测试消息」；再点「立即发送日报」可预览日报格式。</li>
+      <li>AI 摘要：打开后日报正文由已配置的 AI 整理为 3–4 条要点（附在规则版之后）；模型不可用时自动回退规则版。</li>
+      <li>每日报告默认 09:00 发送（可改），内容为待办与逾期、新增客户、近 7 天跟进，可切换是否包含经营数据。</li>
+      <li>待办到点提醒也会通过同一通道发送，同一次最多聚合为一条，避免刷屏。</li>
+      <li>定时推送依赖应用运行：关闭客序后不会再发送，请保持托盘常驻。</li>
+    </ul>
+    <h3>AI 助手（可选，管理员配置）</h3>
+    <ul>
+      <li>启用路径：系统设置 →「AI 助手」卡片，选择服务商（DeepSeek / OpenAI / 本地 Ollama / 自定义 OpenAI 兼容接口），填写 Base URL、模型名与 API Key，打开开关并保存；可用「测试连接」验证。</li>
+      <li>本地 Ollama：选择「本地 Ollama」后点「读取本地模型」，会从 <code>127.0.0.1:11434</code> 拉取已安装模型并支持搜索选择；回复以流式逐字显示，无需 API Key。</li>
+      <li>使用入口：客户详情抽屉「AI 助手」（客户洞察 / 跟进话术 / 下一步计划）、工作台「AI 日报」（今日简报 / 风险点 / 本周计划）。</li>
+      <li>结果落地：生成后可直接「存为跟进记录」（写入当前客户/线索时间线）或「生成待办」（可修改标题与截止时间，自动关联当前对象并设置提醒）。</li>
+      <li>多轮追问：结果区下方可直接输入问题继续对话（Enter 发送、Shift+Enter 换行），会带上当前客户资料作为上下文。</li>
+      <li>团队业绩解读：侧栏「团队业绩」右上「AI 解读」，生成排名、差距与管理建议（需先启用 AI）。</li>
+      <li>默认关闭且不预置任何 Key；开启「数据脱敏」后，要求模型对手机号、邮箱打码输出。费用由使用者自己的 API 账号承担。</li>
+    </ul>
+    <h3>客户风险巡检（AI 批量巡检）</h3>
+    <ul>
+      <li>入口：客户管理页右上「风险巡检」；销售仅能看到自己负责的客户。</li>
+      <li>口径：对「私海 / 成交」客户，按最后一次跟进时间（无跟进则取档案更新时间）计算闲置天数，可切换 7 / 14 / 30 / 60 天阈值。</li>
+      <li>批量生成回访待办：勾选客户后一键创建「回访：客户名（闲置 N 天）」待办，截止次日 09:00，A/B 级自动为高优先级，并自动关联对应客户。</li>
+      <li>AI 风险分析：需先在系统设置启用 AI 助手；分析结果只读展示，不自动修改数据。</li>
+    </ul>
+    <h3>经营周报（管理员与主管）</h3>
+    <ul>
+      <li>报表页右上「导出周报」：生成最近 7 天的新增客户/线索、跟进、签单与回款、待办与成员排行，单 Sheet 写入下载目录。</li>
+      <li>系统设置 →「经营周报提醒」：设定星期与时间后，到点弹出系统通知提醒查看周报（同一天只提醒一次）。</li>
+    </ul>
+    <h3>云同步（本地优先，预览）</h3>
+    <ul>
+      <li>本地数据库始终是唯一真实数据源，云端只做增量汇总，不会覆盖本地数据。</li>
+      <li>客户、线索、联系人、待办、订单的增删改会自动记入本地变更队列（设置页可看待同步条数）。</li>
+      <li>管理员在「系统设置 → 云同步（本地优先，预览）」填写服务器地址与访问令牌后，「立即同步」会向 <code>{server}/api/sync</code> 提交变更；未配置服务器不影响日常使用。</li>
+      <li>操作审计：敏感操作（登录失败、账号创建/删除、重置密码、公海规则、AI 配置、公司名称）会留痕，管理员可在「系统设置 → 操作审计」查看最近 40 条。</li>
+      <li>下行拉取：同步时先上传本机变更，再拉取其他电脑的增量并写入本地（自动排除本机设备编号），拉回来的记录不会再次回传。</li>
+      <li>冲突合并：同一条记录两端都修改时，以较新的修改时间为准；本地版本较新或本地还没同步时保留本地，并在提示里显示「N 条因本地版本较新而保留本地版本」。</li>
+      <li>设备编号用于区分不同电脑；附件同步、网页端与按用户分片待后续版本。</li>
+      <li>安全：访问令牌、AI API Key、SMTP 授权码与 Webhook 地址都以 Windows DPAPI 用户级密文保存在本地数据库，只有当前 Windows 账户能解密；换电脑或换账户后需要重新填写。</li>
+    </ul>
+  </section>
+
+    <h3>操作审计（管理员）</h3>
+    <ul>
+      <li>「系统设置 → 操作审计」展示最近 40 条敏感操作：登录失败、创建 / 删除用户、重置密码、修改公海规则、修改 AI 配置、修改公司名称。</li>
+      <li>每条记录包含时间、操作、操作人、对象与说明，可点「刷新」获取最新记录。</li>
+      <li>审计记录只读，用于追溯谁在何时改了什么；恢复备份、导入客户等操作也会记录在案。</li>
+    </ul>
+  <section id="s15">
+    <h2>15. 权限说明</h2><p><b>2026-12 权限模型升级</b>：新增「公司负责人（boss）」，只能查看公司级经营汇总与团队排名，不能查看个人客户/线索/订单明细；系统管理员（admin）改为仅负责账号、团队与系统设置，业务明细默认对管理员关闭（需要排障时由负责人临时授权）。主管（manager）可查看本人与所辖团队（含子团队）的数据。</p>
+    <p>客序采用「角色 + 数据归属」双重控制：角色决定能进入哪些模块，数据归属决定能看到哪些记录。</p>
+    <table>
+      <tr><th style="width:150px">能力</th><th>管理员 admin</th><th>销售主管 manager</th><th>销售 sales</th></tr>
+      <tr><td>客户 / 线索 / 待办 / 订单</td><td>全部数据</td><td>全部数据</td><td>仅本人负责 + 公海可领取</td></tr>
+      <tr><td>跟进记录</td><td>全部</td><td>全部</td><td>仅本人可查看的客户 / 线索</td></tr>
+      <tr><td>报表统计</td><td>✔</td><td>✔</td><td>✘（入口隐藏，接口拒绝）</td></tr>
+      <tr><td>团队管理</td><td>✔</td><td>✘</td><td>✘</td></tr>
+      <tr><td>用户管理</td><td>✔</td><td>✘</td><td>✘</td></tr>
+      <tr><td>备份 / 恢复 / 公海规则</td><td>✔</td><td>✘</td><td>✘</td></tr>
+      <tr><td>修改本人资料与密码</td><td>✔</td><td>✔</td><td>✔</td></tr>
+    </table>
+    <div class="tip">权限为「前端路由守卫 + 后端命令二次校验」双层控制：即使绕过界面直接调用接口，越权读写同样会被拒绝。</div>
+    <h3>修改个人资料</h3>
+    <ol>
+      <li>左侧栏「账号与权限 → 我的资料」。</li>
+      <li>修改姓名、手机号、邮箱后点击「保存资料」；姓名会显示在跟进记录与操作信息中。</li>
+      <li>同一页面的「用户管理」标签仅管理员可见，用于新增账号、分配角色、重置密码与启停用。</li>
+    </ol>
+  </section>
+
+  <section id="s16">
+    <h2>16. 常见问题</h2>
+    <h3>Q1. 关闭窗口后程序去哪了？</h3>
+    <p>程序仍在系统托盘运行，用于待办提醒。需要完全退出时，右键托盘图标选择「退出客序」，或在右上角用户菜单选择「退出客序」。</p>
+    <h3>Q2. 数据存在哪里？换电脑怎么迁移？</h3>
+    <p>数据在 <code>%APPDATA%\KeXu\kexu.db</code>。在新电脑安装后，用「系统设置 → 数据备份与恢复」恢复该文件（或备份目录中的快照）即可。</p>
+    <h3>Q3. 忘记密码怎么办？</h3>
+    <p>请管理员在「用户管理」中重置该账号密码。管理员本人忘记密码时，需从备份恢复或联系开发团队。</p>
+    <h3>Q4. 为什么没有收到待办提醒？</h3>
+    <ul>
+      <li>确认待办已填写「提醒时间」，且状态为「待办」。</li>
+      <li>确认客序正在运行（可在托盘查看图标）。</li>
+      <li>检查 Windows「设置 → 系统 → 通知」中是否允许 KeXu 发送通知。</li>
+    </ul>
+    <h3>Q5. 导入 Excel 失败怎么办？</h3>
+    <p>查看结果区的逐行错误提示：常见原因是缺少客户名称、状态 / 等级填写了不支持的值、负责人账号不存在、与现有客户重名。</p>
+    <h3>Q6. 能否多人同时使用同一份数据？</h3>
+    <p>当前为单机版，数据保存在本机。多人协作需要等待 V2.0 云端同步；现阶段可通过共享备份文件或 Excel 交换数据。</p>
+    <h3>Q7. 销售为什么看不到别人的客户？</h3>
+    <p>这是数据隔离设计：销售角色只能看到自己负责的客户 / 线索 / 订单，以及公海中尚未分配的部分。需要查看团队全量数据，请使用销售主管或管理员账号。</p>
+    <h3>Q8. 打印出来的版式不对？</h3>
+    <p>打印页按 A4 设计。请在打印对话框中选择 A4 纸张、边距「默认」，并关闭「页眉页脚」选项。</p>
+  </section>
+
+  <footer>
+    客序 KeXu · 客户管理系统（电脑版）v0.1.0<br />
+    © 2026 晓笙同学技术开发团队 · 保留所有权利<br />
+    本手册随软件版本更新，如有疑问请联系开发团队。
+  </footer>
+</div>
+</body>
+</html>
