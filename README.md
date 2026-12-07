@@ -19,11 +19,13 @@ about/index.html           团队（规模、分工、工作方式、联系）
 support/index.html         支持（下载、文档、FAQ、反馈）
 assets/style.css           全站样式（设计变量 + 组件 + 响应式）
 assets/app.js              导航、移动菜单、进场动画、产品影片轮播
-assets/media/              产品影片（1080p / 720p）与竖版海报
+assets/media/              产品影片（横屏 1080p / 720p + 海报，官网用）
+assets/media/social/       自媒体竖屏影片（1080×1920 / 720×1280，抖音等）
 assets/logo.svg            团队标志
 shots/                     产品截图与二维码
 docs/                      三款产品的使用手册
-scripts/render_video.py    产品影片渲染脚本（Pillow + ffmpeg）
+scripts/render_desktop.py  网页横屏产品影片渲染脚本（Pillow + ffmpeg）
+scripts/render_video.py    自媒体竖屏产品影片渲染脚本
 robots.txt / sitemap.xml   搜索引擎配置
 ```
 
@@ -40,19 +42,39 @@ python -m http.server 8791
 
 ## 产品影片
 
-首页轮播与三个产品页使用同一套竖屏短片：截图 + 排版 + 缓慢推镜，不使用真人讲解。
+站内使用两套影片，互不替代：
+
+| 用途 | 脚本 | 画面 | 输出目录 |
+| --- | --- | --- | --- |
+| 官网轮播 / 产品页 | `scripts/render_desktop.py` | 1920×1080 横屏电脑桌面 | `assets/media/` |
+| 抖音 / 视频号 / 小红书 | `scripts/render_video.py` | 1080×1920 竖屏 | `assets/media/social/` |
+
+两套都是「真实截图 + 排版 + 缓慢运镜」，不使用真人讲解。网页版把截图放进一块干净的桌面：
+浅色壁纸、系统菜单栏、深色应用窗口、通知式文案卡与鼠标点击，不加录屏杂讯。
 
 ```bash
-python scripts/render_video.py all      # 三款产品一起渲染，约 2 分钟
-python scripts/render_video.py kexu     # 只重渲染一款
+python scripts/render_desktop.py all     # 网页横屏，三款一起渲染，约 3 分钟
+python scripts/render_desktop.py kexu    # 只重渲染一款
+
+python scripts/render_video.py all       # 自媒体竖屏，约 2 分钟
+python scripts/render_video.py kexu
 ```
 
-依赖 Pillow 与 ffmpeg；源截图路径、文案、主色都写在脚本顶部的 `PRODUCTS` 里。输出：
+依赖 Pillow 与 ffmpeg；源截图、文案、主色分别写在两个脚本的 `SHOTS` / `CFG` 里。输出：
 
-- `assets/media/<key>-demo.mp4`：1080×1920、30fps、约 22 秒、无音轨、crf20
-- `assets/media/<key>-web.mp4`：720×1280、crf27，网页实际加载这一份
-- `assets/media/<key>-poster.jpg`：540×960 首帧海报，`<video poster>` 使用
+网页横屏（`assets/media/`）
 
+- `<key>-demo.mp4`：1920×1080、30fps、约 22 秒、无音轨、crf20
+- `<key>-web.mp4`：1280×720、crf26，网页实际加载这一份
+- `<key>-poster.jpg`：1280×720 首帧海报，`<video poster>` 使用
+
+自媒体竖屏（`assets/media/social/`）
+
+- `<key>-demo.mp4`：1080×1920、约 22 秒、crf20
+- `<key>-web.mp4`：720×1280、crf27
+- `<key>-poster.jpg`：540×960
+
+横屏截图窗口按 1520×950 裁切，源图被等比放大后**从左侧对齐裁切**，避免把应用左侧导航切掉。
 改完视频记得同步更新页面里的时长、体积与截图顺序，避免文案和影片对不上。
 
 ## 产品状态约定

@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """
-小盛工作室 · 产品影片渲染器 (V3)
+小盛工作室 · 产品影片渲染器（竖屏 · 自媒体版）
 程序化生成 1080x1920 竖屏产品视频：截图 + 排版 + 运镜，无真人出镜。
+输出到 assets/media/social/，供抖音 / 视频号 / 小红书等平台使用。
+
+网页版（横屏桌面演示）见 scripts/render_desktop.py。
 
 用法:
     python scripts/render_video.py deskpilot
@@ -18,7 +21,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "assets" / "media"
+OUT = ROOT / "assets" / "media" / "social"
 W, H = 1080, 1920
 FPS = 30
 FADE = 0.5
