@@ -105,13 +105,6 @@
 </style>
 </head>
 <body>
-<a class="back-site" href="../support/index.html">← 返回支持页</a>
-<style>
-.back-site{position:fixed;left:16px;bottom:14px;z-index:999;font-size:12px;color:#9fb3c8;text-decoration:none;
-  padding:6px 12px;border:1px solid rgba(159,179,200,.28);border-radius:999px;background:rgba(8,14,24,.82)}
-.back-site:hover{color:#fff;border-color:rgba(159,179,200,.5)}
-@media print{.back-site{display:none}}
-</style>
 <div class="wrap">
 
   <header class="cover">
@@ -178,7 +171,10 @@
       <tr><td><code>zhangwei</code></td><td><code>demo1234</code></td><td>销售主管</td></tr>
       <tr><td><code>lina</code></td><td><code>demo1234</code></td><td>销售</td></tr>
     </table>
-    <h3>窗口与托盘</h3>
+    
+      <h3>导出脱敏（可选）</h3>
+      <p>系统设置 →「导出与隐私」打开后，导出的 Excel 中手机号显示为 <code>138****0045</code>、邮箱显示为 <code>zh***@domain.com</code>，适合对外分享；关闭后导出完整数据。</p>
+<h3>窗口与托盘</h3>
     <ul>
       <li>窗口为无边框深色玻璃风格，拖动顶部标题栏可移动窗口，右上角为最小化 / 最大化 / 关闭。</li>
       <li>点击关闭按钮不会退出程序，而是<b>最小化到系统托盘</b>，待办提醒继续生效。</li>
@@ -460,7 +456,7 @@
       <li>本地数据库始终是唯一真实数据源，云端只做增量汇总，不会覆盖本地数据。</li>
       <li>客户、线索、联系人、待办、订单的增删改会自动记入本地变更队列（设置页可看待同步条数）。</li>
       <li>管理员在「系统设置 → 云同步（本地优先，预览）」填写服务器地址与访问令牌后，「立即同步」会向 <code>{server}/api/sync</code> 提交变更；未配置服务器不影响日常使用。</li>
-      <li>操作审计：敏感操作（登录失败、账号创建/删除、重置密码、公海规则、AI 配置、公司名称）会留痕，管理员可在「系统设置 → 操作审计」查看最近 40 条。</li>
+      <li>操作审计：敏感操作（登录失败、账号创建/删除、重置密码、公海规则、AI 配置、公司名称）会留痕，管理员可在「系统设置 → 操作审计」查看最近 40 条（登录失败、账号增删与角色/状态变更、重置密码、导入客户、恢复备份、推送配置、AI 配置、公海规则、公司名称）。</li>
       <li>下行拉取：同步时先上传本机变更，再拉取其他电脑的增量并写入本地（自动排除本机设备编号），拉回来的记录不会再次回传。</li>
       <li>冲突合并：同一条记录两端都修改时，以较新的修改时间为准；本地版本较新或本地还没同步时保留本地，并在提示里显示「N 条因本地版本较新而保留本地版本」。</li>
       <li>设备编号用于区分不同电脑；附件同步、网页端与按用户分片待后续版本。</li>
@@ -526,5 +522,14 @@
     本手册随软件版本更新，如有疑问请联系开发团队。
   </footer>
 </div>
+
+<style>
+  .back-support{position:fixed;left:18px;bottom:18px;z-index:99;display:inline-flex;align-items:center;gap:6px;
+    padding:8px 14px;border-radius:999px;background:#1f3a4c;color:#fff;font-size:13px;text-decoration:none;
+    box-shadow:0 8px 24px rgba(15,35,52,.28)}
+  .back-support:hover{background:#2a4d63;color:#fff}
+  @media print{.back-support{display:none}}
+</style>
+<a class="back-support" href="../support/index.html">← 返回支持页</a>
 </body>
 </html>
