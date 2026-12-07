@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>客序 KeXu · 客户管理系统 · 晓笙同学技术开发团队</title>
+<meta name="description" content="客序 KeXu 是一款轻量客户管理系统：客户、联系人、线索、跟进、待办、订单收款与经营报表，本地存储，四角色权限，支持 Excel 与本地 AI。">
+<meta property="og:title" content="客序 KeXu · 客户管理系统">
+<meta property="og:description" content="客户、线索、待办、订单收款与经营报表，一套本地数据库跑完。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../shots/kexu-dashboard.jpg">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo.svg" alt="晓笙同学技术开发团队">
+      <span>晓笙同学 <span>技术开发团队</span></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <div class="nav-drop">
+        <a href="../products/index.html" aria-haspopup="true" class="active">产品 <span class="caret">▾</span></a>
+        <div class="drop-panel">
+          <a href="../products/index.html">全部产品<small>已发布的三款软件</small></a>
+          <a href="../projects/deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
+          <a href="../projects/suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
+          <a href="../projects/kexu.html">客序 KeXu<small>客户管理与销售跟进</small></a>
+        </div>
+      </div>
+      <a href="../ai-lab/index.html" class="">AI Lab</a>
+      <a href="../updates/index.html" class="">动态</a>
+      <a href="../about/index.html" class="">关于</a>
+      <a href="../support/index.html" class="">支持</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+  <header class="page-hero wrap">
+    <span class="eyebrow">Product · 客序 KeXu</span>
+    <h1 class="display sm">让客户管理，<span class="grad">更简单</span>。</h1>
+    <p class="lede">客序 KeXu 是一套轻量客户管理系统：客户档案、联系人、线索转化、跟进记录、待办提醒、订单收款与经营报表，都在一个 Windows 桌面应用里完成。数据保存在本机，按角色隔离。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="../installer/KeXu_0.1.0_x64-setup.exe">下载 Windows 版 <span>↓</span></a>
+      <a class="btn btn-ghost" href="../docs/kexu-manual.html">使用手册</a>
+    </div>
+    <p class="hero-note"><span>V0.1.0</span><span>约 3.9 MB</span><span>本地优先 · 离线可用</span></p>
+  </header>
+
+  <section class="wrap reveal">
+    <div class="window"><div class="bar"><i></i><i></i><i></i><span>客序 KeXu · 工作台</span></div>
+      <img src="../shots/kexu-dashboard.jpg" alt="客序 KeXu 工作台"></div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Capabilities · 能力</span>
+        <h2 class="h2">从线索到回款，一条线走完</h2>
+      </div>
+    </div>
+    <div class="direction-grid">
+      <a class="direction reveal" href="../docs/kexu-manual.html#customers"><b>客户与联系人</b><span>档案、检索、公海领取、编号自动生成</span></a>
+      <a class="direction reveal" href="../docs/kexu-manual.html#leads"><b>线索与转化</b><span>线索池、跟进状态、一键转客户</span></a>
+      <a class="direction reveal" href="../docs/kexu-manual.html#follow"><b>跟进与待办</b><span>时间线、下次跟进自动生成待办、看板与催办</span></a>
+      <a class="direction reveal" href="../docs/kexu-manual.html#orders"><b>订单与收款</b><span>商品目录、分期计划、回款登记与逾期统计</span></a>
+      <a class="direction reveal" href="../docs/kexu-manual.html#reports"><b>报表与导出</b><span>经营看板、Excel 导入导出、导出脱敏</span></a>
+      <a class="direction reveal" href="../docs/kexu-manual.html#settings"><b>本地 AI 助手</b><span>客户洞察、日报、团队解读，可接本地 Ollama</span></a>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Roles · 权限</span>
+        <h2 class="h2">四类角色，各看各的数据</h2>
+      </div>
+    </div>
+    <div class="project-list">
+      <article class="project-card reveal">
+        <div class="project-body">
+          <div class="project-top"><h3>系统管理员</h3><span class="status released">软件管理</span></div>
+          <p>账号、角色、团队、系统设置、数据备份与恢复、操作审计。默认不查看客户、线索、订单等业务明细。</p>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-body">
+          <div class="project-top"><h3>公司负责人</h3><span class="status released">经营汇总</span></div>
+          <p>只看公司整体进展与团队排名，包含签单与回款金额，不进入个人客户明细。</p>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-body">
+          <div class="project-top"><h3>销售主管</h3><span class="status released">团队范围</span></div>
+          <p>本人与本团队成员的客户、线索、待办与订单，可催办下属待办、查看团队业绩与报表。</p>
+        </div>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-body">
+          <div class="project-top"><h3>销售</h3><span class="status released">本人范围</span></div>
+          <p>只看到自己负责的客户、线索、待办与订单，外加公海池中可领取的客户。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="band wrap">
+    <div class="reveal">
+      <span class="eyebrow">Data · 数据</span>
+      <blockquote class="vision">客户资料留在自己电脑上，<br>换一台机器，用一个文件带走。</blockquote>
+      <p class="lede">SQLite 单文件数据库，备份用 VACUUM INTO 生成一致性快照；恢复前自动留存当前库副本。可导出 Excel，按需隐藏手机号与邮箱。</p>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Download · 下载</span>
+        <h2 class="h2">Windows 10 / 11 · 约 3.9 MB</h2>
+      </div>
+    </div>
+    <div class="note-band reveal">
+      <b>安装与首次启动</b>
+      <p>运行 <code>KeXu_0.1.0_x64-setup.exe</code>，按提示完成安装（当前用户，无需管理员权限）。首次启动会创建演示账号：<b>admin / admin123</b>，登录后可立即体验；正式使用请在「账号与权限」中修改密码并创建团队成员。</p>
+    </div>
+    <div class="project-actions" style="margin-top:18px">
+      <a class="btn btn-primary" href="../installer/KeXu_0.1.0_x64-setup.exe">下载安装包</a>
+      <a class="btn btn-ghost" href="../docs/kexu-manual.html">查看使用手册</a>
+      <a class="btn btn-ghost" href="../support/index.html">遇到问题</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="../assets/logo.svg" alt="">
+        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
+      </div>
+      <div class="foot-links">
+        <a href="../products/index.html">产品</a>
+        <a href="../ai-lab/index.html">AI Lab</a>
+        <a href="../updates/index.html">动态</a>
+        <a href="../about/index.html">关于</a>
+        <a href="../support/index.html">支持</a>
+        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
+      <span>Local First · 本地优先，云端可选</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/analytics-config.js"></script>
+<script src="../assets/analytics.js" defer></script>
+</body>
+</html>
