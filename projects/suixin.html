@@ -3,39 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>随心笔记 FreeMind · 本地知识库 · 晓笙同学技术开发团队</title>
-<meta name="description" content="随心笔记 FreeMind V1.03：笔记、待办、日历、习惯、人脉与 AI，一个本地知识库。支持 Ollama 本地模型、应用锁、整库加密与每日备份；数据默认保存在本机。">
-<meta property="og:title" content="随心笔记 FreeMind · 本地知识库">
-<meta property="og:description" content="笔记、计划、人脉，收进一个属于自己的本地空间。">
-<meta property="og:image" content="../shots/suixin-notes.jpg">
+<title>随心笔记 FreeMind · 本地知识库 · V1.03</title>
+<meta name="description" content="随心笔记 FreeMind V1.03：笔记、计划、人脉、AI 四个模块共用本地 SQLite。双向链接、版本历史、每日备份，接 Ollama 本地模型。">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
-
 <nav id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="../index.html">
       <img src="../assets/logo.svg" alt="晓笙同学技术开发团队">
-      <span>晓笙同学 <span>技术开发团队</span></span>
+      <span>晓笙同学<small>Xiaosheng Studio</small></span>
     </a>
-    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
-      <span></span><span></span><span></span>
-    </button>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu><span></span></button>
     <div class="nav-links" id="navLinks">
       <div class="nav-drop">
-        <a href="../products/index.html" aria-haspopup="true" class="active">产品 <span class="caret">▾</span></a>
+        <button type="button" aria-expanded="false">产品 <span class="caret"></span></button>
         <div class="drop-panel">
-          <a href="../products/index.html">全部产品<small>已发布的三款软件</small></a>
-          <a href="deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
-          <a href="suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
+          <a href="../products/index.html"><b>全部产品</b><span>三款已发布软件</span></a>
+          <a href="deskpilot.html"><b>智枢 DeskPilot</b><span>个人 AI 桌面平台</span></a>
+          <a href="suixin.html"><b>随心笔记 FreeMind</b><span>本地知识库</span></a>
+          <a href="kexu.html"><b>客序 KeXu</b><span>轻量客户管理</span></a>
         </div>
       </div>
       <a href="../ai-lab/index.html">AI Lab</a>
       <a href="../updates/index.html">动态</a>
-      <a href="../about/index.html">关于</a>
+      <a href="../about/index.html">团队</a>
       <a href="../support/index.html">支持</a>
       <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
@@ -43,34 +38,29 @@
 </nav>
 
 <main id="main">
-  <header class="p-hero wrap">
-    <div class="crumb"><a href="../index.html">首页</a> / <a href="../products/index.html">产品</a> / 随心笔记 FreeMind</div>
+  <header class="page-hero p-hero wrap">
+    <div class="crumb"><a href="../index.html">首页</a><span>/</span><a href="../products/index.html">产品</a><span>/</span>随心笔记 FreeMind</div>
     <div class="p-hero-grid">
-      <div class="reveal">
-        <span class="eyebrow">Product 02 · Knowledge</span>
-        <h1>随心笔记 FreeMind <span class="status released">已发布 · V1.03</span><small>本地知识库</small></h1>
-        <p class="lede">把每天的记录、计划和联系人，收进一个属于自己的本地空间。能写、能查、能问，也能带走。</p>
+      <div>
+        <span class="eyebrow">FreeMind · Local Knowledge Base</span>
+        <h1 class="display">随心笔记<br><span class="grad">FreeMind</span></h1>
+        <p class="lede">想法、计划与人脉，都留在自己手里。四个模块共用一套本地数据库，双向链接把碎片连成体系，本地模型让 AI 不必读你的云端。</p>
         <div class="p-meta">
-          <span class="pill on">Windows 10 / 11</span>
+          <span class="status released">已发布 · V1.03</span>
+          <span class="pill">Windows 10 / 11</span>
           <span class="pill">约 461 MB</span>
-          <span class="pill">30 天试用</span>
-          <span class="pill">本地 SQLite</span>
-          <span class="pill">Local First</span>
         </div>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#download">下载 Windows 版 <span>↓</span></a>
-          <a class="btn btn-ghost" href="#features">查看功能</a>
+          <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03.msi">下载安装包</a>
+          <a class="btn btn-ghost" href="../docs/freemind-manual.html">使用手册</a>
         </div>
-        <div class="hero-note">
-          <span><i></i>8+ 模块</span>
-          <span><i></i>5 套主题</span>
-          <span><i></i>7 份每日备份</span>
-        </div>
+        <p class="hero-note"><span>本地 SQLite</span><span>零订阅</span><span>支持离线</span></p>
       </div>
       <div class="reveal">
-        <div class="window">
-          <div class="bar"><i></i><i></i><i></i><span>随心笔记 FreeMind · 笔记</span></div>
-          <img src="../shots/suixin-notes.jpg" alt="随心笔记 FreeMind 笔记界面">
+        <div class="reel-visual">
+          <div class="phone">
+            <video src="../assets/media/suixin-web.mp4" poster="../assets/media/suixin-poster.jpg" muted loop playsinline autoplay preload="metadata"></video>
+          </div>
         </div>
       </div>
     </div>
@@ -78,189 +68,58 @@
 
   <section class="section wrap">
     <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Why FreeMind</span>
-        <h2 class="h2">记录不该散落，<br>知识应该<span class="grad">留下来</span></h2>
-      </div>
-      <p>不是又一个云笔记。你的内容存在自己的电脑里，软件只负责让它更好找、更好用。</p>
+      <span class="eyebrow">Capabilities · 能力</span>
+      <h2 class="h2">四种记录，<br>长在同一个库里</h2>
+      <p class="lede">笔记不是孤岛。写到一半的想法，可以直接变成待办、日程或一条人脉记录。</p>
     </div>
-    <div class="why-grid">
-      <div class="why-card reveal">
-        <b>01 / CAPTURE</b>
-        <h3>想法来得快，落笔也要快</h3>
-        <p>富文本与 Markdown 随时切换，分类、标签、双向链接，把零散记录连成自己的知识网。</p>
-      </div>
-      <div class="why-card reveal">
-        <b>02 / RHYTHM</b>
-        <h3>计划要看得见，才坚持得下去</h3>
-        <p>待办、日历、倒数日、习惯和番茄钟放在一起，今天该做什么，打开就知道。</p>
-      </div>
-      <div class="why-card reveal">
-        <b>03 / PRIVATE</b>
-        <h3>私人的东西，就放在私人电脑里</h3>
-        <p>本地 SQLite 存储，应用锁与整库加密可选，每日自动备份 7 份。AI 也能跑在本地。</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section wrap" id="features">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Features</span>
-        <h2 class="h2">从一条笔记，到一套<span class="grad">个人系统</span></h2>
-      </div>
-      <p>模块之间不是拼盘：笔记、计划、人脉、AI 共用同一份本地数据。</p>
-    </div>
-
-    <div class="feature-row reveal">
-      <div class="feature-copy">
-        <span class="eyebrow">01 · Notes</span>
-        <h3>写得舒服，也找得回来</h3>
-        <p>富文本与 Markdown 双模式，标题、列表、表格、图片都能用。分类、标签、双向链接与反链，让一篇笔记自然长成一张网。</p>
-        <ul>
-          <li>版本历史与回收站，改错了能回去</li>
-          <li>双向链接 + 反向链接，知识不再孤岛</li>
-          <li>全文检索，关键字直接落到段落</li>
-        </ul>
-      </div>
-      <div class="feature-media">
-        <div class="window">
-          <div class="bar"><i></i><i></i><i></i><span>笔记</span></div>
-          <img src="../shots/suixin-notes.jpg" alt="笔记界面">
-        </div>
-      </div>
-    </div>
-
-    <div class="feature-row flip reveal">
-      <div class="feature-copy">
-        <span class="eyebrow">02 · Plan</span>
-        <h3>今天、这周、这个月，一眼看清</h3>
-        <p>待办清单、日历视图、倒数日、习惯打卡与番茄钟，共用一套时间轴。农历与节气也能看，安排不用来回换算。</p>
-        <ul>
-          <li>四象限待办，优先级一目了然</li>
-          <li>日历含农历、节气与节假日</li>
-          <li>习惯连续记录，番茄钟专注计时</li>
-        </ul>
-      </div>
-      <div class="feature-media">
-        <div class="window">
-          <div class="bar"><i></i><i></i><i></i><span>待办与日历</span></div>
-          <img src="../shots/suixin-plan.jpg" alt="待办与计划界面">
-        </div>
-      </div>
-    </div>
-
-    <div class="feature-row reveal">
-      <div class="feature-copy">
-        <span class="eyebrow">03 · People</span>
-        <h3>人脉不是通讯录，是需要被记住的关系</h3>
-        <p>联系人支持组织架构树、标签、生日提醒与往来记录。vCard / CSV 可导入导出，换电脑也不丢。</p>
-        <ul>
-          <li>组织架构树，团队关系一眼看清</li>
-          <li>生日与重要日期提醒</li>
-          <li>vCard / CSV 导入导出</li>
-        </ul>
-      </div>
-      <div class="feature-media">
-        <div class="window">
-          <div class="bar"><i></i><i></i><i></i><span>人脉</span></div>
-          <img src="../shots/suixin-org.jpg" alt="人脉与组织架构界面">
-        </div>
-      </div>
-    </div>
-
-    <div class="feature-row flip reveal">
-      <div class="feature-copy">
-        <span class="eyebrow">04 · AI</span>
-        <h3>四种 AI 模式，本地也能跑</h3>
-        <p>聊天、整理、报告、Agent 四种模式：帮你总结笔记、生成周报、从资料里找答案。支持 Ollama 本地模型，也能接 OpenAI、DeepSeek、SiliconFlow、智谱与 Gemini。</p>
-        <ul>
-          <li>本地 Ollama：断网也能用，正文不出电脑</li>
-          <li>整理模式：把长文压成结构化的要点</li>
-          <li>报告模式：按时间范围汇总进展</li>
-        </ul>
-      </div>
-      <div class="feature-media">
-        <div class="window">
-          <div class="bar"><i></i><i></i><i></i><span>AI 助手</span></div>
-          <img src="../shots/suixin-ai.jpg" alt="AI 助手界面">
-        </div>
-      </div>
+    <div class="cards">
+      <div class="card reveal"><h3>笔记</h3><p>Markdown 与富文本同屏编辑，双向链接、标签与全文搜索；版本历史保留 30 天，删除进回收站。</p></div>
+      <div class="card reveal"><h3>计划</h3><p>待办、日历、习惯打卡与倒数日。今天要做什么，一页看完，不用在四个应用之间跳。</p></div>
+      <div class="card reveal"><h3>人脉</h3><p>联系人、组织架构、互动记录集中管理。vCard / CSV 导入导出，换工具也能带走。</p></div>
+      <div class="card reveal"><h3>本地 AI</h3><p>可接 Ollama 本地模型，也可选 OpenAI / DeepSeek。摘要、问答、续写，上下文由你决定发不发。</p></div>
+      <div class="card reveal"><h3>数据与备份</h3><p>整库就是一个 SQLite 文件，另有 7 份每日备份。复制、迁移、归档都不依赖服务器。</p></div>
+      <div class="card reveal"><h3>长期使用</h3><p>5 套主题、快捷面板、全局搜索与键盘操作。每天打开十次的软件，顺手比炫技重要。</p></div>
     </div>
   </section>
 
   <section class="spec-band">
-    <div class="wrap spec-grid">
-      <div class="reveal">
-        <h4>LOCAL FIRST</h4>
-        <p>所有内容存本地 SQLite，默认不上传。</p>
-        <p>支持整库加密与应用锁，电脑借人也不心虚。</p>
-      </div>
-      <div class="reveal">
-        <h4>BACKUP</h4>
-        <p>每日自动备份，保留 7 份历史版本。</p>
-        <p>导出与迁移都走标准格式，不被软件锁死。</p>
-      </div>
-      <div class="reveal">
-        <h4>EXPERIENCE</h4>
-        <p>5 套主题，深浅随心；常用操作都有快捷键。</p>
-        <p>模块可折叠，界面不抢注意，内容才是主角。</p>
+    <div class="wrap">
+      <div class="spec-grid reveal">
+        <div><dt>版本</dt><dd>V1.03<br>2026-12-07 发布</dd></div>
+        <div><dt>平台</dt><dd>Windows 10 / 11<br>需要 WebView2</dd></div>
+        <div><dt>安装包</dt><dd>约 461 MB<br>MSI 安装</dd></div>
+        <div><dt>数据</dt><dd>本地 SQLite<br>整库可备份 / 迁移</dd></div>
       </div>
     </div>
   </section>
 
-  <section class="section wrap" id="specs">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Requirements &amp; Changelog</span>
-        <h2 class="h2">系统要求与更新记录</h2>
-      </div>
-      <p>当前版本 V1.03（2026-12-07），此前版本不再提供下载。</p>
-    </div>
-    <div class="doc-grid">
-      <article class="doc reveal">
-        <h3>系统要求</h3>
-        <ul class="steps-list">
-          <li>Windows 10 / 11，64 位。</li>
-          <li>需要 WebView2 运行时；Win11 通常已自带。</li>
-          <li>约 461 MB 安装空间，数据与备份另计。</li>
-          <li>本地 AI 可选：Ollama 或兼容的 OpenAI 接口。</li>
-          <li>30 天试用；数据目录 <code>%LOCALAPPDATA%\SuiXinNotes\data</code>。</li>
-        </ul>
-      </article>
-      <article class="doc reveal">
-        <h3>更新记录</h3>
-        <ul class="steps-list">
-          <li><b>V1.03</b> 2026-12-07：修复分类筛选、排序、主题与图片持久化；修复归档提示异常与资源 404。</li>
-          <li><b>V1.02</b> 2026-11-18：计划、人脉、AI 面板与整库加密稳定版。</li>
-          <li>笔记支持富文本 / Markdown、双向链接、版本历史与回收站。</li>
-          <li>每日 7 份滚动备份；五套主题；应用锁。</li>
-        </ul>
-        <a class="project-link" href="../updates/index.html">查看完整动态 <span>→</span></a>
-      </article>
-    </div>
-  </section>
-
-  <section class="section wrap" id="download">
+  <section class="section wrap">
     <div class="download-panel reveal">
       <div>
-        <h2>下载随心笔记 FreeMind</h2>
-        <p>Windows 10 / 11 · 64 位。需要 WebView2 运行时（Win11 通常已自带）。30 天试用。数据默认保存在本机；使用云端 AI 时，仅发送完成请求所必需的内容。</p>
-        <div class="dl-meta">
-          <span>版本 <b>V1.03</b> · 约 <b>461 MB</b></span>
-          <span>SHA-256 <b class="mono">AAA3E507CC1EFD00D49AA0DAF4F1BB837C482DB11E4682FB6B4BD09A279D31D9</b></span>
-          <span>数据目录 <b class="mono">%LOCALAPPDATA%\SuiXinNotes\data</b></span>
+        <span class="eyebrow">Download · 下载</span>
+        <h3>下载随心笔记 FreeMind</h3>
+        <p class="lede">MSI 安装包，安装后首次启动会创建本地知识库。已有数据可先备份整库再升级。</p>
+        <div class="dl-actions">
+          <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03.msi">下载 461 MB</a>
+          <a class="btn btn-ghost" href="https://github.com/liuxiaosheng85/suixin-site/releases" target="_blank" rel="noopener">查看 Release ↗</a>
         </div>
+        <p class="dl-meta">不需要账号，不强制联网。AI 功能只在你自己配置模型后启用。</p>
       </div>
       <div class="dl-side">
-        <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03.msi">下载安装包 <span>↓</span></a>
-        <p class="small">从 GitHub Releases 直接下载</p>
+        <div class="dl-list">
+          <div class="dl-row"><span>版本</span><b>V1.03</b></div>
+          <div class="dl-row"><span>系统</span><b>Windows 10 / 11 + WebView2</b></div>
+          <div class="dl-row"><span>大小</span><b>约 461 MB</b></div>
+          <div class="dl-row"><span>安装格式</span><b>MSI</b></div>
+          <div class="dl-row"><span>数据</span><b>本地 SQLite 整库</b></div>
+          <div class="dl-row"><span>手册</span><b><a href="../docs/freemind-manual.html">中文使用手册 →</a></b></div>
+        </div>
       </div>
     </div>
 
     <div class="pager">
-      <a href="deskpilot.html"><span>PREV PROJECT</span><b>← 智枢 DeskPilot</b></a>
-      <a href="../products/index.html" style="text-align:right"><span>BACK</span><b>返回产品中心 →</b></a>
+      <a href="deskpilot.html"><span>← 上一个</span><b>智枢 DeskPilot</b></a>
+      <a href="kexu.html"><span>下一个 →</span><b>客序 KeXu</b></a>
     </div>
   </section>
 </main>
@@ -269,25 +128,37 @@
   <div class="wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <img src="../assets/logo.svg" alt="">
-        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
+        <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt=""><span>晓笙同学<small>Xiaosheng Studio</small></span></a>
+        <p>专注 Windows 桌面软件与本地 AI。102 人全职团队，自研、自测、自己交付。</p>
       </div>
       <div class="foot-links">
-        <a href="../products/index.html">产品</a>
+        <h4>产品</h4>
+        <a href="deskpilot.html">智枢 DeskPilot</a>
+        <a href="suixin.html">随心笔记 FreeMind</a>
+        <a href="kexu.html">客序 KeXu</a>
+        <a href="../products/index.html">全部产品</a>
+      </div>
+      <div class="foot-links">
+        <h4>工作室</h4>
+        <a href="../about/index.html">团队</a>
         <a href="../ai-lab/index.html">AI Lab</a>
         <a href="../updates/index.html">动态</a>
-        <a href="../about/index.html">关于</a>
         <a href="../support/index.html">支持</a>
-        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="foot-links">
+        <h4>更多</h4>
+        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="../docs/deskpilot-manual.html">DeskPilot 手册</a>
+        <a href="../docs/freemind-manual.html">FreeMind 手册</a>
+        <a href="../docs/kexu-manual.html">KeXu 手册</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
-      <span>Local First · 本地优先，云端可选</span>
+      <span class="mono">LOCAL FIRST · 本地优先，云端可选</span>
     </div>
   </div>
 </footer>
-
 <script src="../assets/app.js"></script>
 <script src="../assets/analytics-config.js"></script>
 <script src="../assets/analytics.js" defer></script>

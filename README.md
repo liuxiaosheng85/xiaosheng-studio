@@ -3,24 +3,27 @@
 Xiaosheng Studio 的官方站点，纯静态 HTML / CSS / JavaScript，部署在 GitHub Pages。
 
 - 线上地址：<https://liuxiaosheng85.github.io/xiaosheng-studio/>
-- 当前版本：V2.0（2026-12-03）
+- 当前版本：V3.0（2026-12-07）
 
 ## 目录结构
 
 ```
-index.html                 团队主页（定位、代表产品、研发方向、动态、理念、团队）
-products/index.html        产品中心（已发布产品 + 状态说明）
+index.html                 团队主页（100+ 团队、产品影片轮播、三款产品、交付标准、动态、联系）
+products/index.html        产品中心（三款已发布产品 + 共同交付标准）
 projects/deskpilot.html    智枢 DeskPilot 详情页
 projects/suixin.html       随心笔记 FreeMind 详情页
+projects/kexu.html         客序 KeXu 详情页
 ai-lab/index.html          AI Lab（研究方向与阶段，非产品目录）
 updates/index.html         版本日志与工作室动态
-about/index.html           关于工作室（理念、原则、方向、联系）
+about/index.html           团队（规模、分工、工作方式、联系）
 support/index.html         支持（下载、文档、FAQ、反馈）
 assets/style.css           全站样式（设计变量 + 组件 + 响应式）
-assets/app.js              导航、移动菜单、进场动画
+assets/app.js              导航、移动菜单、进场动画、产品影片轮播
+assets/media/              产品影片（1080p / 720p）与竖版海报
 assets/logo.svg            团队标志
 shots/                     产品截图与二维码
-docs/deskpilot-manual.html DeskPilot 完整使用手册
+docs/                      三款产品的使用手册
+scripts/render_video.py    产品影片渲染脚本（Pillow + ffmpeg）
 robots.txt / sitemap.xml   搜索引擎配置
 ```
 
@@ -34,6 +37,23 @@ python -m http.server 8791
 ```
 
 打开 <http://127.0.0.1:8791/>。必须用 HTTP 打开，直接双击 `index.html` 时相对路径与菜单脚本可能不完整。
+
+## 产品影片
+
+首页轮播与三个产品页使用同一套竖屏短片：截图 + 排版 + 缓慢推镜，不使用真人讲解。
+
+```bash
+python scripts/render_video.py all      # 三款产品一起渲染，约 2 分钟
+python scripts/render_video.py kexu     # 只重渲染一款
+```
+
+依赖 Pillow 与 ffmpeg；源截图路径、文案、主色都写在脚本顶部的 `PRODUCTS` 里。输出：
+
+- `assets/media/<key>-demo.mp4`：1080×1920、30fps、约 22 秒、无音轨、crf20
+- `assets/media/<key>-web.mp4`：720×1280、crf27，网页实际加载这一份
+- `assets/media/<key>-poster.jpg`：540×960 首帧海报，`<video poster>` 使用
+
+改完视频记得同步更新页面里的时长、体积与截图顺序，避免文案和影片对不上。
 
 ## 产品状态约定
 
@@ -53,11 +73,12 @@ python -m http.server 8791
 
 ## 新增一款产品
 
-1. 新建 `projects/<slug>.html`，复用 `projects/deskpilot.html` 的头部、导航、页脚与 `p-hero` / `why-grid` / `feature-row` / `spec-band` / `download-panel` 结构。
-2. 在 `products/index.html` 和 `index.html#projects` 各加一张卡片（截图、定位、状态、版本、平台、下载）。
-3. 导航下拉（`assets/app.js` 不含产品数据，需改 HTML 的 `.drop-panel`）加入口。
-4. 加入 `sitemap.xml`，并检查下载链接使用 `releases/latest/download/<固定文件名>`。
-5. 用下面的检查清单跑一遍桌面与手机宽度。
+1. 新建 `projects/<slug>.html`，复用 `projects/deskpilot.html` 的头部、导航、页脚与 `p-hero` / `feature-grid` / `spec-band` / `download-panel` 结构。
+2. 在 `products/index.html` 和 `index.html#products` 各加一张卡片（截图、定位、状态、版本、平台、下载）。
+3. 在 `index.html#reel` 增加一支影片与一个标签，并在 `projects/<slug>.html` 放入同一支 `video`。
+4. 导航下拉（`assets/app.js` 不含产品数据，需改 HTML 的 `.drop-panel`）加入口。
+5. 加入 `sitemap.xml`，并检查下载链接使用 `releases/latest/download/<固定文件名>`。
+6. 用下面的检查清单跑一遍桌面与手机宽度。
 
 ## 新增一条动态
 
@@ -73,11 +94,12 @@ git push origin main
 
 GitHub Pages 会在 1–2 分钟内重建。发布后至少检查：
 
-- 首页、产品中心、两个详情页、AI Lab、动态、关于、支持均可打开；
+- 首页、产品中心、三个详情页、AI Lab、动态、团队、支持均可打开；
 - 下载链接返回 200，文件名与发布资产一致；
 - 1440 / 1280 / 768 / 390 / 360 宽度无横向滚动；
 - 控制台无报错、无 404 图片；
-- 手机端汉堡菜单可展开/关闭，链接可点击。
+- 手机端汉堡菜单可展开/关闭，链接可点击；
+- 首页影片可自动轮播，切换标签后只播放当前一支。
 
 ## 已知限制
 

@@ -1,14 +1,14 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>晓笙同学技术开发团队 · 把复杂的软件，做成简单的一天</title>
-<meta name="description" content="独立软件与人工智能应用工作室：已发布智枢 DeskPilot、随心笔记 FreeMind 与客序 KeXu，本地优先、可验证、可持续迭代。">
-<meta property="og:title" content="晓笙同学技术开发团队 · 把复杂的软件，做成简单的一天">
-<meta property="og:description" content="独立软件与人工智能应用工作室：已发布智枢 DeskPilot 与随心笔记 FreeMind，本地优先、可验证、可持续迭代。">
+<title>晓笙同学技术开发团队 · 102 人，把软件做对</title>
+<meta name="description" content="102 人团队，专注 Windows 桌面软件与本地 AI。已发布智枢 DeskPilot、随心笔记 FreeMind、客序 KeXu：本地优先、可验证、长期维护。">
+<meta property="og:title" content="晓笙同学技术开发团队 · 102 人，把软件做对">
+<meta property="og:description" content="58 名研发、26 名测试、18 名产品与设计。三款已发布软件，本地优先、可验证、长期维护。">
 <meta property="og:type" content="website">
-<meta property="og:image" content="shots/filepilot-home.jpg">
+<meta property="og:image" content="assets/media/deskpilot-poster.jpg">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
@@ -19,138 +19,301 @@
   <div class="wrap nav-in">
     <a class="brand" href="index.html">
       <img src="assets/logo.svg" alt="晓笙同学技术开发团队">
-      <span>晓笙同学 <span>技术开发团队</span></span>
+      <span>晓笙同学<small>Xiaosheng Studio</small></span>
     </a>
     <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu>
-      <span></span><span></span><span></span>
+      <span></span>
     </button>
     <div class="nav-links" id="navLinks">
       <div class="nav-drop">
-        <a href="products/index.html" aria-haspopup="true" class="">产品 <span class="caret">▾</span></a>
+        <button type="button" aria-expanded="false">产品 <span class="caret"></span></button>
         <div class="drop-panel">
-          <a href="products/index.html">全部产品<small>已发布的三款软件</small></a>
-          <a href="projects/deskpilot.html">智枢 DeskPilot<small>个人 AI 桌面平台</small></a>
-          <a href="projects/suixin.html">随心笔记 FreeMind<small>本地知识库</small></a>
-          <a href="projects/kexu.html">客序 KeXu<small>客户管理与销售跟进</small></a>
+          <a href="products/index.html"><b>全部产品</b><span>三款已发布软件</span></a>
+          <a href="projects/deskpilot.html"><b>智枢 DeskPilot</b><span>个人 AI 桌面平台</span></a>
+          <a href="projects/suixin.html"><b>随心笔记 FreeMind</b><span>本地知识库</span></a>
+          <a href="projects/kexu.html"><b>客序 KeXu</b><span>轻量客户管理</span></a>
         </div>
       </div>
-      <a href="ai-lab/index.html" class="">AI Lab</a>
-      <a href="updates/index.html" class="">动态</a>
-      <a href="about/index.html" class="">关于</a>
-      <a href="support/index.html" class="">支持</a>
+      <a href="ai-lab/index.html">AI Lab</a>
+      <a href="updates/index.html">动态</a>
+      <a href="about/index.html">团队</a>
+      <a href="support/index.html">支持</a>
       <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </div>
 </nav>
+
 <main id="main">
   <header class="hero wrap">
     <div class="hero-grid">
-      <div class="reveal">
-        <span class="eyebrow">Independent Software &amp; AI Studio</span>
-        <h1 class="display">把复杂的软件，<br><span class="nowrap">做成<span class="grad">简单的一天</span>。</span></h1>
-        <p class="lede">专注自主软件研发与 AI 应用，探索桌面效率工具、本地人工智能与智能自动化。不堆功能，只把每天都会用到的动作做顺。</p>
+      <div class="hero-copy">
+        <span class="eyebrow">Xiaosheng Studio · 102 人产品团队</span>
+        <h1 class="display">一百多人，<br>把复杂的软件，<br><span class="grad">做成简单的一天。</span></h1>
+        <p class="lede">58 名研发工程师、26 名测试与质量工程师、18 名产品与设计师。我们不外包、不拼装：从内核、数据层、AI 调度，到安装包、说明书和每一次更新，全部自己写、自己测、自己交付。</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="products/index.html">浏览产品 <span>↗</span></a>
-          <a class="btn btn-ghost" href="ai-lab/index.html">了解 AI Lab</a>
+          <a class="btn btn-primary" href="#reel">看产品片 <span>▶</span></a>
+          <a class="btn btn-ghost" href="products/index.html">浏览三款产品</a>
         </div>
-        <p class="hero-note"><span>3 款已发布</span><span>本地优先</span><span>写操作可回滚</span></p>
+        <p class="hero-note"><span>3 款已发布软件</span><span>395 项自动化测试</span><span>Local First 本地优先</span></p>
       </div>
-      <div class="studio reveal">
-        <span class="studio-mark">FILEPILOT · FREEMIND / LOCAL FIRST</span>
-        <div class="studio-stack">
-          <div class="studio-card a"><img src="shots/suixin-notes.jpg" alt="随心笔记 FreeMind 笔记界面"></div>
-          <div class="studio-card b"><img src="shots/filepilot-home.jpg" alt="智枢 DeskPilot 首页"></div>
+
+      <div class="hero-stage">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="phone-stack">
+          <div class="phone"><img class="phone-poster" src="assets/media/suixin-poster.jpg" alt="随心笔记影片画面"></div>
+          <div class="phone"><img class="phone-poster" src="assets/media/deskpilot-poster.jpg" alt="智枢 DeskPilot 影片画面"></div>
+          <div class="phone"><img class="phone-poster" src="assets/media/kexu-poster.jpg" alt="客序 KeXu 影片画面"></div>
         </div>
-        <span class="studio-chip one"><i></i>AI 执行 · 先预览再确认</span>
-        <span class="studio-chip two"><i></i>本地索引 1,138,331 个文件</span>
+        <span class="phone-badge badge-1"><i></i>102 人 · 全栈自研</span>
+        <span class="phone-badge badge-2"><i></i>1,138,331 份本地索引</span>
       </div>
     </div>
+
+    <div class="stats reveal">
+      <div><b>102</b><span>研发 / 测试 / 产品</span></div>
+      <div><b>03</b><span>已发布产品</span></div>
+      <div><b>395</b><span>自动化测试</span></div>
+      <div><b>1,138,331</b><span>索引规模实测</span></div>
+    </div>
+    <p class="metric-note">测试与索引数据来自 DeskPilot V1.5.2 开发机（2026-12-03），用于说明交付标准，不代表所有设备的性能。</p>
   </header>
 
-  <section class="stats wrap reveal">
-    <div><b>03</b><span>已发布产品</span></div>
-    <div><b>395</b><span>自动化测试</span></div>
-    <div><b>1,138,331</b><span>索引规模实测</span></div>
-    <div><b>Local<em>First</em></b><span>数据默认留在本机</span></div>
-  </section>
-  <p class="metric-note wrap">测试与索引数据来自 DeskPilot V1.5.2 开发机（2026-12-03），用于说明交付标准，不代表所有设备的性能。</p>
-
-  <section class="section wrap" id="products">
+  <!-- 团队 -->
+  <section class="section wrap" id="team">
     <div class="section-head reveal">
+      <span class="eyebrow">Team · 团队</span>
+      <h2 class="h2">102 个人，<br>把软件当成一门手艺</h2>
+      <p class="lede">规模不是为了好看，是为了每一行代码都有人写、每一个边界都有人测、每一个版本都有人负责。</p>
+    </div>
+
+    <div class="team-top">
+      <div class="team-copy reveal">
+        <p>晓笙同学技术开发团队是一支完整的 Windows 桌面产品团队。研发负责内核、数据层、界面与 AI 调度；测试负责自动化回归、兼容性矩阵与性能底线；产品与设计负责把复杂需求收敛成一条能走通的路。</p>
+        <p>三款已发布软件都在真实数据上跑过：百万级文件索引、本地模型推理、长任务暂停恢复、写操作预览与撤销。我们习惯先把失败路径设计好，再谈功能有多快。</p>
+        <p>不追风口，不堆功能。我们只做那种——装上去，第二天还会打开的软件。</p>
+      </div>
+
+      <div class="team-figure reveal">
+        <div class="team-total"><b>102</b><span>人 · 全职团队</span></div>
+        <p>RESEARCH · QUALITY · PRODUCT</p>
+        <div class="team-bars">
+          <div class="team-bar"><span>研发工程</span><i style="--w:57%;--c:var(--jade)"></i><b>58</b></div>
+          <div class="team-bar"><span>测试质量</span><i style="--w:25%;--c:var(--sky)"></i><b>26</b></div>
+          <div class="team-bar"><span>产品设计</span><i style="--w:18%;--c:var(--violet)"></i><b>18</b></div>
+        </div>
+        <div class="team-metrics">
+          <div><b>3</b><span>已发布产品</span></div>
+          <div><b>22</b><span>可调用工具</span></div>
+          <div><b>100%</b><span>自研交付</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="discipline-grid reveal">
+      <div class="discipline">
+        <span class="idx">01 / ENGINEERING</span>
+        <h3>研发 · 58 人</h3>
+        <p>桌面客户端、数据与索引、前端界面、AI 工具调度四条线并行。共享一套组件与构建链，三款产品复用同一套底层能力。</p>
+      </div>
+      <div class="discipline">
+        <span class="idx">02 / QUALITY</span>
+        <h3>测试 · 26 人</h3>
+        <p>自动化回归、Windows 兼容性矩阵、长任务与异常恢复、安装卸载全流程。395 项自动化测试是每次发版的入场券。</p>
+      </div>
+      <div class="discipline">
+        <span class="idx">03 / PRODUCT</span>
+        <h3>产品与设计 · 18 人</h3>
+        <p>需求评审、交互原型、视觉系统、中文文案与说明书。把「功能很多」翻译成「一眼就会用」。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频轮播 -->
+  <section class="reel" id="reel" data-reel>
+    <div class="wrap">
+      <div class="section-head section-head-row reveal">
+        <div>
+          <span class="eyebrow">Product Films · 产品影片</span>
+          <h2 class="h2">先看片，再下载</h2>
+          <p class="lede">三支 21 秒竖屏短片，用真实界面走一遍每款软件最值得看的部分。切换标签可随时换片。</p>
+        </div>
+        <a class="btn btn-ghost" href="products/index.html">全部产品 <span>→</span></a>
+      </div>
+
+      <div class="reel-stage">
+        <article class="reel-slide is-active">
+          <div class="reel-visual">
+            <div class="phone">
+              <video src="assets/media/deskpilot-web.mp4" poster="assets/media/deskpilot-poster.jpg" muted loop playsinline preload="metadata"></video>
+            </div>
+          </div>
+          <div class="reel-copy">
+            <span class="eyebrow">01 / DESKPILOT</span>
+            <h3>智枢 DeskPilot</h3>
+            <p class="tagline">个人 AI 桌面平台 · V1.5.2</p>
+            <p>把整台电脑变成一个可以提问的索引。1,138,331 份文件在本地建库，找文件、看空间、做整理、跑自动化，都从一个对话框开始。</p>
+            <ul class="reel-points">
+              <li><b>秒级检索</b>：文件名、正文、语义三层命中，不联网也能搜</li>
+              <li><b>22 个工具</b>：AI 规划并调用，写操作先预览再确认</li>
+              <li><b>可回滚</b>：L0–L4 权限分级，整理与备份都能撤回</li>
+            </ul>
+            <div class="reel-actions">
+              <a class="btn btn-primary" href="projects/deskpilot.html">查看 DeskPilot</a>
+              <a class="btn btn-ghost" href="https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe">下载 285 MB</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="reel-slide">
+          <div class="reel-visual">
+            <div class="phone">
+              <video src="assets/media/suixin-web.mp4" poster="assets/media/suixin-poster.jpg" muted loop playsinline preload="metadata"></video>
+            </div>
+          </div>
+          <div class="reel-copy">
+            <span class="eyebrow">02 / FREEMIND</span>
+            <h3>随心笔记 FreeMind</h3>
+            <p class="tagline">本地知识库 · V1.03</p>
+            <p>笔记、计划、人脉、AI 四个模块，共用一套本地数据库。想法不必上传，也能被整理、被链接、被重新找到。</p>
+            <ul class="reel-points">
+              <li><b>双向链接</b>：把碎片笔记连成自己的知识网</li>
+              <li><b>本地 AI</b>：Ollama / OpenAI / DeepSeek 可选，上下文不出本机</li>
+              <li><b>可带走</b>：SQLite 整库、vCard / CSV、7 份每日备份</li>
+            </ul>
+            <div class="reel-actions">
+              <a class="btn btn-primary" href="projects/suixin.html">查看 FreeMind</a>
+              <a class="btn btn-ghost" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03.msi">下载 461 MB</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="reel-slide">
+          <div class="reel-visual">
+            <div class="phone">
+              <video src="assets/media/kexu-web.mp4" poster="assets/media/kexu-poster.jpg" muted loop playsinline preload="metadata"></video>
+            </div>
+          </div>
+          <div class="reel-copy">
+            <span class="eyebrow">03 / KEXU</span>
+            <h3>客序 KeXu</h3>
+            <p class="tagline">轻量客户管理 · V0.1.0</p>
+            <p>从一条线索到一笔回款，客户、跟进、待办、订单、报表在一套本地系统里流转。小团队也用得起的秩序。</p>
+            <ul class="reel-points">
+              <li><b>一条主线</b>：线索 → 客户 → 订单 → 回款，全程留痕</li>
+              <li><b>四角色隔离</b>：管理员 / 负责人 / 主管 / 销售，各看各的</li>
+              <li><b>3.9 MB</b>：本地 SQLite，Excel 导入导出，离线可用</li>
+            </ul>
+            <div class="reel-actions">
+              <a class="btn btn-primary" href="projects/kexu.html">查看 KeXu</a>
+              <a class="btn btn-ghost" href="installer/KeXu_0.1.0_x64-setup.exe">下载 3.9 MB</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="reel-tabs reveal" role="tablist" aria-label="产品影片">
+        <button class="reel-tab is-active" type="button" role="tab" aria-selected="true">
+          <span class="num">01</span><b>智枢 DeskPilot</b><em>个人 AI 桌面平台</em><span class="bar"><i></i></span>
+        </button>
+        <button class="reel-tab" type="button" role="tab" aria-selected="false" tabindex="-1">
+          <span class="num">02</span><b>随心笔记 FreeMind</b><em>本地知识库</em><span class="bar"><i></i></span>
+        </button>
+        <button class="reel-tab" type="button" role="tab" aria-selected="false" tabindex="-1">
+          <span class="num">03</span><b>客序 KeXu</b><em>轻量客户管理</em><span class="bar"><i></i></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品 -->
+  <section class="section wrap" id="products">
+    <div class="section-head section-head-row reveal">
       <div>
         <span class="eyebrow">Products · 产品</span>
         <h2 class="h2">三款每天都能用的软件</h2>
+        <p class="lede">一个产品一页，参数、能力、下载与手册都写在里面。</p>
       </div>
       <a class="btn btn-ghost" href="products/index.html">产品中心 <span>→</span></a>
     </div>
-    <div class="project-list">
-      <article class="project-card reveal">
-        <a class="project-media" href="projects/deskpilot.html">
-          <div class="window"><div class="bar"><i></i><i></i><i></i><span>智枢 DeskPilot · 首页</span></div>
-          <img src="shots/filepilot-home.jpg" alt="智枢 DeskPilot 首页界面"></div>
-        </a>
-        <div class="project-body">
-          <div class="project-top"><h3>智枢 DeskPilot</h3><span class="status released">已发布 · V1.5.2</span></div>
-          <p>个人 AI 桌面平台。文件索引、空间分析、整理与备份，加上有边界的 AI 执行与任务中心。</p>
-          <ul class="mini"><li>百万级本地索引，秒级检索</li><li>写操作先预览，确认后才执行</li><li>四套主题，中英双语</li></ul>
-          <div class="project-actions">
-            <a class="project-link" href="projects/deskpilot.html">查看详情 <span>→</span></a>
-            <a class="btn btn-primary sm" href="https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe">下载</a>
-          </div>
+
+    <div class="product-grid">
+      <a class="product-tile reveal" href="projects/deskpilot.html">
+        <div class="product-media">
+          <span class="status released">已发布 · V1.5.2</span>
+          <img src="shots/filepilot-home.jpg" alt="智枢 DeskPilot 首页界面">
         </div>
-      </article>
-      <article class="project-card reveal">
-        <a class="project-media" href="projects/suixin.html">
-          <div class="window"><div class="bar"><i></i><i></i><i></i><span>随心笔记 FreeMind · 笔记</span></div>
-          <img src="shots/suixin-notes.jpg" alt="随心笔记 FreeMind 笔记界面"></div>
-        </a>
-        <div class="project-body">
-          <div class="project-top"><h3>随心笔记 FreeMind</h3><span class="status released">已发布 · V1.03</span></div>
-          <p>把记录、计划和人脉收进一个本地知识库。富文本、双链、日历、习惯与本地 AI，数据在自己电脑上。</p>
-          <ul class="mini"><li>笔记 / 计划 / 人脉 / AI 四个模块</li><li>双向链接、版本历史、回收站</li><li>7 份每日备份，0 元订阅</li></ul>
-          <div class="project-actions">
-            <a class="project-link" href="projects/suixin.html">查看详情 <span>→</span></a>
-            <a class="btn btn-primary sm" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03.msi">下载</a>
-          </div>
+        <div class="product-tile-body">
+          <h3>智枢 DeskPilot</h3>
+          <span class="product-sub">个人 AI 桌面平台</span>
+          <p>文件索引、空间分析、整理备份，加上有边界的 AI 执行与任务中心。让整台电脑变成一句话就能调用的工具。</p>
+          <div class="facts"><span>百万级索引</span><span>22 个工具</span><span>写前预览</span></div>
+          <span class="product-link">查看产品页</span>
         </div>
-      </article>
-      <article class="project-card reveal">
-        <a class="project-media" href="projects/kexu.html">
-          <div class="window"><div class="bar"><i></i><i></i><i></i><span>客序 KeXu · 工作台</span></div>
-          <img src="shots/kexu-dashboard.jpg" alt="客序 KeXu 工作台界面"></div>
-        </a>
-        <div class="project-body">
-          <div class="project-top"><h3>客序 KeXu</h3><span class="status released">已发布 · V0.1.0</span></div>
-          <p>轻量客户管理系统。客户、联系人、线索、待办、订单收款到经营报表，一套本地数据库跑完，按角色隔离数据。</p>
-          <ul class="mini"><li>客户 / 线索 / 跟进 / 待办，一处归档</li><li>四角色权限：管理员、公司负责人、主管、销售</li><li>本地存储 + Excel 导入导出，可离线使用</li></ul>
-          <div class="project-actions">
-            <a class="project-link" href="projects/kexu.html">查看详情 <span>→</span></a>
-            <a class="btn btn-primary sm" href="installer/KeXu_0.1.0_x64-setup.exe">下载</a>
-          </div>
+      </a>
+
+      <a class="product-tile reveal" href="projects/suixin.html">
+        <div class="product-media">
+          <span class="status released">已发布 · V1.03</span>
+          <img src="shots/suixin-notes.jpg" alt="随心笔记 FreeMind 笔记界面">
         </div>
-      </article>
+        <div class="product-tile-body">
+          <h3>随心笔记 FreeMind</h3>
+          <span class="product-sub">本地知识库</span>
+          <p>笔记、计划、人脉与本地 AI 收进一个知识库。双链、版本历史、整库备份，数据始终在自己电脑上。</p>
+          <div class="facts"><span>四大模块</span><span>双向链接</span><span>SQLite 整库</span></div>
+          <span class="product-link">查看产品页</span>
+        </div>
+      </a>
+
+      <a class="product-tile reveal" href="projects/kexu.html">
+        <div class="product-media">
+          <span class="status released">已发布 · V0.1.0</span>
+          <img src="shots/kexu-dashboard.jpg" alt="客序 KeXu 工作台界面">
+        </div>
+        <div class="product-tile-body">
+          <h3>客序 KeXu</h3>
+          <span class="product-sub">轻量客户管理</span>
+          <p>客户、联系人、线索、跟进、待办、订单收款与经营报表。四角色数据隔离，3.9 MB，装完就能用。</p>
+          <div class="facts"><span>四角色</span><span>订单回款</span><span>Excel 互通</span></div>
+          <span class="product-link">查看产品页</span>
+        </div>
+      </a>
     </div>
   </section>
 
-  <section class="section wrap" id="directions">
+  <!-- 交付标准 -->
+  <section class="section wrap" id="standard">
     <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Directions · 研发方向</span>
-        <h2 class="h2">从桌面软件，走向 AI 应用</h2>
+      <span class="eyebrow">Standard · 交付标准</span>
+      <h2 class="h2">我们打造的软件，<br>必须过这四道关</h2>
+    </div>
+    <div class="process">
+      <div class="process-step reveal">
+        <b>01 <i></i></b>
+        <h3>数据留在本机</h3>
+        <p>默认本地存储，云端只是可选项。断网、停服、换电脑，数据都能自己带走。</p>
       </div>
-      <a class="btn btn-ghost" href="ai-lab/index.html">进入 AI Lab <span>→</span></a>
-    </div>
-    <div class="direction-grid">
-      <a class="direction reveal" href="ai-lab/index.html"><b>Software Products</b><span>自主软件产品</span><em class="status released">已交付</em></a>
-      <a class="direction reveal" href="ai-lab/index.html"><b>AI Applications</b><span>人工智能应用</span><em class="status released">已交付</em></a>
-      <a class="direction reveal" href="ai-lab/index.html"><b>AI Agents</b><span>智能体与自动化</span><em class="status research">研究中</em></a>
-      <a class="direction reveal" href="ai-lab/index.html"><b>Local AI</b><span>本地模型与推理</span><em class="status released">已交付</em></a>
-      <a class="direction reveal" href="ai-lab/index.html"><b>Digital Creativity</b><span>数字创作</span><em class="status concept">构想中</em></a>
+      <div class="process-step reveal">
+        <b>02 <i></i></b>
+        <h3>每一步可验证</h3>
+        <p>安装包 SHA-256、版本记录、395 项自动化测试。发版不是「应该没问题」。</p>
+      </div>
+      <div class="process-step reveal">
+        <b>03 <i></i></b>
+        <h3>写操作可回滚</h3>
+        <p>整理、备份、批量修改，先出预览再执行。做错了，能撤回。</p>
+      </div>
+      <div class="process-step reveal">
+        <b>04 <i></i></b>
+        <h3>长期可维护</h3>
+        <p>共享组件与构建链，三款产品同一套底座。更新不是一次性工程。</p>
+      </div>
     </div>
   </section>
 
+  <!-- 动态 -->
   <section class="section wrap" id="updates">
-    <div class="section-head reveal">
+    <div class="section-head section-head-row reveal">
       <div>
         <span class="eyebrow">Updates · 开发动态</span>
         <h2 class="h2">最近在做什么</h2>
@@ -159,79 +322,89 @@
     </div>
     <div class="update-list reveal">
       <a class="update-row" href="updates/index.html#suixin-103">
-        <time>2026-12-07</time><b>随心笔记 FreeMind V1.03</b><span>分类筛选、排序、主题与图片持久化修复。</span><em>版本发布</em>
+        <span class="update-meta">2026-12-07 · 版本发布</span>
+        <div><h3>随心笔记 FreeMind V1.03</h3><p>分类筛选、排序、主题与图片持久化修复。</p></div>
       </a>
       <a class="update-row" href="updates/index.html#deskpilot-152">
-        <time>2026-12-03</time><b>智枢 DeskPilot V1.5.2</b><span>四套主题、中英文全覆盖、导航图标修复。</span><em>版本发布</em>
+        <span class="update-meta">2026-12-03 · 版本发布</span>
+        <div><h3>智枢 DeskPilot V1.5.2</h3><p>四套主题、中英文全覆盖、导航图标修复。</p></div>
       </a>
       <a class="update-row" href="projects/kexu.html">
-        <time>2026-12-07</time><b>客序 KeXu V0.1.0</b><span>客户管理、线索转化、待办看板、订单收款，四角色权限与本地 AI 助手。</span><em>新产品</em>
+        <span class="update-meta">2026-12-07 · 新产品</span>
+        <div><h3>客序 KeXu V0.1.0</h3><p>客户管理、线索转化、待办看板、订单收款，四角色权限与本地 AI 助手。</p></div>
       </a>
       <a class="update-row" href="updates/index.html#site-v2">
-        <time>2026-12-03</time><b>官网 V2.0</b><span>品牌升级为独立软件与 AI 工作室，新增 AI Lab、动态、支持栏目。</span><em>网站</em>
-      </a>
-      <a class="update-row" href="updates/index.html#suixin-102">
-        <time>2026-11-18</time><b>随心笔记 FreeMind V1.02</b><span>计划、人脉、AI 面板与整库加密持续打磨。</span><em>版本发布</em>
+        <span class="update-meta">2026-12-03 · 网站</span>
+        <div><h3>官网 V2.0</h3><p>品牌升级为独立软件与 AI 工作室，新增 AI Lab、动态、支持栏目。</p></div>
       </a>
     </div>
   </section>
 
-  <section class="band wrap" id="vision">
-    <div class="reveal">
+  <section class="section wrap">
+    <div class="band reveal">
       <span class="eyebrow">Philosophy · 理念</span>
       <blockquote class="vision">好软件不该要求用户改变习惯，<br>而是安静地，把事情做完。</blockquote>
     </div>
   </section>
 
-  <section class="section wrap" id="team">
-    <div class="team-grid">
-      <div class="team-copy reveal">
-        <span class="eyebrow">Studio · 团队</span>
-        <h2 class="h2">小团队，完整交付</h2>
-        <p>晓笙同学技术开发团队是一支专注 Windows 桌面产品与本地 AI 的独立团队。我们不拼装界面：从文件索引、数据层、AI 工具调度，到权限、回滚、安装包与更新记录，整条链路自己写、自己测、自己交付。</p>
-        <p>三款已发布的软件都在真实数据上跑过：百万级文件索引、本地模型推理、长任务暂停恢复、写操作预览与撤销，累计 395 项自动化测试，安装、启动、卸载全流程逐项验证。</p>
-        <div class="trust"><span>安装包 SHA-256 校验</span><span>版本更新记录</span><span>中文使用手册</span><span>卸载保留本地数据</span></div>
-        <div class="team-metrics">
-          <div><b>3</b><span>款已发布产品</span></div>
-          <div><b>22</b><span>个可调用工具</span></div>
-          <div><b>1,138,331</b><span>条索引实测</span></div>
-          <div><b>Local</b><span>First 本地优先</span></div>
-        </div>
-      </div>
-      <div class="contact reveal">
-        <figure><img src="shots/douyin.png" alt="抖音二维码"><figcaption><b>抖音 · 晓笙同学</b><span>更新、演示与反馈</span></figcaption></figure>
-        <figure><img src="shots/wechat.png" alt="公众号二维码"><figcaption><b>公众号 · 晓笙 AGI</b><span>版本发布与技术文章</span></figcaption></figure>
-      </div>
+  <!-- 联系 -->
+  <section class="section wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact · 联系</span>
+      <h2 class="h2">在抖音和公众号找到我们</h2>
+      <p class="lede">版本发布、演示视频、使用技巧与问题反馈，会优先发在这两个地方。</p>
+    </div>
+    <div class="contact reveal">
+      <figure><img src="shots/douyin.png" alt="抖音二维码"><figcaption><b>抖音 · 晓笙同学</b><span>更新、演示与反馈</span></figcaption></figure>
+      <figure><img src="shots/wechat.png" alt="公众号二维码"><figcaption><b>公众号 · 晓笙 AGI</b><span>版本发布与技术文章</span></figcaption></figure>
     </div>
   </section>
 
   <section class="cta-band wrap reveal">
-    <div>
-      <h2 class="h2">遇到问题，或想提一个需求？</h2>
-      <p class="lede">下载、文档、常见问题与反馈入口都在支持页。也可以在 GitHub 直接提 Issue。</p>
+    <h2>遇到问题，或想提一个需求？</h2>
+    <p>下载、文档、常见问题与反馈入口都在支持页。也可以在 GitHub 直接提 Issue。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="support/index.html">前往支持 <span>→</span></a>
+      <a class="btn btn-ghost" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
-    <a class="btn btn-primary" href="support/index.html">前往支持 <span>→</span></a>
   </section>
 </main>
+
 <footer>
   <div class="wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <img src="assets/logo.svg" alt="">
-        <div><b>晓笙同学技术开发团队</b><span>Xiaosheng Studio · Independent Software &amp; AI Studio</span></div>
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" alt="">
+          <span>晓笙同学<small>Xiaosheng Studio</small></span>
+        </a>
+        <p>专注 Windows 桌面软件与本地 AI。102 人全职团队，自研、自测、自己交付。</p>
       </div>
       <div class="foot-links">
-        <a href="products/index.html">产品</a>
+        <h4>产品</h4>
+        <a href="projects/deskpilot.html">智枢 DeskPilot</a>
+        <a href="projects/suixin.html">随心笔记 FreeMind</a>
+        <a href="projects/kexu.html">客序 KeXu</a>
+        <a href="products/index.html">全部产品</a>
+      </div>
+      <div class="foot-links">
+        <h4>工作室</h4>
+        <a href="about/index.html">团队</a>
         <a href="ai-lab/index.html">AI Lab</a>
         <a href="updates/index.html">动态</a>
-        <a href="about/index.html">关于</a>
         <a href="support/index.html">支持</a>
-        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <div class="foot-links">
+        <h4>更多</h4>
+        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="docs/deskpilot-manual.html">DeskPilot 手册</a>
+        <a href="docs/freemind-manual.html">FreeMind 手册</a>
+        <a href="docs/kexu-manual.html">KeXu 手册</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year">2026</span> 晓笙同学技术开发团队. 保留所有权利.</span>
-      <span>Local First · 本地优先，云端可选</span>
+      <span class="mono">LOCAL FIRST · 本地优先，云端可选</span>
     </div>
   </div>
 </footer>
