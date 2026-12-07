@@ -184,7 +184,19 @@
   </section>
 
   <section id="s3">
-    <h2>3. 登录与账号</h2>
+    <section>
+<h2>授权与试用</h2>
+<p>软件采用「机器码 + 解锁码」的离线授权：</p>
+<ul>
+<li><b>试用期 30 天</b>：首次启动自动开始计时，剩余天数显示在左侧栏底部（琥珀色圆点）。</li>
+<li><b>机器码</b>：形如 <code>KEXU-XXXXX-XXXXX</code>，由本机硬件标识派生，一机一码。</li>
+<li><b>到期后</b>：登录页会切换为解锁界面，显示机器码并禁止登录；把机器码发给作者即可获取解锁码。</li>
+<li><b>解锁</b>：登录页解锁框，或登录后在「系统设置 → 授权与机器码」输入；解锁立即生效，无需重装。</li>
+<li><b>授权信息</b>：设置页显示机器码、试用开始、到期日与剩余天数；侧栏底部显示当前状态。</li>
+</ul>
+<p>提示：授权文件位于 <code>%PROGRAMDATA%\KeXu\license.json</code>，请勿手动修改；更换主板/重装系统可能改变机器码，需重新发码。</p>
+</section>
+<h2>3. 登录与账号</h2>
     <h3>登录</h3>
     <ul>
       <li>输入账号与密码，回车或点击「登录」。</li>
@@ -523,13 +535,7 @@
   </footer>
 </div>
 
-<style>
-  .back-support{position:fixed;left:18px;bottom:18px;z-index:99;display:inline-flex;align-items:center;gap:6px;
-    padding:8px 14px;border-radius:999px;background:#1f3a4c;color:#fff;font-size:13px;text-decoration:none;
-    box-shadow:0 8px 24px rgba(15,35,52,.28)}
-  .back-support:hover{background:#2a4d63;color:#fff}
-  @media print{.back-support{display:none}}
-</style>
-<a class="back-support" href="../support/index.html">← 返回支持页</a>
+<a id="kexu-back" href="../support/index.html#kexu" style="position:fixed;left:18px;bottom:18px;z-index:99;padding:8px 14px;border-radius:999px;background:rgba(20,30,40,.92);color:#8fe8d2;border:1px solid rgba(62,224,192,.35);font:12px/1 -apple-system,'Microsoft YaHei',sans-serif;text-decoration:none;">← 返回支持页</a>
+<style>@media print{#kexu-back{display:none}}</style>
 </body>
 </html>
