@@ -34,9 +34,9 @@
       "version": "V0.1.0",
       "date": "2026-12-08",
       "platform": "Windows 10 / 11 x64",
-      "size": 4477716,
-      "size_label": "4.3 MB",
-      "sha256": "CABAEE15785150ACD8F294F6ED103F82C50F1FE5BDE3FE5A4F67F7CB55B913BE",
+      "size": 4440553,
+      "size_label": "4.2 MB",
+      "sha256": "7B63D5918BAE766D3F5C21F917EA70695590948C28978DD16C12134D99405FC6",
       "installer": "KeXu_0.1.0_x64-setup.exe",
       "url": "installer/KeXu_0.1.0_x64-setup.exe",
       "page": "projects/kexu.html"
