@@ -23,9 +23,9 @@
       "platform": "Windows 10 / 11 + WebView2",
       "size": 484004408,
       "size_label": "461.6 MB",
-      "sha256": "20DDCCBB8B3713B557810A4ED8251E2CA4860F537A82BBCDF25BF846860A4C3F",
-      "installer": "SuiXinNotes-Setup-1.03-20261208.msi",
-      "url": "https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03-20261208.msi",
+      "sha256": "CA5DFCCFCDEB5E645FA897B39D4B2B66C092387C6F7897EF706FAB8A7950CCAF",
+      "installer": "SuiXinNotes-Setup-1.03-20261208-r2.msi",
+      "url": "https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03-20261208-r2.msi",
       "page": "projects/suixin.html"
     },
     {
