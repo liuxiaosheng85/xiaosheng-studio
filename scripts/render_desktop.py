@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-小盛工作室 · 产品影片渲染器（横屏 · 网页桌面版）
+晓笙同学技术开发团队 · 产品影片渲染器（横屏 · 网页桌面版）
 
 程序化生成 1920x1080 横屏产品视频：一块干净的电脑桌面 + 真实软件窗口 +
 轻微运镜 + 系统通知式文案。无真人出镜，无录屏杂讯。
@@ -211,8 +211,8 @@ def draw_menu_bar(img, cfg):
     d.rounded_rectangle([tx, ty, tx + tile, ty + tile], radius=5, fill=INK)
     d.text((tx + tile / 2, ty + tile / 2 - 1), cfg["monogram"], font=font(F_BOLD, 10),
            fill=cfg["accent"], anchor="mm")
-    d.text((tx + tile + 8, 17), "小盛工作室", font=font(F_BOLD, 13), fill=INK, anchor="lm")
-    x = tx + tile + 8 + d.textlength("小盛工作室", font=font(F_BOLD, 13)) + 22
+    d.text((tx + tile + 8, 17), "晓笙同学技术开发团队", font=font(F_BOLD, 13), fill=INK, anchor="lm")
+    x = tx + tile + 8 + d.textlength("晓笙同学技术开发团队", font=font(F_BOLD, 13)) + 22
     for item in ["产品", "文档", "支持"]:
         d.text((x, 17), item, font=font(F_BODY, 12), fill=(70, 84, 102), anchor="lm")
         x += d.textlength(item, font=font(F_BODY, 12)) + 18

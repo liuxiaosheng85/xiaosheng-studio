@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-小盛工作室 · 产品影片渲染器（竖屏 · 自媒体版）
+晓笙同学技术开发团队 · 产品影片渲染器（竖屏 · 自媒体版）
 程序化生成 1080x1920 竖屏产品视频：截图 + 排版 + 运镜，无真人出镜。
 输出到 assets/media/social/，供抖音 / 视频号 / 小红书等平台使用。
 
@@ -399,9 +399,9 @@ def render(cfg, frames_dir):
             if filled > 0:
                 d3.rounded_rectangle([x0, y0, x0 + seg_w * filled, y0 + 3], radius=2,
                                      fill=cfg["accent"] + (210,))
-        d3.text((78, 1778), "小盛工作室", font=font(F_BODY, 19),
+        d3.text((78, 1778), "晓笙同学技术开发团队", font=font(F_BODY, 19),
                 fill=(255, 255, 255, 66))
-        d3.text((78 + d3.textlength("小盛工作室", font=font(F_BODY, 19)) + 14, 1781),
+        d3.text((78 + d3.textlength("晓笙同学技术开发团队", font=font(F_BODY, 19)) + 14, 1781),
                 "XIAOSHENG STUDIO", font=font(F_MONO, 18),
                 fill=(255, 255, 255, 40))
         d3.text((W - 78, 1778), cfg["version"], font=font(F_MONO, 19),
