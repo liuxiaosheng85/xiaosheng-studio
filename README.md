@@ -102,6 +102,19 @@ python scripts/render_video.py kexu
 5. 加入 `sitemap.xml`，并检查下载链接使用 `releases/latest/download/<固定文件名>`。
 6. 用下面的检查清单跑一遍桌面与手机宽度。
 
+## 版本与校验（单一事实来源）
+
+官网所有版本号、发布日期、安装包大小与 SHA-256 统一记录在 `assets/products.json`。
+改版本时先改它，再同步页面，最后运行：
+
+```bash
+python scripts/check_releases.py
+```
+
+脚本会核对首页、产品中心、三个产品页、支持页、动态页上的版本 / 字节数 / SHA-256，
+并检查站内安装包（客序）的实际哈希。输出 `OK` 才允许发布；不一致时列出具体页面并以退出码 1 结束。
+产品详情页的「下载」面板与支持页的校验表都由这份数据派生，新增产品时一并补充。
+
 ## 新增一条动态
 
 在 `updates/index.html` 的版本列表顶部插入一条 `article.update-item`，写清产品、版本、日期、变更与已知问题；没有真实发布就不要写日期。

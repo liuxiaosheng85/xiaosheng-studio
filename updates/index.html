@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>开发动态 · 晓笙同学技术开发团队</title>
 <meta name="description" content="智枢 DeskPilot、随心笔记 FreeMind、客序 KeXu 的真实版本记录：版本号、日期、改动与已知问题。">
+<link rel="canonical" href="https://liuxiaosheng85.github.io/xiaosheng-studio/updates/index.html">
+<meta property="og:title" content="开发动态 · 三款软件的版本记录">
+<meta property="og:description" content="版本号、发布日期、改动与已知问题，按产品分列。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liuxiaosheng85.github.io/xiaosheng-studio/updates/index.html">
+<meta property="og:image" content="https://liuxiaosheng85.github.io/xiaosheng-studio/assets/media/deskpilot-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
@@ -48,6 +55,17 @@
   <section class="wrap updates">
     <h2 class="h2 reveal">产品版本</h2>
 
+    <article class="update-item reveal" id="security-20261208">
+      <div class="update-meta"><time>2026-12-08</time><span class="status released">已发布</span></div>
+      <h3>三款产品：离线授权与安全加固</h3>
+      <ul>
+        <li>授权统一为 Ed25519 离线签名，客户端只保留公钥；支持 1 个月 / 半年 / 1 年 / 永久，授权中心可查记录。</li>
+        <li>随心笔记修复任务栏图标再次点击无法最小化的问题。</li>
+        <li>客序取消通用默认密码：每台机器首次启动随机生成初始密码，写入 <code>%APPDATA%\KeXu\initial-admin.txt</code>。</li>
+        <li>智枢、随心、客序安装包均已重新构建，SHA-256 与字节数见支持页。</li>
+      </ul>
+    </article>
+
     <article class="update-item reveal" id="suixin-103">
       <div class="update-meta"><time>2026-12-07</time><span class="status released">已发布</span></div>
       <h3>随心笔记 FreeMind V1.03</h3>
@@ -68,7 +86,7 @@
         <li>四角色权限：系统管理员只管软件、公司负责人只看汇总、主管看团队、销售看本人。</li>
         <li>本地 SQLite 存储，Excel 导入导出（可脱敏）、备份恢复、操作审计、Windows 通知与托盘常驻。</li>
         <li>本地 AI 助手：客户洞察、经营日报、团队业绩解读，可接本机 Ollama，无需联网。</li>
-        <li>安装包约 3.9 MB，未签名，Windows SmartScreen 会提示；已知问题：暂无多语言界面。</li>
+        <li>安装包约 4.3 MB，未签名，Windows SmartScreen 会提示；初始密码随机生成，见 <code>%APPDATA%\KeXu\initial-admin.txt</code>。</li>
       </ul>
       <a class="project-link" href="../projects/kexu.html">查看产品 <span>→</span></a>
     </article>

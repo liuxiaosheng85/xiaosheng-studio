@@ -1,0 +1,45 @@
+{
+  "generated": "2026-12-08",
+  "note": "官网版本与安装包的唯一事实来源。改版本时先改这里，再运行 scripts/check_releases.py。",
+  "products": [
+    {
+      "id": "deskpilot",
+      "name": "智枢 DeskPilot",
+      "version": "V1.5.2",
+      "date": "2026-12-08",
+      "platform": "Windows 10 / 11 x64",
+      "size": 298848348,
+      "size_label": "285 MB",
+      "sha256": "8992855E94CB4116D587BC122E20CB52729A813E61388864E0ECE38AB7C23D10",
+      "installer": "FilePilot-Setup-1.5.2.exe",
+      "url": "https://github.com/liuxiaosheng85/filepilot/releases/latest/download/FilePilot-Setup.exe",
+      "page": "projects/deskpilot.html"
+    },
+    {
+      "id": "suixin",
+      "name": "随心笔记 FreeMind",
+      "version": "V1.03",
+      "date": "2026-12-08",
+      "platform": "Windows 10 / 11 + WebView2",
+      "size": 483975736,
+      "size_label": "461.6 MB",
+      "sha256": "F3DFC65D04B7639647266504D6FEA6AD577691CA9E81B23B3F5FC14F0746E2FC",
+      "installer": "SuiXinNotes-Setup-1.03.msi",
+      "url": "https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03.msi",
+      "page": "projects/suixin.html"
+    },
+    {
+      "id": "kexu",
+      "name": "客序 KeXu",
+      "version": "V0.1.0",
+      "date": "2026-12-08",
+      "platform": "Windows 10 / 11 x64",
+      "size": 4477716,
+      "size_label": "4.3 MB",
+      "sha256": "CABAEE15785150ACD8F294F6ED103F82C50F1FE5BDE3FE5A4F67F7CB55B913BE",
+      "installer": "KeXu_0.1.0_x64-setup.exe",
+      "url": "installer/KeXu_0.1.0_x64-setup.exe",
+      "page": "projects/kexu.html"
+    }
+  ]
+}
