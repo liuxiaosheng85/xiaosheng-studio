@@ -292,7 +292,7 @@ body.menu-open{overflow:hidden}
 .reel-points li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:1px;background:var(--jade)}
 .reel-points b{color:var(--text);font-weight:600}
 .reel-actions{display:flex;flex-wrap:wrap;gap:10px}
-.reel-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:clamp(32px,4vw,52px)}
+.reel-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(32px,4vw,52px)}
 .reel-tab{
   position:relative;text-align:left;padding:16px 18px 18px;border-radius:14px;
   border:1px solid var(--line);background:var(--panel);overflow:hidden;
@@ -621,6 +621,7 @@ footer{border-top:1px solid var(--line);padding:clamp(48px,6vw,72px) 0 32px;back
   .nav.open .nav-drop.open .drop-panel{display:block}
   .team-top{grid-template-columns:1fr;gap:36px}
   .reel-slide{grid-template-columns:1fr;gap:34px}
+  .reel-tabs{grid-template-columns:repeat(2,1fr)}
   .product-grid,.discipline-grid,.cards,.why-grid,.lab-grid,.doc-grid,.support-grid{grid-template-columns:repeat(2,1fr)}
   .spotlight{grid-template-columns:1fr;gap:26px}
   .spot-media{order:-1}
