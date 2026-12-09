@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "note": "官网版本与安装包的唯一事实来源。改版本时先改这里，再运行 scripts/check_releases.py。",
   "products": [
     {
@@ -40,6 +40,19 @@
       "installer": "KeXu_0.1.0_x64-setup.exe",
       "url": "installer/KeXu_0.1.0_x64-setup.exe",
       "page": "projects/kexu.html"
+    },
+    {
+      "id": "agenthub",
+      "name": "AgentHub",
+      "version": "V0.5.0",
+      "date": "2026-12-09",
+      "platform": "Windows 10 / 11 + WebView2",
+      "size": 5763048,
+      "size_label": "5.5 MB",
+      "sha256": "5D1CBF1455D59A86B9F2A77A71D7183B9FD63E15BCD83497E80AEDBFEBC2D61C",
+      "installer": "AgentHub_0.5.0_x64-setup.exe",
+      "url": "installer/AgentHub_0.5.0_x64-setup.exe",
+      "page": "projects/agenthub.html"
     }
   ]
 }

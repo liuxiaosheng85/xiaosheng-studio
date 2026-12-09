@@ -26,6 +26,7 @@ PAGES = [
     "projects/deskpilot.html",
     "projects/suixin.html",
     "projects/kexu.html",
+    "projects/agenthub.html",
     "support/index.html",
     "updates/index.html",
 ]
@@ -35,6 +36,7 @@ VERSION_PATTERNS = {
     "deskpilot": "V1.5.2",
     "suixin": "V1.03",
     "kexu": "V0.1.0",
+    "agenthub": "V0.5.0",
 }
 
 

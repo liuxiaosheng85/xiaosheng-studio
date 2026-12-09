@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub · AI 资源管理中心 · V0.5.0</title>
+<meta name="description" content="AgentHub V0.5.0：把 Agent、Skills、MCP、插件与模型收进一个本地资源库。一句话智能搜索、场景包一键装齐、安装前安全扫描，支持 6 种客户端，数据存本机。">
+<link rel="canonical" href="https://liuxiaosheng85.github.io/xiaosheng-studio/projects/agenthub.html">
+<meta property="og:title" content="AgentHub · AI 资源管理中心 · V0.5.0">
+<meta property="og:description" content="Agent、Skills、MCP、插件与模型的本地资源库。智能搜索、场景包一键装齐、安装前安全扫描，5.5 MB。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liuxiaosheng85.github.io/xiaosheng-studio/projects/agenthub.html">
+<meta property="og:image" content="https://liuxiaosheng85.github.io/xiaosheng-studio/shots/agenthub-dashboard.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<nav id="nav" class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo.svg" alt="晓笙同学开发团队">
+      <span>晓笙同学<small>Xiaosheng Studio</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-menu><span></span></button>
+    <div class="nav-links" id="navLinks">
+      <div class="nav-drop">
+        <button type="button" aria-expanded="false">产品 <span class="caret"></span></button>
+        <div class="drop-panel">
+          <a href="../products/index.html"><b>全部产品</b><span>四款已发布软件</span></a>
+          <a href="deskpilot.html"><b>智枢 DeskPilot</b><span>个人 AI 桌面平台</span></a>
+          <a href="suixin.html"><b>随心笔记 FreeMind</b><span>本地知识库</span></a>
+          <a href="kexu.html"><b>客序 KeXu</b><span>轻量客户管理</span></a>
+          <a href="agenthub.html"><b>AgentHub</b><span>AI 资源管理中心</span></a>
+        </div>
+      </div>
+      <a href="../ai-lab/index.html">AI Lab</a>
+      <a href="../updates/index.html">动态</a>
+      <a href="../about/index.html">团队</a>
+      <a href="../support/index.html">支持</a>
+      <a class="nav-cta" href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="page-hero p-hero wrap">
+    <div class="crumb"><a href="../index.html">首页</a><span>/</span><a href="../products/index.html">产品</a><span>/</span>AgentHub</div>
+    <div class="p-hero-grid">
+      <div>
+        <span class="eyebrow">AgentHub · AI Resource Center</span>
+        <h1 class="display">AgentHub<br><span class="grad">资源管理中心</span></h1>
+        <p class="lede">把散落在 GitHub 的 Agent、Skills、MCP、插件与模型，收进一个能在本机搜索、筛选、安装与回滚的资源库。装之前先看计划，跑完之后还能撤回。</p>
+        <div class="p-meta">
+          <span class="status released">已发布 · V0.5.0</span>
+          <span class="pill">Windows 10 / 11</span>
+          <span class="pill">5.5 MB</span>
+          <span class="pill">本地优先</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="../installer/AgentHub_0.5.0_x64-setup.exe">下载安装包</a>
+          <a class="btn btn-ghost" href="#download">校验与说明</a>
+        </div>
+        <p class="hero-note"><span>6 种客户端</span><span>5 类资源</span><span>本地 SQLite</span></p>
+      </div>
+      <div class="reveal">
+        <div class="reel-visual">
+          <div class="screen">
+            <img src="../shots/agenthub-dashboard.jpg" alt="AgentHub 首页：本地资源总览、采集进度与排行榜" width="1600" height="1050">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Capabilities · 能力</span>
+      <h2 class="h2">资源很多，<br>但每一步都看得见</h2>
+      <p class="lede">从发现、筛选、安全扫描到安装与回滚，全流程都留在本机。不需要先学会一套新的工作方式。</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><h3>五类资源，一个库</h3><p>Agent、Skills、MCP、插件工具与模型资源统一采集到本地 SQLite，支持分类、标签、星标与维护状态筛选。</p></div>
+      <div class="card reveal"><h3>一句话智能搜索</h3><p>直接描述要解决的问题，由本地 LLM 或兼容接口理解意图，再用向量相似度与关键词规则从本地库中筛选。</p></div>
+      <div class="card reveal"><h3>场景包一键装齐</h3><p>演示文稿、文档处理、浏览器自动化、前端开发等预置组合，按客户端一次装齐，不用逐个查找。</p></div>
+      <div class="card reveal"><h3>安装前先过安全</h3><p>资源卡片标注扫描状态与维护状态；安装前展示计划，写入客户端配置或本地目录，并保留备份。</p></div>
+      <div class="card reveal"><h3>更新与回滚</h3><p>更新中心检查上游最新提交，支持更新、回滚与历史记录。装错了，能退回上一个可用版本。</p></div>
+      <div class="card reveal"><h3>本地资料与应用锁</h3><p>昵称、头像、邮箱与绑定方式只写本机数据库；应用锁以加盐哈希保存，退出登录不会删除资料。</p></div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="feature-row">
+      <div class="feature-media reveal">
+        <img src="../shots/agenthub-agents.jpg" alt="AgentHub Agent 资源列表：安全状态、许可证与维护状态" width="1600" height="1050" loading="lazy" decoding="async">
+      </div>
+      <div class="feature-copy reveal">
+        <span class="eyebrow">Library · 资源库</span>
+        <h3>不是一个搜索结果页，<br>是一座可维护的资源库</h3>
+        <p>资源来自 GitHub，但索引、标签、扫描结果与安装记录都保存在本机。你可以按安全状态、安装状态与许可证筛选，也可以先看维护状态，再决定要不要装。</p>
+        <ul class="reel-points">
+          <li><b>最高 5,000 条</b>：本地库按采集目标扩容，FTS5 全文检索</li>
+          <li><b>安全状态可见</b>：未扫描、已扫描与风险标记直接写在卡片上</li>
+          <li><b>维护状态</b>：按上游最后一次提交时间标注活跃、放缓或长期未更新</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media reveal">
+        <img src="../shots/agenthub-bundles.jpg" alt="AgentHub 场景包：演示文稿、文档处理、浏览器自动化与前端开发" width="1600" height="1050" loading="lazy" decoding="async">
+      </div>
+      <div class="feature-copy reveal">
+        <span class="eyebrow">Bundles · 场景包</span>
+        <h3>把「一整套能力」<br>做成一次安装</h3>
+        <p>按常见需求预置资源组合，选好 OpenCode 或 Claude Code，一键装齐。安装走与单个资源相同的扫描、计划与备份流程，进度逐个可见。</p>
+        <ul class="reel-points">
+          <li><b>四种场景</b>：演示文稿、文档处理、浏览器自动化、前端开发</li>
+          <li><b>双客户端</b>：OpenCode 与 Claude Code 分别适配</li>
+          <li><b>同一套底线</b>：安装前扫描，安装后保留备份与记录</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-media reveal">
+        <img src="../shots/agenthub-account.jpg" alt="AgentHub 个人中心：本机资料、应用锁与绑定方式" width="1600" height="1050" loading="lazy" decoding="async">
+      </div>
+      <div class="feature-copy reveal">
+        <span class="eyebrow">Profile · 个人中心</span>
+        <h3>资料留在这台电脑，<br>也可以上一把锁</h3>
+        <p>昵称、头像、邮箱、备注与绑定渠道只写本机数据库，不上传、不联网。应用锁密码以加盐哈希保存，每次启动验证；绑定渠道当前只做清单署名，不做联网校验。</p>
+        <ul class="reel-points">
+          <li><b>头像本地裁切</b>：自动生成 128×128，原图不出本机</li>
+          <li><b>应用锁定</b>：至少 6 位，只存加盐哈希，不可找回</li>
+          <li><b>可退出不丢数据</b>：退出登录只清除会话，不删除资料</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-head reveal" style="margin-top:clamp(56px,7vw,88px);margin-bottom:24px">
+      <span class="eyebrow">Clients · 客户端</span>
+      <h2 class="h2">装到你已经用的工具里</h2>
+      <p class="lede">首次启动自动检测配置目录、MCP 配置与可执行文件；识别到哪个，就装到哪个。</p>
+    </div>
+    <div class="facts reveal" style="margin-top:0;gap:8px">
+      <span>OpenCode</span><span>Claude Code</span><span>Cursor</span><span>Gemini CLI</span><span>VS Code</span><span>Codex</span>
+    </div>
+  </section>
+
+  <section class="spec-band">
+    <div class="wrap">
+      <div class="spec-grid reveal">
+        <div><dt>版本</dt><dd>V0.5.0<br>首个公开版本</dd></div>
+        <div><dt>平台</dt><dd>Windows 10 / 11<br>需要 WebView2</dd></div>
+        <div><dt>安装包</dt><dd>5.5 MB<br>离线安装</dd></div>
+        <div><dt>数据</dt><dd>本地 SQLite + FTS5<br>%APPDATA%\com.agenthub.desktop</dd></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="download">
+    <div class="download-panel reveal">
+      <div>
+        <span class="eyebrow">Download · 下载</span>
+        <h3>下载 AgentHub V0.5.0</h3>
+        <p class="lede">首次启动进入三步向导：检测本机客户端、配置 AI 服务、开始使用。安装包未做代码签名，SmartScreen 可能提示；确认来自本页后选择「更多信息 → 仍要运行」。</p>
+        <div class="dl-actions">
+          <a class="btn btn-primary" href="../installer/AgentHub_0.5.0_x64-setup.exe">下载 5.5 MB</a>
+          <a class="btn btn-ghost" href="../support/index.html">安装遇到问题？</a>
+        </div>
+        <p class="dl-meta">卸载只移除程序与快捷方式，数据目录保留。需要彻底清除时请手动删除 <code>%APPDATA%\com.agenthub.desktop</code>，并先自行备份。</p>
+      </div>
+      <div class="dl-side">
+        <div class="dl-list">
+          <div class="dl-row"><span>版本</span><b>V0.5.0</b></div>
+          <div class="dl-row"><span>更新</span><b>2026-12-09</b></div>
+          <div class="dl-row"><span>系统</span><b>Windows 10 / 11 + WebView2</b></div>
+          <div class="dl-row"><span>大小</span><b>5.5 MB（5,763,048 字节）</b></div>
+          <div class="dl-row"><span>SHA-256</span><b class="hash">5D1CBF1455D59A86B9F2A77A71D7183B9FD63E15BCD83497E80AEDBFEBC2D61C</b></div>
+          <div class="dl-row"><span>数据</span><b>本地 SQLite · FTS5</b></div>
+          <div class="dl-row"><span>测试</span><b>115 项通过（104 后端 + 11 前端）</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pager">
+      <a href="kexu.html"><span>← 上一个</span><b>客序 KeXu</b></a>
+      <a href="../products/index.html"><span>返回 →</span><b>产品中心</b></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt=""><span>晓笙同学<small>Xiaosheng Studio</small></span></a>
+        <p>专注 Windows 桌面软件与本地 AI。研发、测试、产品同在一支团队，自研、自测、自己交付。</p>
+      </div>
+      <div class="foot-links">
+        <h4>产品</h4>
+        <a href="deskpilot.html">智枢 DeskPilot</a>
+        <a href="suixin.html">随心笔记 FreeMind</a>
+        <a href="kexu.html">客序 KeXu</a>
+        <a href="agenthub.html">AgentHub</a>
+        <a href="../products/index.html">全部产品</a>
+      </div>
+      <div class="foot-links">
+        <h4>工作室</h4>
+        <a href="../about/index.html">团队</a>
+        <a href="../ai-lab/index.html">AI Lab</a>
+        <a href="../updates/index.html">动态</a>
+        <a href="../support/index.html">支持</a>
+      </div>
+      <div class="foot-links">
+        <h4>更多</h4>
+        <a href="https://github.com/liuxiaosheng85" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="../docs/deskpilot-manual.html">DeskPilot 手册</a>
+        <a href="../docs/freemind-manual.html">FreeMind 手册</a>
+        <a href="../docs/kexu-manual.html">KeXu 手册</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 晓笙同学开发团队. 保留所有权利.</span>
+      <span class="mono">LOCAL FIRST · 本地优先，云端可选</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/analytics-config.js"></script>
+<script src="../assets/analytics.js" defer></script>
+</body>
+</html>

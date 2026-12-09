@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>支持 · 下载、文档与反馈 · 晓笙同学开发团队</title>
-<meta name="description" content="智枢 DeskPilot、随心笔记 FreeMind、客序 KeXu 的下载、使用手册、常见问题与问题反馈入口。">
+<meta name="description" content="智枢 DeskPilot、随心笔记 FreeMind、客序 KeXu、AgentHub 的下载、使用手册、常见问题与问题反馈入口。">
 <link rel="canonical" href="https://liuxiaosheng85.github.io/xiaosheng-studio/support/index.html">
 <meta property="og:title" content="支持 · 下载、文档与反馈">
-<meta property="og:description" content="三款软件的正式版本、SHA-256 校验值、使用手册与常见问题。">
+<meta property="og:description" content="四款软件的正式版本、SHA-256 校验值、使用手册与常见问题。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://liuxiaosheng85.github.io/xiaosheng-studio/support/index.html">
 <meta property="og:image" content="https://liuxiaosheng85.github.io/xiaosheng-studio/assets/media/deskpilot-poster.jpg">
@@ -29,10 +29,11 @@
       <div class="nav-drop">
         <button type="button" aria-expanded="false">产品 <span class="caret"></span></button>
         <div class="drop-panel">
-          <a href="../products/index.html"><b>全部产品</b><span>三款已发布软件</span></a>
+          <a href="../products/index.html"><b>全部产品</b><span>四款已发布软件</span></a>
           <a href="../projects/deskpilot.html"><b>智枢 DeskPilot</b><span>个人 AI 桌面平台</span></a>
           <a href="../projects/suixin.html"><b>随心笔记 FreeMind</b><span>本地知识库</span></a>
           <a href="../projects/kexu.html"><b>客序 KeXu</b><span>轻量客户管理</span></a>
+          <a href="../projects/agenthub.html"><b>AgentHub</b><span>AI 资源管理中心</span></a>
         </div>
       </div>
       <a href="../ai-lab/index.html">AI Lab</a>
@@ -53,7 +54,7 @@
   </header>
 
   <section class="wrap support-grid">
-    <a class="support-card reveal" href="#downloads"><b>下载安装</b><span>三款软件的正式版本与校验值</span></a>
+    <a class="support-card reveal" href="#downloads"><b>下载安装</b><span>四款软件的正式版本与校验值</span></a>
     <a class="support-card reveal" href="#docs"><b>使用文档</b><span>启动、索引、AI 与备份的快速上手</span></a>
     <a class="support-card reveal" href="#faq"><b>常见问题</b><span>安装、杀软提示、模型连接与数据位置</span></a>
     <a class="support-card reveal" href="#feedback"><b>问题反馈</b><span>GitHub Issue 与社交平台留言</span></a>
@@ -86,11 +87,19 @@
           <a class="btn btn-ghost sm" href="../projects/kexu.html">详情</a>
         </div>
       </div>
+      <div class="dl-row reveal">
+        <div><b>AgentHub 资源管理</b><span>V0.5.0 · Windows 10/11 + WebView2 · 本地 SQLite · 5.5 MB</span></div>
+        <div class="dl-actions">
+          <a class="btn btn-primary sm" href="../installer/AgentHub_0.5.0_x64-setup.exe">下载</a>
+          <a class="btn btn-ghost sm" href="../projects/agenthub.html">详情</a>
+        </div>
+      </div>
     </div>
     <div class="hash-list reveal">
       <div><b>智枢 DeskPilot V1.5.2</b><code>72242FFA06B01789E9DBCE617B2F29BDC239EC05B705FA29C4594376B262B664</code><span>298,904,743 字节 · 2026-12-08</span></div>
       <div><b>随心笔记 FreeMind V1.03</b><code>CA5DFCCFCDEB5E645FA897B39D4B2B66C092387C6F7897EF706FAB8A7950CCAF</code><span>484,004,408 字节 · 2026-12-08</span></div>
       <div><b>客序 KeXu V0.1.0</b><code>7B63D5918BAE766D3F5C21F917EA70695590948C28978DD16C12134D99405FC6</code><span>4,440,553 字节 · 2026-12-08</span></div>
+      <div><b>AgentHub V0.5.0</b><code>5D1CBF1455D59A86B9F2A77A71D7183B9FD63E15BCD83497E80AEDBFEBC2D61C</code><span>5,763,048 字节 · 2026-12-09</span></div>
     </div>
     <p class="note">安装包均未做代码签名，Windows SmartScreen 可能提示；下载后可对照上面的 SHA-256 校验文件，再决定是否安装。</p>
   </section>
@@ -100,7 +109,7 @@
       <span class="eyebrow">Documentation · 文档</span>
       <h2 class="h2">快速上手</h2>
     </div>
-    <div class="doc-grid">
+    <div class="doc-grid cols-2">
       <article class="doc reveal">
         <h3>智枢 DeskPilot</h3>
         <ol class="steps-list">
@@ -137,6 +146,18 @@
         <p class="small">数据目录：<code>%APPDATA%\KeXu</code>；首次登录后请立即修改默认密码。</p>
         <a class="project-link" href="../docs/kexu-manual.html">查看完整使用手册 →</a>
       </article>
+      <article class="doc reveal">
+        <h3>AgentHub 资源管理</h3>
+        <ol class="steps-list">
+          <li>安装后首次启动进入三步向导：检测本机客户端、配置 AI 服务、开始使用。</li>
+          <li>在「设置 → AI 服务」选择本地 Ollama 或 OpenAI 兼容接口，也可手填地址与 API Key。</li>
+          <li>到资源发现、Agent、Skills、MCP 等页面筛选资源，先看安全与维护状态。</li>
+          <li>用场景包一键装齐，或进入资源详情单独安装；安装前会展示计划并保留备份。</li>
+          <li>更新中心可检查、更新与回滚；个人中心可设置应用锁与本地资料。</li>
+        </ol>
+        <p class="small">数据目录：<code>%APPDATA%\com.agenthub.desktop</code>；应用锁密码只存本地加盐哈希，不可找回。</p>
+        <a class="project-link" href="../projects/agenthub.html">查看产品与下载 →</a>
+      </article>
     </div>
   </section>
 
@@ -148,6 +169,7 @@
     <div class="faq">
       <details class="reveal"><summary>安装时 Windows 提示“未知发布者”怎么办？</summary><p>安装包尚未做代码签名，SmartScreen 会提示。确认文件来自本页或 GitHub Releases 后，点“更多信息 → 仍要运行”。可在产品详情页核对 SHA-256。</p></details>
       <details class="reveal"><summary>AI 功能必须联网吗？</summary><p>不必须。默认使用本地 Ollama；也可以在设置中切换到兼容的云端接口。使用云端时，完成请求所必需的对话或片段会发送给所选服务商，具体取决于你触发的功能与配置。</p></details>
+      <details class="reveal"><summary>AgentHub 安装会修改我的客户端配置吗？</summary><p>只会写入你在安装时选择的客户端配置目录或 MCP 配置，不执行仓库脚本。安装前会展示安装计划并保留备份，更新中心支持回滚；卸载只移除程序，本地数据库保留。</p></details>
       <details class="reveal"><summary>我的文件会被上传吗？</summary><p>文件索引、知识库与任务数据默认保存在本机。只有你主动使用云端 AI，或让 AI 阅读某段内容时，相关片段才可能发送。可在设置中保持本地模型以避免外发。</p></details>
       <details class="reveal"><summary>删除的文件能恢复吗？</summary><p>文件删除走 Windows 回收站；应用内整理与重命名会写入操作记录，支持按批次撤销。备份中心可恢复历史备份。不可逆操作会在界面明确提示。</p></details>
       <details class="reveal"><summary>卸载会删除我的数据吗？</summary><p>不会。卸载只移除程序与快捷方式，数据目录保留。需要彻底清除时请手动删除对应目录，并先自行备份。</p></details>
@@ -196,6 +218,7 @@
         <a href="../projects/deskpilot.html">智枢 DeskPilot</a>
         <a href="../projects/suixin.html">随心笔记 FreeMind</a>
         <a href="../projects/kexu.html">客序 KeXu</a>
+        <a href="../projects/agenthub.html">AgentHub</a>
         <a href="../products/index.html">全部产品</a>
       </div>
       <div class="foot-links">

@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>开发动态 · 晓笙同学开发团队</title>
-<meta name="description" content="智枢 DeskPilot、随心笔记 FreeMind、客序 KeXu 的真实版本记录：版本号、日期、改动与已知问题。">
+<meta name="description" content="智枢 DeskPilot、随心笔记 FreeMind、客序 KeXu、AgentHub 的真实版本记录：版本号、日期、改动与已知问题。">
 <link rel="canonical" href="https://liuxiaosheng85.github.io/xiaosheng-studio/updates/index.html">
-<meta property="og:title" content="开发动态 · 三款软件的版本记录">
+<meta property="og:title" content="开发动态 · 四款软件的版本记录">
 <meta property="og:description" content="版本号、发布日期、改动与已知问题，按产品分列。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://liuxiaosheng85.github.io/xiaosheng-studio/updates/index.html">
@@ -29,10 +29,11 @@
       <div class="nav-drop">
         <button type="button" aria-expanded="false">产品 <span class="caret"></span></button>
         <div class="drop-panel">
-          <a href="../products/index.html"><b>全部产品</b><span>三款已发布软件</span></a>
+          <a href="../products/index.html"><b>全部产品</b><span>四款已发布软件</span></a>
           <a href="../projects/deskpilot.html"><b>智枢 DeskPilot</b><span>个人 AI 桌面平台</span></a>
           <a href="../projects/suixin.html"><b>随心笔记 FreeMind</b><span>本地知识库</span></a>
           <a href="../projects/kexu.html"><b>客序 KeXu</b><span>轻量客户管理</span></a>
+          <a href="../projects/agenthub.html"><b>AgentHub</b><span>AI 资源管理中心</span></a>
         </div>
       </div>
       <a href="../ai-lab/index.html">AI Lab</a>
@@ -54,6 +55,19 @@
 
   <section class="wrap updates">
     <h2 class="h2 reveal">产品版本</h2>
+
+    <article class="update-item reveal" id="agenthub-050">
+      <div class="update-meta"><time>2026-12-09</time><span class="status released">已发布</span></div>
+      <h3>AgentHub V0.5.0</h3>
+      <ul>
+        <li>AI 资源管理中心首个公开版本：Agent、Skills、MCP、插件与模型统一采集到本地 SQLite，最高 5,000 条。</li>
+        <li>一句话智能搜索（本地 LLM + 语义索引 + 关键词回退）、场景包一键装齐、安装前安全扫描与备份。</li>
+        <li>自动识别 OpenCode、Claude Code、Cursor、Gemini CLI、VS Code、Codex 六种客户端。</li>
+        <li>个人中心改版：本机资料、头像裁切、应用锁与绑定方式；更新中心支持更新与回滚。</li>
+        <li>Windows 安装包 5.5 MB，未签名，SmartScreen 会提示；数据保存在 <code>%APPDATA%\com.agenthub.desktop</code>。</li>
+      </ul>
+      <a class="project-link" href="../projects/agenthub.html">查看产品 <span>→</span></a>
+    </article>
 
     <article class="update-item reveal" id="security-20261208">
       <div class="update-meta"><time>2026-12-08</time><span class="status released">已发布</span></div>
@@ -166,6 +180,7 @@
         <a href="../projects/deskpilot.html">智枢 DeskPilot</a>
         <a href="../projects/suixin.html">随心笔记 FreeMind</a>
         <a href="../projects/kexu.html">客序 KeXu</a>
+        <a href="../projects/agenthub.html">AgentHub</a>
         <a href="../products/index.html">全部产品</a>
       </div>
       <div class="foot-links">

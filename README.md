@@ -3,16 +3,17 @@
 Xiaosheng Studio 的官方站点，纯静态 HTML / CSS / JavaScript，部署在 GitHub Pages。
 
 - 线上地址：<https://liuxiaosheng85.github.io/xiaosheng-studio/>
-- 当前版本：V3.0（2026-12-07）
+- 当前版本：V3.1（2026-12-09）
 
 ## 目录结构
 
 ```
-index.html                 团队主页（100+ 团队、产品影片轮播、三款产品、交付标准、动态、联系）
-products/index.html        产品中心（三款已发布产品 + 共同交付标准）
+index.html                 团队主页（100+ 团队、产品影片轮播、四款产品、交付标准、动态、联系）
+products/index.html        产品中心（四款已发布产品 + 共同交付标准）
 projects/deskpilot.html    智枢 DeskPilot 详情页
 projects/suixin.html       随心笔记 FreeMind 详情页
 projects/kexu.html         客序 KeXu 详情页
+projects/agenthub.html     AgentHub 详情页（AI 资源管理中心）
 ai-lab/index.html          AI Lab（研究方向与阶段，非产品目录）
 updates/index.html         版本日志与工作室动态
 about/index.html           团队（规模、分工、工作方式、联系）
@@ -23,7 +24,7 @@ assets/media/              产品影片（横屏 1080p / 720p + 海报，官网�
 assets/media/social/       自媒体竖屏影片（1080×1920 / 720×1280，抖音等）
 assets/logo.svg            团队标志
 shots/                     产品截图与二维码
-docs/                      三款产品的使用手册
+docs/                      三款产品的使用手册（AgentHub 见支持页快速上手）
 scripts/render_desktop.py  网页横屏产品影片渲染脚本（Pillow + ffmpeg）
 scripts/render_video.py    自媒体竖屏产品影片渲染脚本
 robots.txt / sitemap.xml   搜索引擎配置
