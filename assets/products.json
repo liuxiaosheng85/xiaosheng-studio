@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-15",
   "note": "官网版本与安装包的唯一事实来源。改版本时先改这里，再运行 scripts/check_releases.py。",
   "products": [
     {
@@ -18,14 +18,14 @@
     {
       "id": "suixin",
       "name": "随心笔记 FreeMind",
-      "version": "V1.03",
-      "date": "2026-12-08",
+      "version": "V1.07",
+      "date": "2026-12-15",
       "platform": "Windows 10 / 11 + WebView2",
-      "size": 484004408,
-      "size_label": "461.6 MB",
-      "sha256": "CA5DFCCFCDEB5E645FA897B39D4B2B66C092387C6F7897EF706FAB8A7950CCAF",
-      "installer": "SuiXinNotes-Setup-1.03-20261208-r2.msi",
-      "url": "https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.03-20261208-r2.msi",
+      "size": 482610457,
+      "size_label": "460.2 MB",
+      "sha256": "A5A34C32258889BCF03D2683077C72CE1384EAEB4EA36A981AB60F7D77CF441B",
+      "installer": "SuiXinNotes-Setup-1.07.msi",
+      "url": "https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.07.msi",
       "page": "projects/suixin.html"
     },
     {
