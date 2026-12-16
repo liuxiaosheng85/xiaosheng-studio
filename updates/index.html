@@ -56,6 +56,23 @@
   <section class="wrap updates">
     <h2 class="h2 reveal">产品版本</h2>
 
+    <article class="update-item reveal" id="suixin-108">
+      <div class="update-meta"><time>2026-12-16</time><span class="status released">已发布</span></div>
+      <h3>随心笔记 FreeMind V1.08</h3>
+      <ul>
+        <li>云端同步（WebDAV）：用自己的坚果云等网盘在多台 Windows 电脑之间同步笔记（含正文图片）、待办与清单、通讯录（不含头像）；标签随内容一起走。</li>
+        <li>冲突不静默覆盖：按 revision 判定，并发编辑默认两份都留，远端内容变成「标题（冲突副本 时间）」，另有「以本地为准 / 采用远端版本」两种处理。</li>
+        <li>删除是真删除：删除会留下墓碑，十分钟前还在线的旧设备不会把笔记又同步回来。</li>
+        <li>过程看得见：状态卡显示待上传 / 待接收 / 等待重试 / 待处理冲突，停止按钮在任何阶段都能中断，日志保留 3 份各 1 MB。</li>
+        <li>图片按 sha256 内容去重，同一张图只传一次；超过 10 MB 的图片降级为占位文字，不阻塞整次同步。</li>
+        <li>首次同步前自动整库备份；密钥用 Windows DPAPI 本机加密；整库加密与云同步二选一。</li>
+        <li>云端目录按 devices/&lt;设备 id&gt;/ 分目录、附协议版本文件，为后续安卓端预留；本轮只做 Windows。</li>
+        <li>修复：登录页顶栏图标 20px 下糊成小点、品牌图标被圆形裁切；停止按钮此前只在接收完成后才生效；首次同步备份会阻塞界面。</li>
+        <li>Windows 安装包约 460 MB，未签名，SmartScreen 会提示；升级自动迁移数据库（schema 17），不清空笔记。</li>
+      </ul>
+      <a class="project-link" href="../projects/suixin.html">查看产品 <span>→</span></a>
+    </article>
+
     <article class="update-item reveal" id="suixin-107">
       <div class="update-meta"><time>2026-12-15</time><span class="status released">已发布</span></div>
       <h3>随心笔记 FreeMind V1.07</h3>

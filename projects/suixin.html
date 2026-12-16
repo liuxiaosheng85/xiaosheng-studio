@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>随心笔记 FreeMind · 本地知识库 · V1.07</title>
-<meta name="description" content="随心笔记 FreeMind V1.07：笔记、计划、人脉、AI 四个模块共用本地 SQLite。双向链接、版本历史、每日备份，接 Ollama 本地模型。">
+<title>随心笔记 FreeMind · 本地知识库 · V1.08</title>
+<meta name="description" content="随心笔记 FreeMind V1.08：笔记、计划、人脉、AI 四个模块共用本地 SQLite，可用自己的 WebDAV 网盘多机同步。双向链接、版本历史、每日备份，接 Ollama 本地模型。">
 <link rel="canonical" href="https://liuxiaosheng85.github.io/xiaosheng-studio/projects/suixin.html">
-<meta property="og:title" content="随心笔记 FreeMind · 本地知识库 · V1.07">
-<meta property="og:description" content="笔记、计划、人脉、AI 四个模块共用本地 SQLite；会议转写、三款毛绒桌宠、双向链接、版本历史、每日备份。">
+<meta property="og:title" content="随心笔记 FreeMind · 本地知识库 · V1.08">
+<meta property="og:description" content="笔记、计划、人脉、AI 四个模块共用本地 SQLite；1.08 新增 WebDAV 云同步、会议转写、三款毛绒桌宠、双向链接、版本历史、每日备份。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://liuxiaosheng85.github.io/xiaosheng-studio/projects/suixin.html">
 <meta property="og:image" content="https://liuxiaosheng85.github.io/xiaosheng-studio/assets/media/suixin-poster.jpg">
@@ -54,12 +54,12 @@
         <h1 class="display">随心笔记<br><span class="grad">FreeMind</span></h1>
         <p class="lede">想法、计划与人脉，都留在自己手里。四个模块共用一套本地数据库，双向链接把碎片连成体系，本地模型让 AI 不必读你的云端。</p>
         <div class="p-meta">
-          <span class="status released">已发布 · V1.07</span>
+          <span class="status released">已发布 · V1.08</span>
           <span class="pill">Windows 10 / 11</span>
           <span class="pill">约 460 MB</span>
         </div>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.07.msi">下载安装包</a>
+          <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.08.msi">下载安装包</a>
           <a class="btn btn-ghost" href="../docs/freemind-manual.html">使用手册</a>
         </div>
         <p class="hero-note"><span>本地 SQLite</span><span>零订阅</span><span>支持离线</span></p>
@@ -77,11 +77,11 @@
   <section class="section wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Film · 产品片</span>
-      <h2 class="h2">V1.07 发布会介绍片</h2>
-      <p class="lede">42 秒看完这次升级：会议转写、三款毛绒桌宠，和一个不必上云的本地知识库。</p>
+      <h2 class="h2">V1.08 云同步演示</h2>
+      <p class="lede">102 秒走一遍真实界面：笔记、计划、人脉、AI，以及 1.08 的 WebDAV 云同步。</p>
     </div>
     <div class="reveal" style="max-width:1080px;margin:0 auto">
-      <video src="../assets/media/suixin-keynote-web.mp4" poster="../assets/media/suixin-keynote-poster.jpg"
+      <video src="../assets/media/suixin-demo-108.mp4" poster="../assets/media/suixin-demo-108-poster.jpg"
              controls playsinline preload="metadata"
              style="width:100%;border-radius:18px;box-shadow:0 24px 60px rgba(10,20,40,.18);background:#0b0f16"></video>
     </div>
@@ -100,6 +100,7 @@
       <div class="card reveal"><h3>本地 AI</h3><p>可接 Ollama 本地模型，也可选 OpenAI / DeepSeek。摘要、问答、续写，上下文由你决定发不发。</p></div>
       <div class="card reveal"><h3>会议转写</h3><p>本机录音转文字，可选 base / small / medium 三档模型；转写完成自动生成四段式会议纪要，音频与文字都不出本机。</p></div>
       <div class="card reveal"><h3>毛绒桌宠</h3><p>熊猫 / 橘猫 / 柴犬三种形象，透明置顶、可拖动。待办临近截止、番茄钟结束、会议开始结束时都会冒泡提醒，可一键静音。</p></div>
+      <div class="card reveal"><h3>云同步（1.08）</h3><p>用你自己的 WebDAV 网盘（坚果云等）在多台 Windows 电脑之间同步笔记（含正文图片）、待办与清单、通讯录（不含头像）。冲突默认两份都留，删除会留下墓碑、不会被旧设备复活；整库加密与云同步只能二选一。</p></div>
       <div class="card reveal"><h3>数据与备份</h3><p>整库就是一个 SQLite 文件，另有 7 份每日备份，支持整库加密。复制、迁移、归档都不依赖服务器。</p></div>
       <div class="card reveal"><h3>长期使用</h3><p>5 套主题、桌面小组件、快捷面板、全局搜索与键盘操作。每天打开十次的软件，顺手比炫技重要。</p></div>
     </div>
@@ -108,7 +109,7 @@
   <section class="spec-band">
     <div class="wrap">
       <div class="spec-grid reveal">
-        <div><dt>版本</dt><dd>V1.07<br>2026-12-15 发布</dd></div>
+        <div><dt>版本</dt><dd>V1.08<br>2026-12-16 发布</dd></div>
         <div><dt>平台</dt><dd>Windows 10 / 11<br>需要 WebView2</dd></div>
         <div><dt>安装包</dt><dd>约 460 MB<br>MSI 安装</dd></div>
         <div><dt>数据</dt><dd>本地 SQLite<br>整库可备份 / 迁移</dd></div>
@@ -123,18 +124,18 @@
         <h3>下载随心笔记 FreeMind</h3>
         <p class="lede">MSI 安装包，安装后首次启动会创建本地知识库。已有数据可先备份整库再升级；下载后可先核对下方 SHA-256。</p>
         <div class="dl-actions">
-          <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.07.msi">下载 460 MB</a>
+          <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.08.msi">下载 460 MB</a>
           <a class="btn btn-ghost" href="https://github.com/liuxiaosheng85/suixin-site/releases" target="_blank" rel="noopener">查看 Release ↗</a>
         </div>
         <p class="dl-meta">不需要账号，不强制联网。AI 功能只在你自己配置模型后启用。</p>
       </div>
       <div class="dl-side">
         <div class="dl-list">
-          <div class="dl-row"><span>版本</span><b>V1.07</b></div>
-          <div class="dl-row"><span>更新</span><b>2026-12-15</b></div>
+          <div class="dl-row"><span>版本</span><b>V1.08</b></div>
+          <div class="dl-row"><span>更新</span><b>2026-12-16</b></div>
           <div class="dl-row"><span>系统</span><b>Windows 10 / 11 + WebView2</b></div>
-          <div class="dl-row"><span>大小</span><b>460.2 MB（482,610,457 字节）</b></div>
-          <div class="dl-row"><span>SHA-256</span><b class="hash">A5A34C32258889BCF03D2683077C72CE1384EAEB4EA36A981AB60F7D77CF441B</b></div>
+          <div class="dl-row"><span>大小</span><b>460.3 MB（482,696,473 字节）</b></div>
+          <div class="dl-row"><span>SHA-256</span><b class="hash">7577DAC8C55F72266C4E395A649E4B7F71EC1EC13BFFDD86C887BF06E20827BA</b></div>
           <div class="dl-row"><span>格式</span><b>MSI</b></div>
           <div class="dl-row"><span>数据</span><b>本地 SQLite 整库</b></div>
           <div class="dl-row"><span>手册</span><b><a href="../docs/freemind-manual.html">中文使用手册 →</a></b></div>
