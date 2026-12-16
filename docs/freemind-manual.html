@@ -1,17 +1,40 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>随心笔记 FreeMind 使用手册 · 晓笙同学开发团队</title>
-<meta name="description" content="随心笔记 FreeMind V1.08 使用手册：安装启动、笔记与双链、计划与习惯、人脉管理、AI 助手、会议转写、毛绒桌宠、云同步、备份与安全。">
+<meta name="description" content="随心笔记 FreeMind V1.08 完整使用手册：安装启动、界面与设置、笔记管理、编辑器全部工具、分类标签、搜索排序、阅读辅助、AI 助手、会议录制、通讯录、计划工作区、数据存储、安全备份、云同步、桌面助手、安装升级与授权续费。">
 <link rel="canonical" href="https://liuxiaosheng85.github.io/xiaosheng-studio/docs/freemind-manual.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="随心笔记 FreeMind 使用手册">
-<meta property="og:description" content="从记录到计划，从人脉到 AI：随心笔记的完整上手指南。">
+<meta property="og:description" content="从记录到计划，从人脉到 AI：随心笔记的完整上手指南，覆盖每一个工具栏按钮。">
 <meta property="og:image" content="https://liuxiaosheng85.github.io/xiaosheng-studio/shots/suixin-notes.jpg">
 <link rel="icon" href="../assets/logo.svg">
 <link rel="stylesheet" href="../assets/style.css">
+<style>
+/* manual-only additions, kept inside the site design system */
+.manual-toc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 22px;margin-top:26px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.manual-toc a{font-size:12.5px;color:var(--muted);display:flex;gap:8px;align-items:baseline;padding:3px 0}
+.manual-toc a:hover{color:var(--jade)}
+.manual-toc span{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;color:var(--dim)}
+@media(max-width:900px){.manual-toc{grid-template-columns:repeat(2,1fr);padding:18px}}
+.doc table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:12.5px}
+.doc th,.doc td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;color:var(--muted)}
+.doc th{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.doc td:first-child{color:var(--text);white-space:nowrap}
+.doc pre{margin:10px 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow-x:auto}
+.doc pre code{background:none;padding:0;font-size:11.5px;line-height:1.75}
+.doc blockquote{margin:12px 0;padding:12px 16px;border-left:2px solid var(--jade);background:rgba(125,211,252,.05);border-radius:0 10px 10px 0;font-size:12.5px;color:var(--muted)}
+.p-hero h1 small{display:block;margin-top:12px;font-size:14px;font-weight:400;letter-spacing:.04em;color:var(--muted)}
+.doc ul,.doc ol{padding-left:20px}
+.doc ul{list-style:disc}
+.doc ul li::marker{color:var(--jade)}
+.doc ul li,.doc ol li{margin:5px 0;font-size:12.8px;color:var(--muted);line-height:1.85}
+.doc ul li strong,.doc ol li strong{color:var(--text)}
+.doc-grid.cols-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.doc-grid,.doc-grid.cols-2{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -47,163 +70,591 @@
     <div class="crumb"><a href="../index.html">首页</a><span>/</span><a href="../projects/suixin.html">随心笔记</a><span>/</span><em>使用手册</em></div>
     <span class="eyebrow">Documentation · FreeMind</span>
     <h1>随心笔记使用手册<small>V1.08 · Windows 10/11</small></h1>
-    <p class="lede">这份手册按“第一次打开”的顺序，把记录、计划、人脉、AI、备份串起来。每一步都可以单独使用，不必一次全部设置。</p>
+    <p class="lede">完整版手册，与软件内置手册一一对应：从第一次打开，到每一个工具栏按钮、每一处设置、云同步与授权续费。每一步都可以单独使用，不必一次全部设置。</p>
     <div class="p-meta">
-      <span class="pill">约 460 MB</span><span class="pill">需要 WebView2</span><span class="pill">30 天试用</span><span class="pill">本地 SQLite</span>
+      <span class="pill">19 个章节</span><span class="pill">约 460 MB</span><span class="pill">需要 WebView2</span><span class="pill">30 天试用</span><span class="pill">本地 SQLite</span>
     </div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://github.com/liuxiaosheng85/suixin-site/releases/latest/download/SuiXinNotes-Setup-1.08.msi">下载安装包 ↓</a>
-      <a class="btn btn-ghost" href="../support/index.html#faq">常见问题</a>
+      <a class="btn btn-ghost" href="#faq">常见问题</a>
     </div>
+    <nav class="manual-toc" aria-label="手册目录">
+      <a href="#s01"><span>01</span>安装与首次启动</a>
+      <a href="#s02"><span>02</span>界面布局与标题栏</a>
+      <a href="#s03"><span>03</span>设置中心</a>
+      <a href="#s04"><span>04</span>笔记管理</a>
+      <a href="#s05"><span>05</span>编辑器工具栏</a>
+      <a href="#s06"><span>06</span>进阶编辑</a>
+      <a href="#s07"><span>07</span>分类与标签</a>
+      <a href="#s08"><span>08</span>搜索、排序与筛选</a>
+      <a href="#s09"><span>09</span>阅读辅助</a>
+      <a href="#s10"><span>10</span>AI 助手</a>
+      <a href="#s11"><span>11</span>会议录制</a>
+      <a href="#s12"><span>12</span>通讯录</a>
+      <a href="#s13"><span>13</span>计划工作区</a>
+      <a href="#s14"><span>14</span>数据存储说明</a>
+      <a href="#s15"><span>15</span>数据安全与备份</a>
+      <a href="#s16"><span>16</span>桌面助手与快捷键</a>
+      <a href="#s17"><span>17</span>安装、升级与卸载</a>
+      <a href="#s18"><span>18</span>授权、试用与续费</a>
+      <a href="#faq"><span>19</span>常见问题</a>
+    </nav>
   </header>
 
-  <section class="section wrap">
+  <section class="section wrap" id="s01">
     <div class="section-head"><div><span class="eyebrow">01 · Start</span><h2 class="h2">安装与首次启动</h2></div></div>
-    <div class="doc-grid">
+    <div class="doc-grid cols-2">
       <article class="doc">
         <h3>安装</h3>
         <ol class="steps-list">
-          <li>下载 <code>SuiXinNotes-Setup-1.08.msi</code>，双击安装。</li>
-          <li>若 Windows 提示“已保护你的电脑”，点“更多信息 → 仍要运行”。安装包未做代码签名，可先用发布页的 SHA-256 核对文件。</li>
-          <li>安装完成后从开始菜单启动。首次启动会创建本地数据库，不需要登录账号。</li>
-          <li>建议第一时间在设置中开启应用锁，并记下解锁方式。</li>
+          <li><b>下载安装包</b><span>文件名为 <code>SuiXinNotes-Setup-1.08.msi</code>，约 460 MB，双击安装。</span></li>
+          <li><b>通过 SmartScreen</b><span>安装包未做代码签名，出现「Windows 已保护你的电脑」时点「更多信息 → 仍要运行」。可先用发布页的 SHA-256 核对文件。</span></li>
+          <li><b>等待完成</b><span>默认装到 <code>%LOCALAPPDATA%\Programs\SuiXinNotes</code>，无需管理员权限，可选择创建开始菜单/桌面快捷方式。</span></li>
+          <li><b>首次启动</b><span>会创建本地数据库并显示与主界面同尺寸的登录页，不需要联网。</span></li>
         </ol>
       </article>
       <article class="doc">
         <h3>数据放在哪里</h3>
-        <p>所有笔记、计划、人脉与配置都保存在本机：</p>
+        <p>所有笔记、计划、人脉、图片与配置都保存在本机：</p>
         <p><code>%LOCALAPPDATA%\SuiXinNotes\data</code></p>
-        <p class="small">卸载程序默认保留这个目录；重新安装后可以直接接着用。需要彻底清除时，请在确认已备份后手动删除。</p>
+        <p class="small">便携版/源码版则放在软件目录下的 <code>data/</code>。卸载程序默认保留这个目录，重新安装后可以直接接着用；需要彻底清除时，请确认已备份后手动删除。</p>
+        <h3 style="margin-top:26px">第一次打开建议做三件事</h3>
+        <ul>
+          <li>在「设置 → 安全」开启<strong>应用锁</strong>，并记下解锁方式。</li>
+          <li>确认「设置 → 数据备份」的自动备份已开启（默认每天一次，保留 7 份）。</li>
+          <li>如果要换多台电脑，到「设置 → 同步」配置 WebDAV，见第 03 章。</li>
+        </ul>
       </article>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head"><div><span class="eyebrow">02 · Notes</span><h2 class="h2">记录与组织</h2></div></div>
+  <section class="section wrap" id="s02">
+    <div class="section-head"><div><span class="eyebrow">02 · Interface</span><h2 class="h2">界面布局与标题栏</h2></div></div>
     <div class="doc">
-      <h3>从一篇笔记开始</h3>
-      <p>新建笔记后可以直接输入富文本，也可以切换到 Markdown。标题、列表、引用、代码块和图片都在同一个编辑器里完成。</p>
+      <h3>四个区域</h3>
+      <p>界面从左到右分为四部分，AI 面板只在需要时出现：</p>
+      <pre><code>┌──────────┬──────────────┬────────────────────────┬──────────┐
+│  侧边栏   │   笔记列表    │       笔记编辑器        │  AI 面板  │
+│ Sidebar  │  Note List   │      Editor            │ (按需)    │
+│ 导航/分类 │ 搜索/排序     │ 标题 + 分类 + 模式       │ 聊天      │
+│ 标签/功能 │ 笔记卡片      │ 工具栏 / 编辑区域        │ 整理      │
+│          │ 批量管理      │ 目录/进度/回到顶部       │ 报告/Agent │
+└──────────┴──────────────┴────────────────────────┴──────────┘</code></pre>
       <ul>
-        <li>用<strong>分类</strong>建立大方向，用<strong>标签</strong>做跨分类的横向索引。</li>
-        <li>输入 <code>[[</code> 可以引用另一篇笔记，形成<strong>双向链接</strong>；被引用的一方会出现反向链接。</li>
-        <li>每次保存都会留下版本历史，误删的笔记会先进入回收站。</li>
-        <li>常用笔记可以收藏或置顶，搜索支持标题与正文关键词。</li>
+        <li><strong>侧边栏</strong>：导航、分类与标签分段列表；分类默认收起，标签超过 10 个时显示「展开全部」；底部显示版本号，点击进入「设置 → 关于」。</li>
+        <li><strong>笔记列表</strong>：笔记卡片，支持搜索、排序、批量管理。</li>
+        <li><strong>编辑器</strong>：编辑或预览笔记内容。</li>
+        <li><strong>AI 面板</strong>：点侧边栏 🤖 打开，再次点击关闭。</li>
       </ul>
+      <h3 style="margin-top:26px">标题栏与保存状态</h3>
+      <ul>
+        <li>右上角是最小化 / 最大化 / 关闭（关闭按钮悬停变红）；中间是应用名。</li>
+        <li>右侧四个入口：🤖 AI 助手 / 🎙️ 会议录制 / 📥 导入 / ⚙️ 设置。</li>
+        <li>自动保存时状态显示「保存中…」，成功后变为「已保存」。</li>
+      </ul>
+      <blockquote><strong>账号只在本地</strong>：登录页使用用户名 + 密码，账号仅保存在本机，不会上传、不发送验证码。忘记密码可在登录页重置本机账户，重置不会删除任何笔记。</blockquote>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head"><div><span class="eyebrow">03 · Plan</span><h2 class="h2">计划、日历与习惯</h2></div></div>
-    <div class="doc-grid">
+  <section class="section wrap" id="s03">
+    <div class="section-head"><div><span class="eyebrow">03 · Settings</span><h2 class="h2">设置中心与云同步</h2></div></div>
+    <div class="doc-grid cols-2">
       <article class="doc">
-        <h3>待办与日历</h3>
+        <h3>怎么打开</h3>
+        <ul>
+          <li>右上角 ⚙️，或侧栏底部版本号，或按 <code>Ctrl + ,</code>。</li>
+          <li>左导航 + 右内容，共 11 页：账户、同步、AI 设置、分类管理、数据备份、外观、标签管理、安全、授权、网页剪藏、关于。</li>
+          <li>关闭：左上角红色圆点（悬停变 ✕）或 <code>Esc</code>。</li>
+        </ul>
+        <p class="small">「关于」已并入设置，显示版本、构建日期、技术栈与数据位置，也能从这里打开内置手册。</p>
+      </article>
+      <article class="doc">
+        <h3>账户中心</h3>
+        <p>登录页左侧是软件介绍，右侧是登录卡；登录成功后直接切到主界面，不改变窗口尺寸。首次使用点「注册账户」，填邮箱、用户名、密码并勾选《隐私政策》。</p>
+      </article>
+    </div>
+    <div class="doc-grid cols-2" style="margin-top:16px">
+      <article class="doc">
+        <h3>云同步（1.08）</h3>
         <ol class="steps-list">
-          <li>在“计划”里建立待办，设置日期、优先级与提醒。</li>
-          <li>日历视图支持农历与节气，适合安排与传统节日相关的提醒。</li>
-          <li>重要节点用“倒数日”单独盯住，首页会显示剩余天数。</li>
+          <li><b>选网盘</b><span>坚果云为例：服务器地址 <code>https://dav.jianguoyun.com/dav/</code>；用户名填账号邮箱；密码填「账户信息 → 安全选项 → 添加应用密码」生成的应用密码（不是登录密码）。</span></li>
+          <li><b>远端目录</b><span>填一个自建目录，如 <code>SuiXinNotes</code>；目录不存在会自动创建。</span></li>
+          <li><b>保存并同步</b><span>保存后点配置右侧的 ☁️ 或运行卡上的「立即同步」。首次同步前会自动备份一次整库，备份失败则不开始。</span></li>
         </ol>
       </article>
       <article class="doc">
-        <h3>习惯与专注</h3>
-        <ol class="steps-list">
-          <li>建立习惯后每天打卡，连续天数会累计。</li>
-          <li>需要专注时启动番茄钟，完成一个周期再休息。</li>
-          <li>计划与习惯都可以和笔记互相引用，把“为什么做”留在旁边。</li>
-        </ol>
+        <h3>同步的边界</h3>
+        <ul>
+          <li><strong>范围</strong>：笔记（含正文图片）、待办与清单、通讯录（<strong>不含头像</strong>）。标签跟着内容走，不单独同步标签。</li>
+          <li><strong>本机专属</strong>：AI 摘要 / 关键词 / 知识点、通讯录的最近互动统计，只在生成它的那台电脑上。</li>
+          <li><strong>冲突不覆盖</strong>：两台设备改同一篇笔记时两边都保留，远端版本变成标题带「（冲突副本 时间）」的新笔记；在「设置 → 同步 → 待处理冲突」里可逐条选择「以本地为准」或「采用远端版本」。</li>
+          <li><strong>删除是真删除</strong>：删除会作为墓碑同步，离线设备的旧副本不会把笔记复活。</li>
+          <li><strong>与整库加密互斥</strong>：两者只能开一个；开了加密，同步按钮会停用。</li>
+          <li><strong>云端结构</strong>：按设备分目录 <code>devices/&lt;设备id&gt;/</code>，为安卓端预留；图片按内容哈希存 <code>attachments/</code>，同一张图只传一次，超过 10MB 不同步，正文显示占位提示。</li>
+          <li><strong>日志</strong>：<code>数据目录\logs\sync.log</code>，设置页可直接展开最近 200 行。</li>
+        </ul>
       </article>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head"><div><span class="eyebrow">04 · People</span><h2 class="h2">人脉管理</h2></div></div>
+  <section class="section wrap" id="s04">
+    <div class="section-head"><div><span class="eyebrow">04 · Notes</span><h2 class="h2">笔记管理</h2></div></div>
     <div class="doc">
-      <p>通讯录不只是姓名和电话：可以为每个人记录公司、职位、标签、生日与备注，并按组织架构查看团队关系。</p>
+      <h3>新建与打开</h3>
       <ul>
-        <li>支持 vCard / CSV 导入导出，方便从手机或其他工具迁移。</li>
-        <li>生日与重要日期可以提前提醒。</li>
-        <li>人脉记录与笔记可以互相链接，例如把一次会面记录关联到联系人。</li>
+        <li>点侧边栏「✚ 新建笔记」→ 选「空白笔记」，或点编辑器空白处的「开始书写 ✦」直接新建，默认进入编辑模式。</li>
+        <li>点列表里的任意卡片打开笔记。已保存的笔记默认以<strong>预览模式</strong>打开，点「✏️ 编辑」才能修改。</li>
+      </ul>
+      <h3 style="margin-top:26px">预览模式</h3>
+      <ul>
+        <li>内容不可编辑，工具栏自动隐藏，标签的 ✕ 隐藏，标题与分类不可改，自动保存暂停。</li>
+        <li>右侧仍保留 📌 置顶 / 📦 归档 / 📤 导出 / 🗑️ 删除。</li>
+        <li>切换：标题行的「👁 预览」与「✏️ 编辑」互为开关。</li>
+      </ul>
+      <h3 style="margin-top:26px">保存、删除与恢复</h3>
+      <ul>
+        <li><strong>自动保存</strong>：编辑后约 0.6 秒自动落盘；切换笔记、关闭窗口前会强制保存。</li>
+        <li><strong>手动保存</strong>：第二行工具栏右侧「💾 保存」。</li>
+        <li><strong>删除</strong>：右上角 🗑️，确认后进入回收站，可恢复或彻底删除。</li>
+        <li><strong>批量删除</strong>：列表标题栏的 📝 进入批量模式 → 选中卡片 → 「🗑️ 删除所选」。</li>
+      </ul>
+      <h3 style="margin-top:26px">置顶、归档与导出</h3>
+      <ul>
+        <li>📌 置顶让笔记固定在最前，可从侧栏「已置顶」查看；📦 归档收纳不常用的笔记，可从侧栏「归档」查看。再点一次即取消。</li>
+        <li>📤 导出为 HTML，文件写入 <code>data/exports/</code> 并自动打开该目录；编辑与预览模式下都能用。</li>
+        <li>「📤 → 📘 导出 Word」生成 <code>.docx</code>，保留标题、段落、列表、表格、加粗/斜体与本地图片。</li>
       </ul>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head"><div><span class="eyebrow">05 · AI</span><h2 class="h2">AI 助手</h2></div></div>
+  <section class="section wrap" id="s05">
+    <div class="section-head"><div><span class="eyebrow">05 · Editor</span><h2 class="h2">编辑器工具栏</h2></div></div>
     <div class="doc">
-      <h3>四种使用方式</h3>
-      <ul>
-        <li><strong>聊天</strong>：围绕当前笔记提问，或让它帮你梳理思路。</li>
-        <li><strong>整理</strong>：把零散记录归纳成结构化条目。</li>
-        <li><strong>报告</strong>：基于选定内容生成总结或周报草稿。</li>
-        <li><strong>Agent</strong>：按步骤调用笔记与计划能力完成任务，执行前会展示计划。</li>
-      </ul>
-      <h3 style="margin-top:26px">模型与数据</h3>
-      <p>默认可以使用本机 Ollama 模型，文档内容不离开电脑。也可以切换到 OpenAI、DeepSeek、SiliconFlow、智谱或 Gemini 等兼容接口；使用云端时，仅发送完成当前请求所必需的对话与片段。密钥只保存在本机配置中。</p>
-      <p class="small">AI 生成的内容只是草稿，重要结论请回到原文核对。</p>
+      <p>编辑器顶部有两行工具栏。第一行左侧是编辑工具（预览模式自动隐藏），右侧是操作按钮（预览模式保持可见）；第二行是插入与保存。</p>
+      <h3>第一行 · 左侧编辑工具</h3>
+      <table>
+        <thead><tr><th>按钮</th><th>功能</th></tr></thead>
+        <tbody>
+          <tr><td>B / I / U / S</td><td>粗体、斜体、下划线、删除线（先选中文字再点）</td></tr>
+          <tr><td>🎨</td><td>字体颜色：18 种预设 + 自定义取色器</td></tr>
+          <tr><td>🖍️</td><td>文字高亮：5 种高亮色 + 清除高亮</td></tr>
+          <tr><td>字号下拉</td><td>小 / 标准 / 大 / 超大</td></tr>
+          <tr><td>H</td><td>插入标题，并在 H2→H3→…→H6→H2 之间循环</td></tr>
+          <tr><td>≡</td><td>无序列表</td></tr>
+          <tr><td>❝</td><td>引用块</td></tr>
+          <tr><td>&lt;/&gt;</td><td>代码块</td></tr>
+          <tr><td>⫷ ⫿ ⫸</td><td>左对齐 / 居中 / 右对齐</td></tr>
+        </tbody>
+      </table>
+      <h3 style="margin-top:26px">第一行 · 右侧操作按钮</h3>
+      <table>
+        <thead><tr><th>按钮</th><th>功能</th></tr></thead>
+        <tbody>
+          <tr><td>📌</td><td>置顶 / 取消置顶</td></tr>
+          <tr><td>📦</td><td>归档 / 取消归档</td></tr>
+          <tr><td>📤</td><td>导出 HTML / Word</td></tr>
+          <tr><td>🗑️</td><td>删除笔记</td></tr>
+        </tbody>
+      </table>
+      <h3 style="margin-top:26px">第二行 · 插入与保存</h3>
+      <table>
+        <thead><tr><th>按钮</th><th>功能</th></tr></thead>
+        <tbody>
+          <tr><td>⊞ 表格</td><td>插入表格</td></tr>
+          <tr><td>🖼️ 图片</td><td>插入本地图片，自动复制到数据目录</td></tr>
+          <tr><td>——</td><td>插入分割线</td></tr>
+          <tr><td>💾 保存</td><td>立即保存</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head"><div><span class="eyebrow">06 · Meeting &amp; Desktop</span><h2 class="h2">会议转写与桌面助手</h2></div></div>
-    <div class="doc">
-      <h3>会议转写</h3>
-      <p>打开会议面板点「开始录制」，软件会同时录下系统声音与麦克风。停止后自动转写，并按「结论 / 决议 / 待办 / 风险」四段生成纪要草稿。</p>
-      <ul>
-        <li><strong>转写模型</strong>：<code>base</code> 最快（默认）、<code>small</code> 更准、<code>medium</code> 最准也最慢。</li>
-        <li><strong>进度可见</strong>：转写时显示实时计时，长会议最多等待 30 分钟。</li>
-        <li><strong>本地优先</strong>：录音与转写都在本机完成，音频不出电脑。</li>
-      </ul>
-      <h3 style="margin-top:26px">毛绒桌宠</h3>
-      <p>设置 → 外观 → 桌面组件里可以开启桌宠，并在<strong>毛绒熊猫、橘猫、柴犬</strong>三种形象之间切换，保存后立即生效。</p>
-      <ul>
-        <li><strong>互动</strong>：单击会说一句话，双击打开主界面；悬停出现「隐藏 / 小组件 / 主窗」三个按钮；可拖动，位置会记住。</li>
-        <li><strong>提醒</strong>：待办在 60 分钟内到期时冒泡提示；番茄钟结束、会议开始与结束、快速记录保存时也会提示。</li>
-        <li><strong>声音</strong>：点击与提醒音效可以在同一处关闭，不影响提醒本体。</li>
-      </ul>
-      <h3 style="margin-top:26px">桌面小组件</h3>
-      <p>透明小卡片显示日期、农历、倒数日与今日待办，跟随深色 / 浅色主题；没有安排时显示一句空状态，不会被两块空面板占满。</p>
+  <section class="section wrap" id="s06">
+    <div class="section-head"><div><span class="eyebrow">06 · Editor+</span><h2 class="h2">进阶编辑</h2></div></div>
+    <div class="doc-grid cols-2">
+      <article class="doc">
+        <h3>输入即格式化</h3>
+        <p>在空行行首输入下列符号再按空格，会自动变成对应格式：</p>
+        <table>
+          <thead><tr><th>输入</th><th>效果</th></tr></thead>
+          <tbody>
+            <tr><td><code>#</code></td><td>标题（<code>##</code>、<code>###</code> 依次降级）</td></tr>
+            <tr><td><code>-</code> / <code>*</code></td><td>无序列表</td></tr>
+            <tr><td><code>1.</code></td><td>有序列表</td></tr>
+            <tr><td><code>&gt;</code></td><td>引用块</td></tr>
+            <tr><td><code>```</code></td><td>代码块</td></tr>
+            <tr><td><code>[]</code></td><td>可点击清单</td></tr>
+          </tbody>
+        </table>
+        <p class="small">清单：点方框勾选，完成项自动划线淡化，状态随笔记保存；回车继续下一项，空项回车退出清单。</p>
+      </article>
+      <article class="doc">
+        <h3>查找、替换与链接</h3>
+        <ul>
+          <li><code>Ctrl + F</code> 打开文内查找条：↑ / ↓ 跳转，「替换」替换当前项，「全部」替换全文，右侧显示出现次数，<code>Esc</code> 关闭。</li>
+          <li><code>Ctrl + K</code> 插入链接：填显示文字与地址后回车。仅允许 http / https / mailto 与页内锚点。</li>
+          <li><strong>双链</strong>：输入 <code>[[</code> 引用另一篇笔记，被引用的一方会出现反向链接。</li>
+        </ul>
+      </article>
+      <article class="doc">
+        <h3>图片与代码块</h3>
+        <ul>
+          <li><strong>粘贴/拖拽</strong>：截图后 <code>Ctrl + V</code>，或把图片文件拖进正文；自动存入本地图库，单张上限 5MB。</li>
+          <li><strong>代码块复制</strong>：鼠标移到代码块，右上角出现「复制」按钮，不会把按钮文字一起复制。</li>
+          <li><strong>图片 OCR</strong>：第二行工具栏「🔤 识别」，识别结果插入光标处；使用 Windows 内置离线 OCR，首次需系统语言包。</li>
+        </ul>
+      </article>
+      <article class="doc">
+        <h3>字数目标</h3>
+        <p>标题下方显示「约 X 分钟 · N 段」，点击可设置目标字数（如 800），之后显示「当前 / 目标 字（百分比）」，超出变红；点「清除」关闭。目标保存在本机。</p>
+      </article>
+      <article class="doc">
+        <h3>选中文字 AI</h3>
+        <p>在正文选中一段文字，浮动工具条提供：</p>
+        <ul>
+          <li><strong>✨ 润色</strong>：保持原意，语言更顺</li>
+          <li><strong>🔮 扩写</strong>：补充细节，约 1.5–2 倍</li>
+          <li><strong>🌐 翻译</strong>：中英互译</li>
+          <li><strong>☑️ 转待办</strong>：变成可点击清单</li>
+        </ul>
+        <p class="small">结果直接替换选中文字并自动保存，使用「设置 → AI 设置」里的提供商。</p>
+      </article>
+      <article class="doc">
+        <h3>模板与每日笔记</h3>
+        <ul>
+          <li>「新建笔记 → 从模板创建」：每日日记、会议纪要、周报、读书笔记、项目启动，模板里的 <code>{{date}}</code>、<code>{{time}}</code>、<code>{{weekday}}</code> 自动替换。</li>
+          <li>侧边栏「📅 今日日记」一键打开或创建当天日记，自动归入「日记」分类。</li>
+          <li>「把当前笔记存为模板」可保存自定义模板，最多 50 个。</li>
+        </ul>
+      </article>
+      <article class="doc">
+        <h3>命令面板（Ctrl + P）</h3>
+        <p>随时呼出，直接输入关键词会同时搜索笔记标题/正文与命令；↑ ↓ 选择，Enter 执行，Esc 关闭。可执行新建、今日日记、模板、OCR、Word 导出、Markdown 导入导出、AI、会议、计划、设置、切换主题等。</p>
+      </article>
+      <article class="doc">
+        <h3>网页剪藏</h3>
+        <ol class="steps-list">
+          <li><b>复制书签</b><span>「设置 → 网页剪藏」→「复制剪藏书签」。</span></li>
+          <li><b>建书签</b><span>浏览器新建书签，名称「剪藏到随心笔记」，网址粘贴刚复制的内容。</span></li>
+          <li><b>剪藏</b><span>在网页选中文字（可留空）后点该书签，标题、网址与选中内容存入「剪藏」分类。</span></li>
+        </ol>
+        <p class="small">接口只监听 <code>127.0.0.1</code> 并带随机令牌；应用重启后端口可能变化，需要重新复制书签，可在设置页「测试连接」自检。</p>
+      </article>
+      <article class="doc">
+        <h3>Markdown 导入 / 导出</h3>
+        <ul>
+          <li><strong>导入文件夹</strong>：读取 <code>.md</code> 与 YAML frontmatter 的 title / tags，保留子目录图片并复制进本地图库，导入到「导入 · 文件夹名」分类；同一路径重复导入会更新原笔记。</li>
+          <li><strong>导出全部</strong>：写成 <code>.md</code>，图片放 <code>_attachments</code>，frontmatter 含 title / tags / folder / created / updated / id，<strong>可直接用 Obsidian 打开该文件夹</strong>。</li>
+        </ul>
+      </article>
     </div>
   </section>
 
-  <section class="section wrap">
-    <div class="section-head"><div><span class="eyebrow">07 · Safety</span><h2 class="h2">备份与安全</h2></div></div>
+  <section class="section wrap" id="s07">
+    <div class="section-head"><div><span class="eyebrow">07 · Organize</span><h2 class="h2">分类与标签</h2></div></div>
+    <div class="doc-grid cols-2">
+      <article class="doc">
+        <h3>分类</h3>
+        <ul>
+          <li><strong>新建</strong>：侧边栏「📂 分类」标题旁的 ✚，输入名称确定。</li>
+          <li><strong>指定</strong>：编辑器标题行的分类下拉框选择。</li>
+          <li><strong>删除</strong>：悬停分类名点 ✕。删除分类不删除笔记，只解除关联。</li>
+          <li>内置 6 个默认分类：工作、学习、生活、创意、阅读、其他。</li>
+        </ul>
+      </article>
+      <article class="doc">
+        <h3>标签</h3>
+        <ul>
+          <li><strong>添加</strong>：编辑器信息行的标签框输入后按 Enter，显示为彩色药丸。</li>
+          <li><strong>删除</strong>：编辑模式点标签右侧 ✕；预览模式隐藏以防误删。</li>
+          <li><strong>筛选</strong>：侧边栏「🏷️ 标签」点任一标签，列表只显示该标签笔记。</li>
+          <li>标签会随笔记内容一起云同步，不需要单独配置。</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s08">
+    <div class="section-head"><div><span class="eyebrow">08 · Find</span><h2 class="h2">搜索、排序与筛选</h2></div></div>
+    <div class="doc-grid cols-2">
+      <article class="doc">
+        <h3>搜索</h3>
+        <p>侧边栏搜索框输入关键词，列表实时筛选，范围覆盖<strong>标题与正文</strong>。命令面板 <code>Ctrl + P</code> 也能同时搜笔记和命令。</p>
+        <h3 style="margin-top:22px">排序</h3>
+        <ul>
+          <li><strong>最近修改</strong>（默认）</li>
+          <li><strong>创建时间</strong></li>
+        </ul>
+      </article>
+      <article class="doc">
+        <h3>筛选</h3>
+        <ul>
+          <li>📒 全部笔记</li>
+          <li>📌 已置顶</li>
+          <li>📦 归档</li>
+          <li>📂 按分类筛选</li>
+          <li>🏷️ 按标签筛选</li>
+        </ul>
+        <p class="small">筛选只影响列表显示，不会移动或修改笔记。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s09">
+    <div class="section-head"><div><span class="eyebrow">09 · Reading</span><h2 class="h2">阅读辅助</h2></div></div>
+    <div class="doc">
+      <h3>目录导航（TOC）</h3>
+      <ul>
+        <li>点编辑区域右上角 ☰ 打开目录面板。</li>
+        <li>自动提取全部标题并按层级缩进；点击标题滚动到对应位置，当前阅读位置对应标题高亮。</li>
+      </ul>
+      <h3 style="margin-top:26px">阅读进度条与回到顶部</h3>
+      <ul>
+        <li>编辑区域顶部细进度条随滚动实时更新。</li>
+        <li>向下滚动一段距离后，右下角出现 ↑ 按钮，点击回到顶部。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s10">
+    <div class="section-head"><div><span class="eyebrow">10 · AI</span><h2 class="h2">AI 助手</h2></div></div>
+    <div class="doc-grid cols-2">
+      <article class="doc">
+        <h3>四种用法</h3>
+        <ul>
+          <li><strong>💬 聊天</strong>：选提供商与模型，再选对话范围（📄 当前笔记 / 📚 全部笔记），提问后流式回答。</li>
+          <li><strong>📝 整理</strong>：优化排版、修正错别字、补充标题结构；预览后选「✅ 应用」或「❌ 放弃」。</li>
+          <li><strong>📊 报告</strong>：选专业 / 简洁 / 创意三种风格，生成后可插入笔记或导出 HTML。</li>
+          <li><strong>🤖 Agent</strong>：描述任务（如「找出所有关于项目的笔记并整理成摘要」），自动分解并逐步执行。</li>
+        </ul>
+      </article>
+      <article class="doc">
+        <h3>快捷操作与语音</h3>
+        <ul>
+          <li>编辑器底部快捷栏：✨ 摘要 / 📝 整理 / 🏷️ 标签 / 🔮 扩写。</li>
+          <li>聊天输入框旁的 🎤 说话输入（需麦克风权限），再次点击结束。</li>
+          <li>📜 历史对话可展开、切换、删除，点「✚ 新对话」重新开始。</li>
+        </ul>
+        <blockquote><strong>按需启用</strong>：AI 只在你主动点击时运行，编辑与预览时不会自动调用，不影响软件性能。</blockquote>
+      </article>
+    </div>
+    <div class="doc" style="margin-top:16px">
+      <h3>支持的提供商</h3>
+      <table>
+        <thead><tr><th>提供商</th><th>说明</th><th>需要 API Key</th></tr></thead>
+        <tbody>
+          <tr><td>🦙 Ollama（本地）</td><td>本地运行、免费，默认地址 <code>http://localhost:11434/v1</code></td><td>不需要</td></tr>
+          <tr><td>🟢 OpenAI</td><td>GPT 系列</td><td>需要</td></tr>
+          <tr><td>🔵 DeepSeek</td><td>DeepSeek 模型</td><td>需要</td></tr>
+          <tr><td>🟣 SiliconFlow</td><td>SiliconFlow 平台</td><td>需要</td></tr>
+          <tr><td>⚡ Groq</td><td>快速推理</td><td>需要</td></tr>
+          <tr><td>🌐 OpenRouter</td><td>多模型路由</td><td>需要</td></tr>
+          <tr><td>🧠 智谱 AI</td><td>GLM 系列</td><td>需要</td></tr>
+          <tr><td>💎 Google Gemini</td><td>Gemini 模型</td><td>需要</td></tr>
+          <tr><td>⚙️ 自定义</td><td>兼容 OpenAI API 的服务</td><td>视情况</td></tr>
+        </tbody>
+      </table>
+      <p class="small">添加方式：选提供商 → 填 API Key → 填 Base URL（自动带默认值）→ 填模型名 → 「添加 ✦」。密钥只保存在本机配置中；本地模型时文档内容不离开电脑，使用云端时只发送完成当前请求所需的片段。</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s11">
+    <div class="section-head"><div><span class="eyebrow">11 · Meeting</span><h2 class="h2">会议录制</h2></div></div>
+    <div class="doc-grid cols-2">
+      <article class="doc">
+        <h3>录制与转写</h3>
+        <ol class="steps-list">
+          <li><b>开始</b><span>侧栏底部 🎙️ 打开面板，点「⏺ 开始录制」，同时录制系统声音与麦克风，过程中显示时长与状态。</span></li>
+          <li><b>停止</b><span>点「■ 停止录制」，自动进入转写。</span></li>
+          <li><b>处理结果</b><span>可「🤖 AI 整理」成结构化纪要、「📝 保存为笔记」，或「🔄 新录制」。</span></li>
+        </ol>
+      </article>
+      <article class="doc">
+        <h3>三个要点</h3>
+        <ul>
+          <li><strong>模型</strong>：<code>base</code> 最快（默认）、<code>small</code> 更准、<code>medium</code> 最准也最慢。</li>
+          <li><strong>本地优先</strong>：录音与转写都在本机完成，音频不出电脑；首次使用需下载语音模型（约 150MB）。</li>
+          <li><strong>成功率</strong>：确保会议声音从扬声器播放、关闭嘈杂应用；长会议转写最多等待 30 分钟。</li>
+        </ul>
+        <p class="small">整理结果可「✅ 应用到笔记」或「📤 导出 HTML」，按「结论 / 决议 / 待办 / 风险」四段生成草稿。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s12">
+    <div class="section-head"><div><span class="eyebrow">12 · People</span><h2 class="h2">通讯录</h2></div></div>
+    <div class="doc-grid cols-2">
+      <article class="doc">
+        <h3>联系人管理</h3>
+        <ul>
+          <li><strong>新建/编辑</strong>：点「＋ 新建」，右栏填姓名、部门、职位、公司、上级、微信、生日、项目、标签、备注等。</li>
+          <li><strong>搜索</strong>：覆盖姓名、部门、职位、公司、项目、电话、邮箱、备注、上级、微信、生日。</li>
+          <li><strong>筛选排序</strong>：按部门 / 项目 / 收藏筛选，按最近更新或最近互动排序。</li>
+          <li><strong>快捷操作</strong>：一键复制手机号或邮箱、收藏联系人。</li>
+          <li><strong>头像</strong>：编辑态「选择图片」自动压缩到 160×160 存入本地库，未设置时显示姓名首字母。<strong>头像不参与云同步。</strong></li>
+        </ul>
+      </article>
+      <article class="doc">
+        <h3>组织视图与生日</h3>
+        <ul>
+          <li>头部切「组织」，按部门路径生成架构树，节点显示人数，点击成员看详情。</li>
+          <li>「最近互动」可点「＋ 记录互动」，自动累计次数与上次联系时间（这两项只记在本机）。</li>
+          <li>启动或进入通讯录时自动提示当天与未来 7 天生日，同一天只提一次。</li>
+        </ul>
+        <h3 style="margin-top:22px">导入导出与关联</h3>
+        <ul>
+          <li>支持 <strong>vCard (.vcf)</strong> 与 <strong>CSV</strong> 导入（CSV 自动识别 UTF-8 / GBK），导出写入 <code>data/exports/</code>。</li>
+          <li>笔记的「👥 相关人员」行可手动添加或「✨ AI 识别」；待办「协作人」同样支持。</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s13">
+    <div class="section-head"><div><span class="eyebrow">13 · Plan</span><h2 class="h2">计划工作区</h2></div></div>
+    <div class="doc">
+      <table>
+        <thead><tr><th>模块</th><th>能力</th></tr></thead>
+        <tbody>
+          <tr><td>待办</td><td>截止时间、优先级、关联笔记、协作人、完成状态与提醒</td></tr>
+          <tr><td>日历</td><td>月视图，显示农历与二十四节气</td></tr>
+          <tr><td>倒数日</td><td>记录重要日期与剩余天数，首页可见</td></tr>
+          <tr><td>习惯</td><td>每日打卡与连续天数统计</td></tr>
+          <tr><td>番茄钟</td><td>专注计时，可自定义时长</td></tr>
+        </tbody>
+      </table>
+      <p class="small">待办与清单会随云同步一起走；计划和笔记可以互相引用，把「为什么做」留在旁边。</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s14">
+    <div class="section-head"><div><span class="eyebrow">14 · Storage</span><h2 class="h2">数据存储说明</h2></div></div>
+    <div class="doc">
+      <pre><code>%LOCALAPPDATA%\SuiXinNotes\data\
+├── notes.db          ← 笔记 / 待办 / 通讯录数据库（SQLite）
+├── app.log           ← 运行日志
+├── images\           ← 正文里的图片
+├── exports\          ← 导出的 HTML / vCard / CSV / Markdown
+├── backups\          ← 每日自动备份（默认保留 7 份）
+├── logs\sync.log     ← 云同步日志（1.08，1 MB × 3 轮转）
+├── recordings\       ← 会议录音
+├── chroma_db\        ← AI 知识库索引
+└── license.sxlic     ← 授权文件（仅订单信息与机器码）</code></pre>
+      <blockquote><strong>请不要手动改动这些文件</strong>：需要迁移就整目录复制，需要清理就先做一次备份。便携版/源码版把上面的 <code>data\</code> 换成软件目录即可。</blockquote>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s15">
+    <div class="section-head"><div><span class="eyebrow">15 · Safety</span><h2 class="h2">数据安全与备份</h2></div></div>
     <div class="doc-grid">
+      <article class="doc">
+        <h3>自动保存与历史</h3>
+        <ul>
+          <li>编辑后约 0.6 秒自动保存，切换与关闭前强制落盘，失败会显示「保存失败」。</li>
+          <li>每篇笔记保留最近版本，可在笔记菜单查看与恢复。</li>
+          <li>删除先进回收站，可恢复或彻底删除，过期内容自动清理。</li>
+        </ul>
+      </article>
       <article class="doc">
         <h3>备份</h3>
         <ul>
-          <li>默认保留 7 份每日备份，可在设置中调整或手动导出。</li>
+          <li>每天自动备份到 <code>data\backups\</code>，默认保留 7 份，可在「设置 → 数据备份」手动备份或恢复。</li>
           <li>恢复前建议先复制一份当前数据库，避免覆盖后无法回退。</li>
-          <li>备份文件同样保存在本机，重要资料请再复制到其他磁盘。</li>
+          <li>首次云同步前会自动再做一次整库备份。</li>
         </ul>
       </article>
       <article class="doc">
-        <h3>云同步（1.08）</h3>
+        <h3>加密与应用锁</h3>
         <ul>
-          <li>设置 → 同步，填自己的 WebDAV 地址（坚果云等）、账号与应用密码，保存后点「立即同步」。</li>
-          <li>同步范围：笔记（含正文图片）、待办与清单、通讯录（不含头像）；标签跟着内容走。</li>
-          <li>首次同步前会自动备份一次整库；冲突默认两份都留，可在同步页逐条处理。</li>
-          <li>整库加密与云同步只能开一个；日志在数据目录的 logs\sync.log。</li>
+          <li><strong>整库加密</strong>：设置 → 安全，密码至少 8 位。退出时加密为 <code>notes.vault</code> 并删除明文，下次启动需输入密码。<strong>忘记密码无法找回。</strong></li>
+          <li><strong>应用锁</strong>：可设密码与空闲自动锁定。</li>
+          <li><strong>与云同步互斥</strong>：整库加密和云同步只能开一个。</li>
+          <li>同步配置里的密码/密钥用 Windows DPAPI 加密，只在本机可解。</li>
         </ul>
       </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s16">
+    <div class="section-head"><div><span class="eyebrow">16 · Desktop</span><h2 class="h2">桌面助手与快捷键</h2></div></div>
+    <div class="doc">
+      <table>
+        <thead><tr><th>功能</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>桌宠</td><td>透明置顶小窗，支持毛绒熊猫 / 橘猫 / 柴犬三种形象（设置 → 外观 → 桌面组件切换），可拖动、位置记忆。</td></tr>
+          <tr><td>桌宠互动</td><td>单击随机说话，双击打开主界面；悬停出现 × 隐藏 / ▣ 小组件 / ⌂ 主窗。</td></tr>
+          <tr><td>桌宠提醒</td><td>待办 60 分钟内到期时气泡提醒；番茄钟完成、会议开始/结束、快速记录保存时同步提示。</td></tr>
+          <tr><td>桌面小组件</td><td>显示日期、农历、倒数日与今日待办，跟随深浅主题。</td></tr>
+          <tr><td><code>Ctrl + Alt + N</code></td><td>全局快速记录，任何应用里都能唤出。</td></tr>
+          <tr><td><code>Ctrl + Alt + H</code></td><td>显示 / 隐藏桌宠与悬浮窗。</td></tr>
+          <tr><td><code>Ctrl + ,</code></td><td>打开设置</td></tr>
+          <tr><td><code>Ctrl + P</code></td><td>命令面板</td></tr>
+          <tr><td>系统托盘</td><td>右键托盘图标可显示主窗口、快速记录、退出。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s17">
+    <div class="section-head"><div><span class="eyebrow">17 · Install</span><h2 class="h2">安装、升级与卸载</h2></div></div>
+    <div class="doc">
+      <ol class="steps-list">
+        <li><b>安装</b><span>双击 <code>SuiXinNotes-Setup-1.08.msi</code>，按向导完成；默认装到当前用户目录，无需管理员权限。</span></li>
+        <li><b>快捷方式</b><span>安装过程中可选择创建开始菜单与桌面快捷方式。</span></li>
+        <li><b>升级</b><span>直接运行新版本安装包覆盖安装，笔记数据与设置保留；数据库会自动迁移到新结构，迁移无损。</span></li>
+        <li><b>卸载</b><span>Windows「设置 → 应用 → 已安装的应用 → 随心笔记 → 卸载」。卸载不删除 <code>%LOCALAPPDATA%\SuiXinNotes\data</code>。</span></li>
+        <li><b>签名提示</b><span>安装包未做数字签名时，SmartScreen 会提示「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」。</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section wrap" id="s18">
+    <div class="section-head"><div><span class="eyebrow">18 · License</span><h2 class="h2">授权、试用与续费</h2></div></div>
+    <div class="doc-grid cols-2">
       <article class="doc">
-        <h3>安全</h3>
+        <h3>试用与免费范围</h3>
         <ul>
-          <li>数据库为本地 SQLite，可开启整库加密与应用锁。</li>
-          <li>回收站与版本历史用于误操作恢复；删除前请确认范围。</li>
-          <li>卸载默认保留数据；彻底删除前请先完成备份。</li>
+          <li>提供 <strong>30 天完整功能试用</strong>。</li>
+          <li>试用结束后，笔记、计划、通讯录、备份、应用锁、整库加密等核心与安全功能<strong>仍然免费</strong>。</li>
+          <li><strong>AI 助手与导出功能</strong>需要激活授权。</li>
         </ul>
+        <h3 style="margin-top:22px">激活</h3>
+        <ol class="steps-list">
+          <li><b>拿到授权</b><span>购买后收到 <code>.sxlic</code> 文件或一段授权码文本。</span></li>
+          <li><b>复制内容</b><span>用记事本打开授权文件，复制全部内容。</span></li>
+          <li><b>粘贴激活</b><span>「设置 → 🔑 授权」粘贴后点「激活授权」，状态变为「已激活」后 AI 与导出立即恢复。</span></li>
+        </ol>
+      </article>
+      <article class="doc">
+        <h3>查看状态与换机</h3>
+        <ul>
+          <li>「设置 → 🔑 授权」可看当前状态、试用剩余天数、机器码、授权邮箱、订单号与更新有效期。</li>
+          <li><strong>换电脑</strong>：先在旧电脑点「停用并移除授权」，再在新电脑激活。</li>
+          <li><strong>续费</strong>：确认订单后会收到新的 <code>.sxlic</code>，按上面步骤粘贴即可。</li>
+        </ul>
+        <h3 style="margin-top:22px">联系与续费</h3>
+        <p>请准备 <strong>机器码 + 订单号/邮箱</strong>，通过抖音「晓笙同学」（抖音号 27808328919）私信「续费」，或关注公众号「晓笙AGI」留言。</p>
+        <p class="small">授权文件在 <code>%LOCALAPPDATA%\SuiXinNotes\data\license.sxlic</code>，只含订单信息与机器码，不上传任何笔记内容。</p>
       </article>
     </div>
   </section>
 
   <section class="section wrap" id="faq">
-    <div class="section-head"><div><span class="eyebrow">08 · FAQ</span><h2 class="h2">常见问题</h2></div></div>
+    <div class="section-head"><div><span class="eyebrow">19 · FAQ</span><h2 class="h2">常见问题</h2></div></div>
     <div class="faq">
       <details><summary>安装时提示未知发布者，正常吗？</summary><p>正常。当前安装包未做代码签名，Windows 会提示。可校对发布页提供的 SHA-256 后再运行。</p></details>
-      <details><summary>AI 必须联网吗？</summary><p>不必须。默认可以接本机 Ollama；只有切换到云端接口时才会联网。</p></details>
-      <details><summary>笔记内容会被上传吗？</summary><p>默认全部保存在本机。只有在使用云端 AI，或你主动让它阅读某段内容时，才会发送完成请求所必需的部分。</p></details>
-      <details><summary>误删了笔记还能找回吗？</summary><p>先看回收站；如果已清空，可以从每日备份恢复。恢复前建议先复制当前数据库。</p></details>
-      <details><summary>换电脑怎么迁移？</summary><p>复制 <code>%LOCALAPPDATA%\SuiXinNotes\data</code> 到新电脑同一位置，或使用导出功能。迁移前请先备份。</p></details>
-      <details><summary>支持哪些系统？</summary><p>64 位 Windows 10 / 11，需要 WebView2 运行时。32 位、ARM 与 macOS 尚未验证。</p></details>
+      <details><summary>打开后一直显示「正在连接」</summary><p>部分系统首次启动较慢，等 10–20 秒；出现「重新连接」就点重试；仍不行请关闭后重启，并查看 <code>data\app.log</code>。</p></details>
+      <details><summary>笔记保存失败怎么办？</summary><p>切换笔记时会有短暂延迟，属正常；正文含网络图片时保存稍慢。若持续失败，检查 <code>data\app.log</code>，并先在「数据备份」手动备份一次。</p></details>
+      <details><summary>AI 必须联网吗？</summary><p>不必须。默认可以接本机 Ollama；只有切换到云端接口时才联网，且只发送完成当前请求所需的片段。</p></details>
+      <details><summary>AI 助手无法使用怎么排查？</summary><p>确认已配置提供商；用 Ollama 时确认它已启动；用云端 API 时确认 Key 与网络；再看 <code>data\app.log</code> 的报错。</p></details>
+      <details><summary>笔记内容会被上传吗？</summary><p>默认全部保存在本机。只有在你使用云端 AI、主动剪藏网页，或自己开启 WebDAV 云同步时，才会离开这台电脑。</p></details>
+      <details><summary>云同步和整库加密能同时开吗？</summary><p>不能。两者只能选一个：开启整库加密后同步按钮会停用，反之亦然。</p></details>
+      <details><summary>两台电脑改了同一篇笔记会怎样？</summary><p>不会静默覆盖。两边内容都保留，远端版本变成「（冲突副本 时间）」的新笔记，可在「设置 → 同步」里选择以本地为准或采用远端版本。</p></details>
+      <details><summary>删除的笔记会不会被另一台电脑「复活」？</summary><p>不会。删除会作为墓碑同步，离线设备的旧副本不会把已删除的笔记带回来。</p></details>
+      <details><summary>误删了笔记还能找回吗？</summary><p>先看回收站；如果已清空，从「数据备份」的每日备份恢复。恢复前建议先复制当前数据库。</p></details>
+      <details><summary>会议录制没有声音？</summary><p>确认会议音频从电脑扬声器播放、已关闭嘈杂应用，且首次使用的语音模型（约 150MB）已下载完成。</p></details>
+      <details><summary>换电脑怎么迁移？</summary><p>复制 <code>%LOCALAPPDATA%\SuiXinNotes\data</code> 到新电脑同一位置，或用导出功能；两台都常用的话，直接配 WebDAV 云同步更省事。</p></details>
+      <details><summary>支持哪些系统？</summary><p>64 位 Windows 10 / 11，需要 WebView2 运行时。32 位、ARM 与 macOS 尚未验证；安卓版正在开发中。</p></details>
     </div>
     <div class="note-band" style="margin-top:28px">
       <p>没找到答案？到 <a href="https://github.com/liuxiaosheng85/xiaosheng-studio/issues" target="_blank" rel="noopener">GitHub Issue</a> 提问，或通过抖音、公众号留言。</p>
